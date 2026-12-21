@@ -3664,7 +3664,7 @@
       }
     ]
   },
-    ,{
+  {
     "decade": "1970s",
     "rank": 50,
     "title": "Imagine",
@@ -3838,7 +3838,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 60,
     "title": "Sailing",
@@ -4008,7 +4008,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 70,
     "title": "Comfortably Numb",
@@ -4186,7 +4186,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 80,
     "title": "Ain't No Sunshine",
@@ -4377,7 +4377,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 91,
     "title": "If You Leave Me Now",
@@ -4547,7 +4547,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 33,
     "title": "Hard to Say I'm Sorry",
@@ -4598,7 +4598,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 36,
     "title": "Purple Rain",
@@ -4823,7 +4823,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 49,
     "title": "What's Love Got to Do with It",
@@ -5044,7 +5044,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 62,
     "title": "Smooth Criminal",
@@ -5265,7 +5265,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 75,
     "title": "Back in Black",
@@ -5490,7 +5490,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 88,
     "title": "Listen to Your Heart",
@@ -5711,7 +5711,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1990s",
     "rank": 21,
     "title": "One",
@@ -5949,9 +5949,10 @@
     "versions": [
       {
         "label": "Los del Río – 1995-ös hivatalos videóklip",
-
-]
-  ,{
+       }
+    ]
+  },
+  {     
     "decade": "1990s",
     "rank": 35,
     "title": "Angels",
@@ -6171,8 +6172,8 @@
         "note": "Hieronymus Bosch festményei ihlette szürreális klip."
       }
     ]
-  }
-  ,{
+  },
+  {
     "decade": "1990s",
     "rank": 48,
     "title": "Everybody Hurts",
@@ -6393,7 +6394,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1990s",
     "rank": 61,
     "title": "Insomnia",
@@ -6614,7 +6615,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1990s",
     "rank": 74,
     "title": "Come as You Are",
@@ -6843,7 +6844,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1990s",
     "rank": 87,
     "title": "I'd Do Anything for Love (But I Won't Do That)",
