@@ -429,7 +429,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1950s",
     "rank": 23,
     "title": "Let It Snow! Let It Snow! Let It Snow!",
@@ -611,7 +611,7 @@
       }
     ]
   },
-    ,{
+    {
     "decade": "1950s",
     "rank": 33,
     "title": "Que Sera, Sera (Whatever Will Be, Will Be)",
@@ -793,7 +793,6 @@
       }
     ]
   },
-[
   {
     "decade": "1960s",
     "rank": 1,
@@ -992,7 +991,7 @@
       }
     ]
   },
-    ,{
+    {
     "decade": "1960s",
     "rank": 11,
     "title": "Here Comes the Sun",
@@ -1165,8 +1164,8 @@
         "note": "A Beatlemania csúcspontjának hangulata."
       }
     ]
-  }
-  ,{
+  },
+  {
     "decade": "1960s",
     "rank": 21,
     "title": "Help!",
@@ -1336,7 +1335,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1960s",
     "rank": 31,
     "title": "Whole Lotta Love",
@@ -1438,7 +1437,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 11,
     "title": "We Will Rock You / We Are the Champions",
@@ -1616,7 +1615,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 21,
     "title": "Somebody to Love",
@@ -1789,8 +1788,8 @@
         "note": "Roger Taylor kertjében, fagyos hidegben rögzített videóklip."
       }
     ]
-  }
-  ,{
+  },
+  {
     "decade": "1970s",
     "rank": 31,
     "title": "Mamma Mia",
@@ -1960,7 +1959,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1970s",
     "rank": 41,
     "title": "September",
@@ -2062,7 +2061,6 @@
       }
     ]
   },
-[
   {
     "decade": "1980s",
     "rank": 1,
@@ -2245,7 +2243,7 @@
       }
     ]
   },
-    ,{
+  {
     "decade": "1980s",
     "rank": 11,
     "title": "Under Pressure",
@@ -2419,7 +2417,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 21,
     "title": "The Show Must Go On",
@@ -2592,7 +2590,7 @@
         "note": "A jellegzetes magas falzett-refrénnel és Eurodisco hangzással."
       }
     ]
-  },[
+  },
   {
     "decade": "1990s",
     "rank": 1,
@@ -2767,7 +2765,7 @@
       }
     ]
   },
-      ,{
+  {
     "decade": "1990s",
     "rank": 11,
     "title": "Losing My Religion",
@@ -2937,7 +2935,7 @@
       }
     ]
   },
-      ,{
+  {
     "decade": "1970s",
     "rank": 47,
     "title": "Y.M.C.A.",
@@ -2988,7 +2986,7 @@
       }
     ]
   },
-  ,{
+  {
     "decade": "1980s",
     "rank": 31,
     "title": "Celebration",
@@ -3022,7 +3020,6 @@
       }
     ]
   },
-[
   {
     "decade": "2000s",
     "rank": 1,
@@ -3193,7 +3190,7 @@
       }
     ]
   },
-    ,{
+  {
     "decade": "2000s",
     "rank": 11,
     "title": "Poker Face",
@@ -3368,7 +3365,6 @@
     ]
   },
   [
-  {
     "decade": "2010s",
     "rank": 1,
     "title": "Rolling in the Deep",
@@ -3538,7 +3534,6 @@
       }
     ]
   },
-    [
   {
     "decade": "2020s",
     "rank": 1,
@@ -3677,18 +3672,3 @@
   }
 ]
 
-]
-
-
-]
-
-
-]
-
-
-]
-
-]
-
-
-]
