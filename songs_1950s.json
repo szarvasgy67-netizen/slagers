@@ -3364,16 +3364,12 @@
       }
     ]
   },
-  [
+[
+  {
     "decade": "2010s",
     "rank": 1,
     "title": "Rolling in the Deep",
-    "artist": "Adele",
-    "year": 2010,
-    "genre": "Soul / Pop",
-    "origin": "Egyesült Királyság",
-    "iconic_lyric": "There's a fire starting in my heart, reaching a fever pitch...",
-    "history": "Adele egy fájdalmas szakítás után, Paul Epworth producerrel néhány óra alatt írta meg és énekelte fel a demóverziót, amelynek nyers érzelmi ereje végül változatlanul felkerült a 21 című albumra. Elnyerte az Év Dala és az Év Felvétele Grammy-díjat is.",
+    ...
     "versions": [
       {
         "label": "Adele – 2010-es hivatalos videóklip",
