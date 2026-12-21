@@ -1,1 +1,250 @@
-
+[
+  {
+    "decade": "1950s",
+    "rank": 1,
+    "title": "Rock Around the Clock",
+    "artist": "Bill Haley & His Comets",
+    "year": 1954,
+    "genre": "Rock & Roll",
+    "origin": "USA",
+    "iconic_lyric": "One, two, three o'clock, four o'clock rock...",
+    "history": "Bár 1954-ben jelent meg, az igazi világsikert 1955-ben aratta, amikor bekerült a Tábladzsungel (Blackboard Jungle) című film főcímébe. Ez a dal robbantotta be a rock and roll forradalmat Európában és világszerte is.",
+    "versions": [
+      {
+        "label": "Eredeti 1954-es stúdiófelvétel",
+        "note": "A Decca Records történelmi felvétele, amely minden idők egyik legtöbbet eladott kislemeze lett."
+      },
+      {
+        "label": "1955-ös élő TV-fellépés",
+        "note": "Energikus korabeli televíziós előadás a legendás bőgőpörgetéssel."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 2,
+    "title": "Johnny B. Goode",
+    "artist": "Chuck Berry",
+    "year": 1958,
+    "genre": "Rock & Roll",
+    "origin": "USA",
+    "iconic_lyric": "Go, go! Go, Johnny, go, go!",
+    "history": "A rocktörténet egyik legfontosabb gitárriffjével induló önéletrajzi ihletésű dal. Jelentőségét jól mutatja, hogy 1977-ben felkerült a Voyager űrszondák aranylemezére is, mint az emberiség zenei kultúrájának egyik fő képviselője.",
+    "versions": [
+      {
+        "label": "Chuck Berry – Eredeti 1958-as verzió",
+        "note": "A Chess Records stúdiójában rögzített alapmű."
+      },
+      {
+        "label": "Vissza a jövőbe (1985) – Marty McFly jelenet",
+        "note": "A filmtörténet egyik legismertebb zenei pillanata, amely új generációval szerettette meg a dalt."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 3,
+    "title": "Nel blu, dipinto di blu (Volare)",
+    "artist": "Domenico Modugno",
+    "year": 1958,
+    "genre": "Olasz pop / Chanson",
+    "origin": "Európa (Olaszország)",
+    "iconic_lyric": "Volare, oh, oh! Cantare, oh, oh, oh, oh!",
+    "history": "Az 1958-as Sanremói Dalfesztivál győztese, amely az első olyan nem angol nyelvű dal lett, amely elnyerte az Év Dala Grammy-díjat és vezette a világ slágerlistáit. Modugno kitárt karokkal előadott produkciója felszabadította az olasz tánczenét.",
+    "versions": [
+      {
+        "label": "Domenico Modugno – Sanremo 1958",
+        "note": "Az eredeti, szenvedélyes olasz előadás."
+      },
+      {
+        "label": "Gipsy Kings – 1989-es flamenco feldolgozás",
+        "note": "A világ minden táján ismert, fergeteges ritmusú spanyol–francia átirat."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 4,
+    "title": "Jailhouse Rock",
+    "artist": "Elvis Presley",
+    "year": 1957,
+    "genre": "Rock & Roll",
+    "origin": "USA",
+    "iconic_lyric": "Everybody in the whole cell block was dancin' to the Jailhouse Rock!",
+    "history": "A Jerry Leiber és Mike Stoller szerzőpáros által írt dal Elvis azonos című filmjének csúcspontja volt. A filmbeli börtöncellás koreográfiát a modern videóklipek közvetlen előfutárának tekintik.",
+    "versions": [
+      {
+        "label": "Elvis Presley – Filmjelenet (1957)",
+        "note": "A legendás fekete-fehér táncjelenet, amelyet maga Elvis koreografált."
+      },
+      {
+        "label": "Queen – Élő koncertfeldolgozás",
+        "note": "Freddie Mercury egyik kedvenc rock & roll ráadásszáma volt a 70-es és 80-as években."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 5,
+    "title": "I've Got You Under My Skin",
+    "artist": "Frank Sinatra",
+    "year": 1956,
+    "genre": "Vocal Jazz / Swing",
+    "origin": "USA",
+    "iconic_lyric": "I've got you under my skin, I've got you deep in the heart of me...",
+    "history": "Cole Porter 1936-os szerzeményét Frank Sinatra és Nelson Riddle hangszerelő tette halhatatlanná az 1956-os Songs for Swingin' Lovers! albumon. A híres, fokozatosan építkező harsonaszóló a swing-korszak egyik csúcspontja.",
+    "versions": [
+      {
+        "label": "Frank Sinatra – 1956-os Capitol felvétel",
+        "note": "Nelson Riddle zenekarával – a crooner-stílus megkérdőjelezhetetlen etalonja."
+      },
+      {
+        "label": "Frank Sinatra & Bono (1993)",
+        "note": "A Duets album egyik legemlékezetesebb találkozása."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 6,
+    "title": "Hymne à l'amour",
+    "artist": "Édith Piaf",
+    "year": 1950,
+    "genre": "Chanson",
+    "origin": "Európa (Franciaország)",
+    "iconic_lyric": "Si un jour la vie t'arrache à moi, si tu meurs que tu sois loin de moi...",
+    "history": "Édith Piaf saját szövegével írt megrendítő szerelmi himnuszát nagy szerelmének, a repülőbalesetben elhunyt Marcel Cerdan ökölvívó-világbajnoknak ajánlotta. A francia sanzonirodalom egyik legkatartikusabb alkotása.",
+    "versions": [
+      {
+        "label": "Édith Piaf – Eredeti 1950-es felvétel",
+        "note": "Megrázó erejű, drámai előadás."
+      },
+      {
+        "label": "Céline Dion – Párizsi olimpia megnyitó (2024)",
+        "note": "Az Eiffel-toronyból előadott, világszerte ünnepelt tisztelgés."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 7,
+    "title": "Tutti Frutti",
+    "artist": "Little Richard",
+    "year": 1955,
+    "genre": "Rock & Roll",
+    "origin": "USA",
+    "iconic_lyric": "A-wop-bop-a-loo-bop-a-lop-bam-boom!",
+    "history": "A legendás 'A-wop-bop-a-loo-bop-a-lop-bam-boom' bekiabálással induló dal Little Richard vad zongorajátékával és sikolyaival megteremtette a rockzene energiáját, közvetlenül inspirálva a Beatlest és a Queent is.",
+    "versions": [
+      {
+        "label": "Little Richard – Eredeti 1955-ös kislemez",
+        "note": "A Specialty Records stúdiójában rögzített fergeteges felvétel."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 8,
+    "title": "Come Fly with Me",
+    "artist": "Frank Sinatra",
+    "year": 1958,
+    "genre": "Vocal Jazz / Swing",
+    "origin": "USA",
+    "iconic_lyric": "Come fly with me, let's fly, let's fly away...",
+    "history": "Sammy Cahn és Jimmy Van Heusen kifejezetten Sinatra számára írta a dalt, amely a 50-es évek végének utazási lázát és nagyvilági eleganciáját örökíti meg Billy May pezsgő big band hangszerelésében.",
+    "versions": [
+      {
+        "label": "Frank Sinatra – 1958-as stúdióverzió",
+        "note": "Billy May zenekarával."
+      },
+      {
+        "label": "Michael Bublé – Élő koncertverzió",
+        "note": "A modern swing-reneszánsz egyik legnépszerűbb feldolgozása."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 9,
+    "title": "Ne me quitte pas",
+    "artist": "Jacques Brel",
+    "year": 1959,
+    "genre": "Chanson",
+    "origin": "Európa (Belgium / Franciaország)",
+    "iconic_lyric": "Ne me quitte pas, il faut oublier, tout peut s'oublier...",
+    "history": "A belga sanzonmester legismertebb dala, amelyet a zongoránál Liszt Ferenc 6. magyar rapszódiájának egyik motívuma is inspirált. A világ minden nyelvére lefordították (angolul 'If You Go Away' címen lett világsiker).",
+    "versions": [
+      {
+        "label": "Jacques Brel – 1959-es eredeti felvétel",
+        "note": "Költői kétségbeesés és páratlan színpadi intenzitás."
+      },
+      {
+        "label": "Nina Simone – 1965-ös feldolgozás",
+        "note": "Mélyen átélt, jazzes–drámai interpretáció."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 10,
+    "title": "La Bamba",
+    "artist": "Ritchie Valens",
+    "year": 1958,
+    "genre": "Latin Rock & Roll",
+    "origin": "USA / Mexikó",
+    "iconic_lyric": "Para bailar la bamba se necesita una poca de gracia...",
+    "history": "Egy hagyományos mexikói népdalt (son jarocho) alakított át Ritchie Valens mindössze 17 évesen a latin rock egyik első globális himnuszává, néhány hónappal tragikus repülőbalesete előtt.",
+    "versions": [
+      {
+        "label": "Ritchie Valens – Eredeti 1958-as verzió",
+        "note": "Az eredeti latin rock & roll klasszikus."
+      },
+      {
+        "label": "Los Lobos – 1987-es filmzene",
+        "note": "A Ritchie Valens életéről szóló film világsikerű betétdala."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 11,
+    "title": "What a Wonderful World / Mack the Knife",
+    "artist": "Bobby Darin",
+    "year": 1959,
+    "genre": "Swing / Pop",
+    "origin": "USA / Németország",
+    "iconic_lyric": "Oh, the shark, babe, has such teeth, dear, and it shows them pearly white...",
+    "history": "Kurt Weill és Bertolt Brecht 1928-as német Koldusopera-betétdalából (Die Moritat von Mackie Messer) Bobby Darin csinált 1959-ben fergeteges, egyre emelkedő hangnemű swing-világsikert.",
+    "versions": [
+      {
+        "label": "Bobby Darin – 1959-es Grammy-díjas felvétel",
+        "note": "A folyamatos hangnemváltásokkal fokozott big band csúcsteljesítmény."
+      },
+      {
+        "label": "Ella Fitzgerald – Élő berlini koncert (1960)",
+        "note": "Legendás improvizáció, amikor elfelejtette a szöveget és helyben költött újat."
+      }
+    ]
+  },
+  {
+    "decade": "1950s",
+    "rank": 12,
+    "title": "Hound Dog",
+    "artist": "Elvis Presley",
+    "year": 1956,
+    "genre": "Rock & Roll",
+    "origin": "USA",
+    "iconic_lyric": "You ain't nothin' but a hound dog, cryin' all the time...",
+    "history": "Eredetileg Big Mama Thornton énekelte 1952-ben blues stílusban, majd Elvis Presley 1956-os televíziós fellépése és kislemeze tette az 50-es évek legnagyobb eladási rekordjává.",
+    "versions": [
+      {
+        "label": "Elvis Presley – Milton Berle Show (1956)",
+        "note": "A botrányt és hisztériát kiváltó tévéfellépés."
+      },
+      {
+        "label": "Big Mama Thornton – Eredeti 1952-es verzió",
+        "note": "Az erőteljes blues-gyökerek."
+      }
+    ]
+  }
+]
