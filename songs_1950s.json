@@ -14843,6 +14843,45 @@
         "note": "Az Atlantic Records történetének addigi legsikeresebb kislemeze lett az USA-ban."
       }
     ]
+  },
+    [
+  {
+    "decade": "1970s",
+    "rank": 880,
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genre": "Soft Rock / Pop Rock",
+    "origin": "Egyesült Királyság / Egyesült Államok",
+    "iconic_lyric": "Thunder only happens when it's raining, players only love you when they're playing...",
+    "history": "Stevie Nicks szerzeménye a zenekar korszakalkotó Rumours című albumáról, amely hipnotikus basszus- és dobritmusával, valamint lágy, mégis feszült hangulatával a zenekar egyetlen amerikai listavezető (#1) kislemeze lett.",
+    "versions": [
+      {
+        "label": "Fleetwood Mac – 1977-es stúdióverzió",
+        "note": "Több mint négy évtizeddel később, 2020-ban egy virális TikTok-videónak köszönhetően újra felkerült a slágerlistákra, és átlépte a 3 milliárdos lejátszást a Spotify-on."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 881,
+    "title": "My Sweet Lord",
+    "artist": "George Harrison / Billy Preston",
+    "year": 1970,
+    "genre": "Folk Rock / Gospel Rock",
+    "origin": "Egyesült Királyság / Egyesült Államok",
+    "iconic_lyric": "My sweet Lord, hm, my Lord, hm, my Lord, I really want to see you...",
+    "history": "George Harrison írta és eredetileg jó barátjának, Billy Prestonnak adta az Encouraging Words (1970) című albumára, majd néhány hónappal később maga is megjelentette az All Things Must Pass lemezen, amellyel első volt Beatles-tagként ért el szólóban világméretű #1 sikert.",
+    "versions": [
+      {
+        "label": "George Harrison – 1970-es stúdióverzió",
+        "note": "Több mint 818 millió Spotify-lejátszással a zenész legnépszerűbb szólódala."
+      },
+      {
+        "label": "Billy Preston – Concert for George (2002-es élő verzió)",
+        "note": "Harrison halála után egy évvel Eric Clapton, Paul McCartney és Ringo Starr kíséretében adott előadás a YouTube-on közel 300 milliós megtekintést ért el."
+      }
+    ]
   }
 ]
 
