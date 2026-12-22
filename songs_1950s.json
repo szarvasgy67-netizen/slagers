@@ -9466,7 +9466,180 @@
         "note": "Latin Grammy-díjas 'Az év felvétele' győztes."
       }
     ]
+  },
+  [
+  {
+    "decade": "2010s",
+    "rank": 546,
+    "title": "Parecen Viernes",
+    "artist": "Marc Anthony",
+    "year": 2019,
+    "genre": "Salsa / Latin Pop",
+    "origin": "USA / Puerto Rico",
+    "iconic_lyric": "Parecen viernes todos los días desde que tú llegaste a mi vida...",
+    "history": "Az 'Opus' című album egyik legnagyobb slágere, amely a modern salsa egyik legnépszerűbb romantikus himnuszává vált és több százmilliós nézettséget ért el.",
+    "versions": [
+      {
+        "label": "Marc Anthony – 2019-es hivatalos videóklip",
+        "note": "Többszörös platinalemezes kislemez."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 547,
+    "title": "Pa'llá Voy",
+    "artist": "Marc Anthony",
+    "year": 2021,
+    "genre": "Salsa",
+    "origin": "USA / Puerto Rico",
+    "iconic_lyric": "Donde haya fiesta, pa'llá voy, donde haya rumba, ahí estoy...",
+    "history": "A Grammy-díjas 'Pa'llá Voy' album címadó dala, amely igazi életigenlő, táncparkettre szánt modern salsa energiaforrás.",
+    "versions": [
+      {
+        "label": "Marc Anthony – 2021-es hivatalos videóklip",
+        "note": "Grammy-díjas 'Legjobb trópusi latin album' címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 548,
+    "title": "Cartas Sobre la Mesa",
+    "artist": "Gilberto Santa Rosa",
+    "year": 2021,
+    "genre": "Salsa",
+    "origin": "Puerto Rico",
+    "iconic_lyric": "Vamos a poner las cartas sobre la mesa, hablemos claro...",
+    "history": "A 'Salsa úriembere' néven ismert Gilberto Santa Rosa egyik legnagyobb 2020-as évekbeli slágere, amely klasszikus hangszereléssel hódította meg a slágerlistákat.",
+    "versions": [
+      {
+        "label": "Gilberto Santa Rosa – 2021-es hivatalos videóklip",
+        "note": "Vezette a Billboard Tropical Airplay listáját."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 549,
+    "title": "Una Vida Pasada",
+    "artist": "Camilo & Carín León",
+    "year": 2024,
+    "genre": "Salsa / Latin Pop",
+    "origin": "Kolumbia / Mexikó",
+    "iconic_lyric": "Yo creo que en otra vida tú y yo fuimos algo...",
+    "history": "Két különböző latin műfaj sztárjának meglepő, de rendkívül sikeres közös salsa-dala, amely frissességet hozott a klasszikus ritmusok közé.",
+    "versions": [
+      {
+        "label": "Camilo & Carín León – 2024-es hivatalos videóklip",
+        "note": "A 'Cuatro' album egyik legnépszerűbb kislemeze."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 550,
+    "title": "Punta Cana",
+    "artist": "Marc Anthony",
+    "year": 2024,
+    "genre": "Salsa",
+    "origin": "USA / Puerto Rico",
+    "iconic_lyric": "Vámonos pa' Punta Cana, a olvidar lo que pasó mañana...",
+    "history": "A 'Muévense' album húzódala, amely a hagyományos rézfúvós hangzást és a karibi nyaralások felszabadult hangulatát ötvözi.",
+    "versions": [
+      {
+        "label": "Marc Anthony – 2024-es hivatalos videóklip",
+        "note": "A Billboard Tropical listájának élmezőnyében szerepelt."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 551,
+    "title": "Tú Con Él",
+    "artist": "Rauw Alejandro",
+    "year": 2024,
+    "genre": "Salsa / Urbano",
+    "origin": "Puerto Rico",
+    "iconic_lyric": "Tú con él y yo pensando en ti otra vez...",
+    "history": "Frankie Ruiz klasszikusának modern feldolgozása a 'Cosa Nuestra' albumról, amellyel Rauw Alejandro a fiatalabb generációval is megszerettette a klasszikus salsát.",
+    "versions": [
+      {
+        "label": "Rauw Alejandro – 2024-es stúdióverzió",
+        "note": "Tiszteletadás Frankie Ruiz 1985-ös salsa klasszikusa előtt."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 552,
+    "title": "Loco x Volver (Versión Salsa)",
+    "artist": "Maluma & Grupo Niche",
+    "year": 2024,
+    "genre": "Salsa",
+    "origin": "Kolumbia",
+    "iconic_lyric": "Estoy loco por volver a besarte otra vez...",
+    "history": "A világsztár Maluma és a legendás kolumbiai salsa zenekar, a Grupo Niche közös dala, amely hamisítatlan Cali-stílusú salsát hozott a mainstream popba.",
+    "versions": [
+      {
+        "label": "Maluma & Grupo Niche – 2024-es hivatalos verzió",
+        "note": "Kolumbiai szuperprodukció két generáció ikonjaival."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 553,
+    "title": "Baile Inolvidable",
+    "artist": "Bad Bunny",
+    "year": 2025,
+    "genre": "Salsa / Latin Urbano",
+    "origin": "Puerto Rico",
+    "iconic_lyric": "Un baile inolvidable que nunca se va a borrar...",
+    "history": "A 'Debí Tirar Más Fotos' album egyik legnagyobb meglepetése és sikere: Bad Bunny élő zenekari hangszereléssel tisztelgett Puerto Rico salsa-öröksége előtt.",
+    "versions": [
+      {
+        "label": "Bad Bunny – 2025-ös hivatalos videóklip",
+        "note": "Globális slágerlistás darab, amely vezette a trópusi listákat."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 554,
+    "title": "Como en el Idilio",
+    "artist": "Marc Anthony & Nathy Peluso",
+    "year": 2026,
+    "genre": "Salsa",
+    "origin": "USA / Argentína",
+    "iconic_lyric": "Vivimos como en el idilio, bailando hasta el amanecer...",
+    "history": "A salsa királya és az extravagáns argentin énekesnő tüzes, szenvedélyes duettje, amely a klasszikus New York-i salsa hangulatát idézi.",
+    "versions": [
+      {
+        "label": "Marc Anthony & Nathy Peluso – 2026-os hivatalos videóklip",
+        "note": "2026 egyik legnagyobb latin zenei kollaborációja."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 555,
+    "title": "Te Dedico",
+    "artist": "Carlos Vives",
+    "year": 2026,
+    "genre": "Salsa / Tropipop",
+    "origin": "Kolumbia",
+    "iconic_lyric": "Te dedico cada nota de esta canción de amor...",
+    "history": "Carlos Vives vidám, trópusi ritmusokkal átszőtt salsa-slágere, amely azonnal a latin rádiók és tánciskolák egyik kedvencévé vált.",
+    "versions": [
+      {
+        "label": "Carlos Vives – 2026-os hivatalos videóklip",
+        "note": "Trópusi slágerlistás kislemez."
+      }
+    ]
   }
+]
+
 ]
 
 
