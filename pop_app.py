@@ -1026,71 +1026,79 @@ with tab_avatar:
             "style": "Lassú, füstös éjszakai jazz-ballada, nagybőgő, seprűs dob, zongora és szaxofonszóló",
             "signature": "Intim suttogás a verzében, majd libabőrös, erőteljes soul-kitörés a fináléban",
             "suno_prompt": "Smoky late-night jazz lounge ballad, velvety deep female alto vocals, upright double bass, brushed drums, warm Rhodes piano, soulful saxophone solo, intimate club vibe"
-        },"signature": "Hipnotikus, ismétlődő szintetizátor-riff és drámai refrén-robbanás",
-"suno_prompt": "1980s dark synthpop new wave, melancholic deep male baritone vocals, analog Moog bassline, gated reverb snare drum machine, atmospheric retro synthesizers"
-},
-"🎻 A Táncdalfesztivál Legendája (60-as évekbeli magyar nagyzenekar)": {
-"voice": "Elegáns, tiszta artikulációjú, érzelmes klasszikus táncdalénekes",
-"style": "1968-as budapesti stúdió-nagyzenekar: vonóskar, fúvósok, hammond orgona és elegáns keringő/beat lüktetés",
-"signature": "Teátrális kézmozdulatokat idéző, felemelő nagyzenekari finálé",
-"suno_prompt": "1960s classic European festival pop, elegant dramatic crooner vocals, lush orchestral strings, brass section, vintage Hammond organ, nostalgic vinyl warmth"
-},
-"🎸 A Rekedtes Blues-Vándor (Delta & Akusztikus Rock)": {
-"voice": "Élettől megfáradt, karcos, mélyről jövő rekedtes blues-hang",
-"style": "Nyers akusztikus slide-gitár, lábdobogás, síró szájharmonika és tábortűz-hangulat",
-"signature": "Lassú, súlyos gitárpengetés, minden egyes szónak súlya van",
-"suno_prompt": "Gritty acoustic Delta blues rock, raspy weathered male vocals, resonator slide guitar, stomping foot percussion, wailing harmonica, raw live recording"
-},
-"💃 A Modern Latin & Salsa Szupersztár (Karibi fesztivál)": {
-"voice": "Szenvedélyes, energikus, ritmusos latin pop- és salsa-énekes",
-"style": "Forró karibi salsa és modern latin pop: kongák, timbales, tüzes trombiták és táncolható montuno zongora",
-"signature": "Tüzes fúvós-kiállások és ellenállhatatlan tánctéri ritmusváltás",
-"suno_prompt": "Vibrant modern Latin salsa fusion, passionate energetic vocals, syncopated piano montuno, fiery brass trumpets, congas, timbales, tropical dancefloor groove"
-}
-if all_songs:
-sorted_av_songs = sorted(
-all_songs,
-key=lambda x: (x.get("artist", ""), x.get("year", 9999), x.get("title", ""))
-)
-song_labels_av = [
-f"{s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '?')}) [{s.get('decade', '?')}]"
-for s in sorted_av_songs
-]
-default_av_idx = 0
-cur_s_av = st.session_state.get("current_selected_song")
-if cur_s_av:
-for idx, item in enumerate(sorted_av_songs):
-if item.get("artist") == cur_s_av.get("artist") and item.get("title") == cur_s_av.get("title"):
-default_av_idx = idx
-break
-av_c1, av_c2 = st.columns(2)
-with av_c1:
-sel_av_song_idx = st.selectbox(
-"1️⃣ Válaszd ki az eredeti slágert:",
-range(len(sorted_av_songs)),
-index=default_av_idx,
-format_func=lambda i: song_labels_av[i],
-key="avatar_song_select"
-)
-with av_c2:
-chosen_avatar_name = st.selectbox(
-"2️⃣ Válaszd ki az új előadó Avatárt & Stílust:",
-list(AVATAR_PROFILES.keys()),
-key="avatar_profile_select"
-)
-orig_song = sorted_av_songs[sel_av_song_idx]
-av_data = AVATAR_PROFILES[chosen_avatar_name]
-with st.container(border=True):
-st.markdown(f"#### 🎛️ Stúdió Koncepció: {orig_song.get('title')} ➡️ {chosen_avatar_name}")
-st.markdown(
-f"- Eredeti verzió: {orig_song.get('artist')} ({orig_song.get('year')}, {orig_song.get('genre')})\n"
-f"- Új énekkarakter: {av_data['voice']}\n"
-f"- Új hangszerelés: {av_data['style']}\n"
-f"- Jellegzetes stúdió-csavar: {av_data['signature']}"
-)
-st.caption("Tiszta, szerzői jog-biztos stílusleíró Udio / Suno Custom módhoz (előadónév nélkül):")
-st.code(av_data["suno_prompt"], language="text")
+        },
         "🎹 A 80-as Évek Szintipop Úttörője (Neon & New Wave)": {
             "voice": "Melankolikus, mély férfi bariton, visszhangosított (reverb) stúdióhangzással",
             "style": "1984-es analóg szintipop, lüktető basszusszinti, elektronikus dobgép és hideg neon-hangulat",
+            "signature": "Hipnotikus, ismétlődő szintetizátor-riff és drámai refrén-robbanás",
+            "suno_prompt": "1980s dark synthpop new wave, melancholic deep male baritone vocals, analog Moog bassline, gated reverb snare drum machine, atmospheric retro synthesizers"
+        },
+        "🎻 A Táncdalfesztivál Legendája (60-as évekbeli magyar nagyzenekar)": {
+            "voice": "Elegáns, tiszta artikulációjú, érzelmes klasszikus táncdalénekes",
+            "style": "1968-as budapesti stúdió-nagyzenekar: vonóskar, fúvósok, hammond orgona és elegáns keringő/beat lüktetés",
+            "signature": "Teátrális kézmozdulatokat idéző, felemelő nagyzenekari finálé",
+            "suno_prompt": "1960s classic European festival pop, elegant dramatic crooner vocals, lush orchestral strings, brass section, vintage Hammond organ, nostalgic vinyl warmth"
+        },
+        "🎸 A Rekedtes Blues-Vándor (Delta & Akusztikus Rock)": {
+            "voice": "Élettől megfáradt, karcos, mélyről jövő rekedtes blues-hang",
+            "style": "Nyers akusztikus slide-gitár, lábdobogás, síró szájharmonika és tábortűz-hangulat",
+            "signature": "Lassú, súlyos gitárpengetés, minden egyes szónak súlya van",
+            "suno_prompt": "Gritty acoustic Delta blues rock, raspy weathered male vocals, resonator slide guitar, stomping foot percussion, wailing harmonica, raw live recording"
+        },
+        "💃 A Modern Latin & Salsa Szupersztár (Karibi fesztivál)": {
+            "voice": "Szenvedélyes, energikus, ritmusos latin pop- és salsa-énekes",
+            "style": "Forró karibi salsa és modern latin pop: kongák, timbales, tüzes trombiták és táncolható montuno zongora",
+            "signature": "Tüzes fúvós-kiállások és ellenállhatatlan tánctéri ritmusváltás",
+            "suno_prompt": "Vibrant modern Latin salsa fusion, passionate energetic vocals, syncopated piano montuno, fiery brass trumpets, congas, timbales, tropical dancefloor groove"
+        }
+    }
+
+    if all_songs:
+        sorted_av_songs = sorted(
+            all_songs,
+            key=lambda x: (x.get("artist", ""), x.get("year", 9999), x.get("title", ""))
+        )
+        song_labels_av = [
+            f"{s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '?')}) [{s.get('decade', '?')}]"
+            for s in sorted_av_songs
+        ]
+
+        default_av_idx = 0
+        cur_s_av = st.session_state.get("current_selected_song")
+        if cur_s_av:
+            for idx, item in enumerate(sorted_av_songs):
+                if item.get("artist") == cur_s_av.get("artist") and item.get("title") == cur_s_av.get("title"):
+                    default_av_idx = idx
+                    break
+
+        av_c1, av_c2 = st.columns(2)
+        with av_c1:
+            sel_av_song_idx = st.selectbox(
+                "1️⃣ Válaszd ki az eredeti slágert:",
+                range(len(sorted_av_songs)),
+                index=default_av_idx,
+                format_func=lambda i: song_labels_av[i],
+                key="avatar_song_select"
+            )
+        with av_c2:
+            chosen_avatar_name = st.selectbox(
+                "2️⃣ Válaszd ki az új előadó Avatárt & Stílust:",
+                list(AVATAR_PROFILES.keys()),
+                key="avatar_profile_select"
+            )
+
+        orig_song = sorted_av_songs[sel_av_song_idx]
+        av_data = AVATAR_PROFILES[chosen_avatar_name]
+
+        with st.container(border=True):
+            st.markdown(f"#### 🎛️ Stúdió Koncepció: *{orig_song.get('title')}* ➡️ {chosen_avatar_name}")
+            st.markdown(
+                f"- **Eredeti verzió:** {orig_song.get('artist')} ({orig_song.get('year')}, *{orig_song.get('genre')}*)\n"
+                f"- **Új énekkarakter:** {av_data['voice']}\n"
+                f"- **Új hangszerelés:** {av_data['style']}\n"
+                f"- **Jellegzetes stúdió-csavar:** {av_data['signature']}"
+            )
+
+        st.caption("Tiszta, szerzői jog-biztos stílusleíró AI zene-generátorokhoz:")
+        st.code(av_data["suno_prompt"], language="text")
 
