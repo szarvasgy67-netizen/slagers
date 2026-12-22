@@ -126,7 +126,7 @@ tab_browse, tab_radio, tab_add, tab_history, tab_press, tab_avatar = st.tabs([
     "📻 Sláger Rádió (Folyamatos)",
     "➕ Új Sláger Hozzáadása",
     "🕰️ Zenei Időutazás & Kvíz",
-    "📰 Sajtóvisszhang & Portré",
+    "📰 Sajtóvisszhang & Portré"
 ])
 # ==============================================================================
 # 1. FÜL: SLÁGEREK BÖNGÉSZÉSE + MEGLEPETÉS SLÁGER RÁDIÓ
