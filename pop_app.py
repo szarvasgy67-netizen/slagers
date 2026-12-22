@@ -85,6 +85,21 @@ def build_chords_url(artist, title):
     q = clean_query(f"{artist} {title}")
     return "https://ultimate-guitar.com" + q
 
+AVAILABLE_GEMINI_MODELS = {
+    "⚡ Automatikus (Legjobb elérhető modell)": [
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-4-neon",
+        "gemini-3.5-flash"
+    ],
+    "🚀 Gemini 4 Hydrogen (Gyors, általános csúcsmodell)": ["gemini-4-hydrogen"],
+    "✨ Gemini 3.8 Flash (Kreatív és részletes elemzésekhez)": ["gemini-3.8-flash"],
+    "💨 Gemini 3.5 Flash-Lite (Villámgyors, nagy kvótás)": ["gemini-3.5-flash-lite"],
+    "🧠 Gemini 4 Neon (Mélyebb zenei és sajtóelemzéshez)": ["gemini-4-neon"],
+    "💎 Gemini 4 Carbon (Legmagasabb elemzői szint)": ["gemini-4-carbon"]
+}
+
 def call_gemini_optional(prompt_text):
     api_key = st.session_state.get("user_gemini_key", "").strip()
     if not api_key:
@@ -94,6 +109,35 @@ def call_gemini_optional(prompt_text):
             api_key = ""
     if not api_key:
         return None
+
+    selected_label = st.session_state.get("selected_gemini_model", "⚡ Automatikus (Legjobb elérhető modell)")
+    primary_list = AVAILABLE_GEMINI_MODELS.get(selected_label, ["gemini-4-hydrogen"])
+    fallback_list = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-4-neon"]
+    
+    # Összefűzzük a választott modellt a tartalékokkal duplikáció nélkül
+    models_to_try = list(dict.fromkeys(primary_list + fallback_list))
+    base_api = "https://generativelanguage.googleapis.com"
+    last_err = ""
+
+    for model_name in models_to_try:
+        try:
+            endpoint = f"{base_api}/v1beta/models/{model_name}:generateContent?key={api_key}"
+            payload = json.dumps({
+                "contents": [{"parts": [{"text": prompt_text}]}]
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                endpoint, data=payload, headers={"Content-Type": "application/json"}
+            )
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                return f"{text}\n\n---\n*🤖 Generálva ezzel a modellel: `{model_name}`*"
+        except Exception as e:
+            last_err = f"{model_name}: {e}"
+            continue
+
+    return f"⚠️ AI kapcsolati hiba (minden modellnél): {last_err}"
+
 
     try:
         base_api = "https://googleapis.com"
