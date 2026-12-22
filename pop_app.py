@@ -121,7 +121,7 @@ st.markdown(
     "Frank Sinatrától és az Illéstől a Queenen át a modern klasszikusokig."
 )
 
-tab_browse, tab_radio, tab_add, tab_history, tab_press, tab_avatar = st.tabs([
+tab_browse, tab_radio, tab_add, tab_history, tab_press = st.tabs([
     "🎵 Slágerek Böngészése",
     "📻 Sláger Rádió (Folyamatos)",
     "➕ Új Sláger Hozzáadása",
