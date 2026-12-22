@@ -226,8 +226,8 @@ with tab_browse:
 with tab_radio:
     st.subheader("📻 Sláger Rádió – Folyamatos Zenehallgatás")
     st.markdown(
-        "Állítsd be a rádiót **kedvenc zenekarodra** vagy egy **műfajra**, és hallgasd a dalokat "
-        "egymás után megállás nélkül, vagy lépkedj a lejátszási sorban!"
+        "Állítsd be a rádiót **kedvenc zenekarodra** vagy egy **műfajra**, és indítsd el a dalt "
+        "közvetlenül a beágyazott lejátszóban!"
     )
 
     r_col1, r_col2 = st.columns([1, 2])
@@ -274,15 +274,6 @@ with tab_radio:
         cur_idx = st.session_state.radio_idx % len(playlist)
         current_song = playlist[cur_idx]
 
-        # Összefűzött YouTube lejátszási sor (ha vannak konkrét YouTube ID-k a listában)
-        yt_ids = []
-        for s in playlist:
-            u = s.get("youtube_url", "")
-            if "watch?v=" in u:
-                yt_ids.append(u.split("watch?v=")[1].split("&")[0])
-            elif "youtu.be/" in u:
-                yt_ids.append(u.split("youtu.be/")[1].split("?")[0])
-
         with st.container(border=True):
             st.markdown(f"### 📡 Adásban: **{station_name}** ({len(playlist)} dal a műsorlistán)")
             st.markdown(
@@ -311,29 +302,28 @@ with tab_radio:
                 yt_direct = current_song.get("youtube_url", "").strip()
                 if not ("watch?v=" in yt_direct or "youtu.be/" in yt_direct):
                     yt_direct = build_yt_url(f"{current_song.get('artist', '')} {current_song.get('title', '')} official")
-                st.link_button("▶️ Indítás YouTube-on", yt_direct, use_container_width=True)
+                st.link_button("↗️ Megnyitás új lapon", yt_direct, use_container_width=True)
 
-            # Beágyazott videó, ha van közvetlen YouTube linkje a dalnak
+            # Beágyazott lejátszó MINDEN dalhoz (ha van direkt link, azt játssza; ha nincs, keresési lejátszót ágyaz be)
             cur_yt = current_song.get("youtube_url", "").strip()
             if "watch?v=" in cur_yt or "youtu.be/" in cur_yt:
                 st.video(cur_yt)
+            else:
+                search_q_embed = clean_query(f"{current_song.get('artist', '')} {current_song.get('title', '')}")
+                embed_url = f"https://youtube.com{search_q_embed}"
+                st.components.v1.iframe(embed_url, height=400)
 
-            # Ha több dalnak is van konkrét YouTube ID-ja, automatikus folyamatos YouTube Mix gomb
-            if len(yt_ids) >= 2:
-                mix_url = "https://youtube.com" + ",".join(yt_ids[:50])
-                st.info("💡 **Tipp folyamatos lejátszáshoz:** Az alábbi gombbal egyetlen kattintással elindíthatod az egész lejátszási listát megállás nélkül a YouTube-on!")
-                st.link_button(f"🎶 Teljes {station_name} lejátszási lista indítása (Folyamatos)", mix_url, use_container_width=True)
-
-        st.markdown("#### 📋 Következő dalok a műsorlistán (kattints a választáshoz):")
+        st.markdown("#### 📋 Következő dalok a műsorlistán (kattints a kiválasztáshoz):")
         for idx, item in enumerate(playlist):
             prefix = "🔊 **MOST SZÓL:** " if idx == cur_idx else f"{idx + 1}. "
             col_list1, col_list2 = st.columns([4, 1])
             with col_list1:
                 st.markdown(f"{prefix}**{item.get('artist')}** – {item.get('title')} ({item.get('year', '')}) • *{item.get('genre', '')}*")
             with col_list2:
-                if st.button("▶️ Lejátszás", key=f"play_rad_{idx}", use_container_width=True):
+                if st.button("▶️ Kiválaszt", key=f"play_rad_{idx}", use_container_width=True):
                     st.session_state.radio_idx = idx
                     st.rerun()
+
 
 # ==============================================================================
 # 3. FÜL: ÚJ SLÁGER HOZZÁADÁSA
