@@ -5,6 +5,7 @@ import random
 import glob
 import json
 import os
+import urllib.request
 from collections import Counter
 
 # 1. Oldalbeállítás (Mindig az első Streamlit parancs!)
@@ -74,15 +75,40 @@ def clean_query(text):
 
 def build_yt_url(query_text):
     q = clean_query(query_text)
-    return "https://youtube.com" + "/results?search_query=" + q
+    return "https://youtube.com" + q
 
 def build_lyrics_url(artist, title):
     q = clean_query(f"{artist} {title} lyrics")
-    return "https://genius.com" + "/search?q=" + q
+    return "https://genius.com" + q
 
 def build_chords_url(artist, title):
     q = clean_query(f"{artist} {title}")
-    return "https://ultimate-guitar.com" + "/search.php?search_type=title&value=" + q
+    return "https://ultimate-guitar.com" + q
+
+def call_gemini_optional(prompt_text):
+    api_key = st.session_state.get("user_gemini_key", "").strip()
+    if not api_key:
+        try:
+            api_key = st.secrets.get("GEMINI_API_KEY", "")
+        except Exception:
+            api_key = ""
+    if not api_key:
+        return None
+
+    try:
+        base_api = "https://googleapis.com"
+        endpoint = f"{base_api}/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        payload = json.dumps({
+            "contents": [{"parts": [{"text": prompt_text}]}]
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            endpoint, data=payload, headers={"Content-Type": "application/json"}
+        )
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            return data["candidates"][0]["content"]["parts"][0]["text"]
+    except Exception as e:
+        return f"⚠️ AI kapcsolati hiba: {e}"
 
 if "added_songs" not in st.session_state:
     st.session_state.added_songs = []
@@ -95,11 +121,13 @@ st.markdown(
     "Frank Sinatrától és az Illéstől a Queenen át a modern klasszikusokig."
 )
 
-tab_browse, tab_radio, tab_add, tab_history = st.tabs([
+tab_browse, tab_radio, tab_add, tab_history, tab_press, tab_avatar = st.tabs([
     "🎵 Slágerek Böngészése",
     "📻 Sláger Rádió (Folyamatos)",
     "➕ Új Sláger Hozzáadása",
-    "🕰️ Zenei Időutazás & Kvíz"
+    "🕰️ Zenei Időutazás & Kvíz",
+    "📰 Sajtóvisszhang & Portré",
+    "🎭 AI Avatár & Stílus Stúdió"
 ])
 # ==============================================================================
 # 1. FÜL: SLÁGEREK BÖNGÉSZÉSE + MEGLEPETÉS SLÁGER RÁDIÓ
@@ -157,6 +185,7 @@ with tab_browse:
                 key="radio_pick"
             )
         song = song_options[chosen_label]
+        st.session_state["current_selected_song"] = song
 
         st.divider()
 
@@ -331,7 +360,6 @@ with tab_radio:
                 st.link_button("▶️ Indít", item_yt, use_container_width=True)
 
 
-
 # ==============================================================================
 # 3. FÜL: ÚJ SLÁGER HOZZÁADÁSA
 # ==============================================================================
@@ -416,7 +444,6 @@ with tab_add:
             mime="application/json",
             use_container_width=True
         )
-
 # ==============================================================================
 # 4. FÜL: ZENEI IDŐUTAZÁS, ELŐADÓI ÉLETMŰ & KVÍZ
 # ==============================================================================
@@ -577,6 +604,16 @@ with tab_history:
         {
             "q": "Melyik 1958-as rock & roll dal került fel a Voyager űrszondák aranylemezére az emberiség zenei örökségeként?",
             "options": ["Chuck Berry: Johnny B. Goode", "Bill Haley: Rock Around the Clock", "Elvis Presley: Jailhouse Rock", "Little Richard: Tutti Frutti"],
+    POP_CURATED_Q = [
+        {
+            "q": "Melyik 1958-as olasz dal lett az első nem angol nyelvű szerzemény, amely elnyerte az Év Dala Grammy-díjat?",
+            "options": ["Domenico Modugno: Nel blu, dipinto di blu (Volare)", "Édith Piaf: Hymne à l'amour", "Jacques Brel: Ne me quitte pas", "Ritchie Valens: La Bamba"],
+            "answer": "Domenico Modugno: Nel blu, dipinto di blu (Volare)",
+            "info": "Az 1958-as Sanremói Dalfesztivál győztese az egész világon letarolta a slágerlistákat."
+        },
+        {
+            "q": "Melyik 1958-as rock & roll dal került fel a Voyager űrszondák aranylemezére az emberiség zenei örökségeként?",
+            "options": ["Chuck Berry: Johnny B. Goode", "Bill Haley: Rock Around the Clock", "Elvis Presley: Jailhouse Rock", "Little Richard: Tutti Frutti"],
             "answer": "Chuck Berry: Johnny B. Goode",
             "info": "Carl Sagan csapata választotta be 1977-ben a csillagközi utazásra induló aranylemezre."
         },
@@ -655,3 +692,298 @@ with tab_history:
                 st.success(f"🎉 Telitalálat! **{pcq['answer']}**\n\n💡 {pcq['info']}")
             else:
                 st.error(f"❌ Nem talált. A helyes válasz: **{pcq['answer']}**\n\n💡 {pcq['info']}")
+# ==============================================================================
+# 5. FÜL: SAJTÓVISSZHANG, STATISZTIKA & ELŐADÓI PORTRÉ
+# ==============================================================================
+with tab_press:
+    st.header("📰 Sajtóvisszhang, Statisztikák & Előadói Portré")
+    st.markdown(
+        "Válassz ki egy dalt a gyűjteményből, és nézd meg az előadó publikus történetét, "
+        "a korabeli kritikai fogadtatást és a slágerlista-statisztikákat!"
+    )
+
+    with st.sidebar:
+        st.divider()
+        st.markdown("### 🤖 AI Stúdió Beállítás")
+        st.text_input(
+            "Gemini API kulcs (opcionális):",
+            type="password",
+            key="user_gemini_key",
+            help="Ha megadsz egy Google AI Studio kulcsot (vagy beteszed a Secrets-be GEMINI_API_KEY néven), élő sajtóelemzést és egyedi avatár-átiratokat generál."
+        )
+
+    if all_songs:
+        sorted_for_select = sorted(
+            all_songs,
+            key=lambda x: (x.get("artist", ""), x.get("year", 9999), x.get("title", ""))
+        )
+        press_labels = [
+            f"{s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '?')}) [{s.get('decade', '?')} #{s.get('rank', '?')}]"
+            for s in sorted_for_select
+        ]
+
+        default_press_idx = 0
+        cur_s = st.session_state.get("current_selected_song")
+        if cur_s:
+            for idx, item in enumerate(sorted_for_select):
+                if item.get("artist") == cur_s.get("artist") and item.get("title") == cur_s.get("title"):
+                    default_press_idx = idx
+                    break
+
+        sel_press_idx = st.selectbox(
+            "Válassz egy dalt az elemzéshez:",
+            range(len(sorted_for_select)),
+            index=default_press_idx,
+            format_func=lambda i: press_labels[i],
+            key="press_song_select"
+        )
+        p_song = sorted_for_select[sel_press_idx]
+        p_artist = p_song.get("artist", "Ismeretlen")
+        p_title = p_song.get("title", "Ismeretlen")
+        p_year = p_song.get("year", "?")
+        p_decade = p_song.get("decade", "?")
+        p_genre = p_song.get("genre", "Egyéb")
+        p_origin = p_song.get("origin", "Ismeretlen")
+
+        # Katalógus-szintű statisztikák az előadóról
+        artist_catalog = [s for s in all_songs if s.get("artist") == p_artist]
+        best_rank = min((s.get("rank", 999) for s in artist_catalog), default="?")
+        active_years = sorted({s.get("year") for s in artist_catalog if isinstance(s.get("year"), int)})
+        span_str = (
+            f"{active_years[0]}–{active_years[-1]}"
+            if len(active_years) > 1
+            else (str(active_years[0]) if active_years else str(p_year))
+        )
+
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Slágerek a gyűjteményben", f"{len(artist_catalog)} dal")
+        m2.metric("Legjobb évtizedes helyezés", f"#{best_rank}")
+        m3.metric("Időszak a listán", span_str)
+        m4.metric("Műfaj / Régió", f"{p_genre} ({p_origin})")
+
+        st.divider()
+
+        col_bio, col_press = st.columns(2)
+
+        with col_bio:
+            with st.container(border=True):
+                st.subheader(f"👤 Előadói portré: {p_artist}")
+                st.markdown(
+                    f"**Származás:** {p_origin} | **Meghatározó korszak:** {p_decade}\n\n"
+                    f"A(z) **{p_artist}** a(z) **{p_genre}** műfaj kiemelkedő alakja, amely összesen "
+                    f"**{len(artist_catalog)}** ikonikus felvétellel szerepel a gyűjteményben. "
+                    f"A kiválasztott *{p_title}* ({p_year}) a(z) {p_decade} évtized **#{p_song.get('rank', '?')}.** "
+                    f"legjelentősebb slágereként került be a válogatásba."
+                )
+                if len(artist_catalog) > 1:
+                    other_titles = [s.get("title") for s in artist_catalog if s.get("title") != p_title][:5]
+                    st.info(f"**További kiemelt dalai a katalógusban:** {', '.join(other_titles)}")
+
+                wiki_q = clean_query(f"{p_artist} zenekar énekes wikipedia")
+                st.link_button(
+                    "🔎 Publikus életrajz keresése",
+                    f"https://google.com{wiki_q}",
+                    use_container_width=True
+                )
+
+        with col_press:
+            with st.container(border=True):
+                st.subheader("🗞️ Korabeli sajtóvisszhang & fogadtatás")
+                st.markdown(f"**Fókuszban:** *{p_artist} – {p_title}* ({p_year})")
+                st.write(p_song.get("history", "Nincs rögzített háttértörténet."))
+                if p_song.get("iconic_lyric"):
+                    st.caption(f"💬 A sajtó által legtöbbet idézett sor: *„{p_song['iconic_lyric']}”*")
+
+                review_q = clean_query(f"{p_artist} {p_title} review kritika")
+                st.link_button(
+                    "📰 Korabeli kritikák keresése",
+                    f"https://google.com{review_q}",
+                    use_container_width=True
+                )
+
+        st.divider()
+
+        cache_key_press = f"press_ai_{p_artist}_{p_title}"
+        if st.button("✨ Részletes Sajtóvisszhang, Statisztika & Életrajz generálása (AI)", type="primary", use_container_width=True, key="btn_ai_press"):
+            prompt_press = (
+                f"Írj egy magyar nyelvű, olvasmányos, szakmailag hiteles zenei magazin-összeállítást a következő dalról és előadóról:\n"
+                f"Előadó: {p_artist}\nDal: {p_title} ({p_year}, {p_genre}, {p_origin})\n"
+                f"Ismert háttér: {p_song.get('history', '')}\n\n"
+                f"Tagold pontosan erre a 3 részre:\n"
+                f"### 🎤 Az előadó / zenekar története\n"
+                f"(Megalakulás/indulás, legfontosabb publikus életrajzi adatok, áttörés, zenei örökség – 4-5 tömör pontban.)\n\n"
+                f"### 📰 Korabeli és későbbi sajtóvisszhang\n"
+                f"(Hogyan fogadták a kritikusok és a zenei szaklapok a megjelenéskor? Mit írt róla a korabeli sajtó, és hogyan változott a megítélése az évtizedek alatt?)\n\n"
+                f"### 📈 Slágerlista- és eladási statisztikák\n"
+                f"(Milyen listavezető helyezéseket ért el, milyen arany/platina minősítéseket vagy díjakat kapott, és hol használták fel filmekben vagy feldolgozásokban?)"
+            )
+            with st.spinner("Zenei archívumok és korabeli kritikák feldolgozása..."):
+                ai_res = call_gemini_optional(prompt_press)
+                if ai_res:
+                    st.session_state[cache_key_press] = ai_res
+                else:
+                    st.warning(
+                        "💡 **Tipp:** Add meg a bal oldali sávban a **Gemini API kulcsodat** (vagy tedd be a Streamlit Secrets-be `GEMINI_API_KEY` néven), "
+                        "és az AI valós időben megírja a teljes sajtótörténeti elemzést és az előadó részletes portréját! "
+                        "Addig is fentebb látod a katalógus-adatokból összeállított profilt."
+                    )
+
+        if cache_key_press in st.session_state:
+            with st.container(border=True):
+                st.markdown(st.session_state[cache_key_press])
+# ==============================================================================
+# 6. FÜL: „MI LENNE, HA?” AI AVATÁR & STÍLUS SZIMULÁTOR
+# ==============================================================================
+with tab_avatar:
+    st.header("🎭 „Mi lenne, ha?” – AI Zenei Avatár & Stílus Stúdió")
+    st.markdown(
+        "Válassz ki egy klasszikus slágert, és helyezd át egy teljesen más zenei univerzumba! "
+        "Nézd meg, hogyan szólna a dal egy **másik énekkarakter és zenei stílus** előadásában."
+    )
+
+    AVATAR_PROFILES = {
+        "👑 A Stadionrock Királya (70-es évekbeli teátrális tenor)": {
+            "voice": "4 oktávos, kristálytiszta, operai drámaisággal szárnyaló férfi tenor",
+            "style": "Szimfonikus stadionrock, többszólamú kórusbetétek, zongora-bevezető és torzított szólógitár",
+            "signature": "Közönségénekeltető 'Éó-ó!' kiállások, drámai tempóváltás a refrén előtt",
+            "suno_prompt": "1970s theatrical British stadium rock, soaring operatic male tenor vocals, grand piano, layered choir harmonies, dramatic electric guitar solo, anthemic arena sound"
+        },
+        "🎷 A Füstös Bár-Díva (Éjféli jazz & soul klub)": {
+            "voice": "Bársonyos, mély, enyhén fátyolos női alt hang, érzéki hajlításokkal",
+            "style": "Lassú, füstös éjszakai jazz-ballada, nagybőgő, seprűs dob, zongora és szaxofonszóló",
+            "signature": "Intim suttogás a verzében, majd libabőrös, erőteljes soul-kitörés a fináléban",
+            "suno_prompt": "Smoky late-night jazz lounge ballad, velvety deep female alto vocals, upright double bass, brushed drums, warm Rhodes piano, soulful saxophone solo, intimate club vibe"
+        },
+        "🎹 A 80-as Évek Szintipop Úttörője (Neon & New Wave)": {
+            "voice": "Melankolikus, mély férfi bariton, visszhangosított (reverb) stúdióhangzással",
+            "style": "1984-es analóg szintipop, lüktető basszusszinti, elektronikus dobgép és hideg neon-hangulat",
+            "signature": "Hipnotikus, ismétlődő szintetizátor-riff és drámai refrén-robbanás",
+            "suno_prompt": "1980s dark synthpop new wave, melancholic deep male baritone vocals, analog Moog bassline, gated reverb snare drum machine, atmospheric retro synthesizers"
+        },
+        "🎻 A Táncdalfesztivál Legendája (60-as évekbeli magyar nagyzenekar)": {
+            "voice": "Elegáns, tiszta artikulációjú, érzelmes klasszikus táncdalénekes",
+            "style": "1968-as budapesti stúdió-nagyzenekar: vonóskar, fúvósok, hammond orgona és elegáns keringő/beat lüktetés",
+            "signature": "Teátrális kézmozdulatokat idéző, felemelő nagyzenekari finálé",
+            "suno_prompt": "1960s classic European festival pop, elegant dramatic crooner vocals, lush orchestral strings, brass section, vintage Hammond organ, nostalgic vinyl warmth"
+        },
+        "🎸 A Rekedtes Blues-Vándor (Delta & Akusztikus Rock)": {
+            "voice": "Élettől megfáradt, karcos, mélyről jövő rekedtes blues-hang",
+            "style": "Nyers akusztikus slide-gitár, lábdobogás, síró szájharmonika és tábortűz-hangulat",
+            "signature": "Lassú, súlyos gitárpengetés, minden egyes szónak súlya van",
+            "suno_prompt": "Gritty acoustic Delta blues rock, raspy weathered male vocals, resonator slide guitar, stomping foot percussion, wailing harmonica, raw live recording"
+        },
+        "💃 A Modern Latin & Salsa Szupersztár (Karibi fesztivál)": {
+            "voice": "Szenvedélyes, energikus, ritmusos latin pop- és salsa-énekes",
+            "style": "Forró karibi salsa és modern latin pop: kongák, timbales, tüzes trombiták és táncolható montuno zongora",
+            "signature": "Tüzes fúvós-kiállások és ellenállhatatlan tánctéri ritmusváltás",
+            "suno_prompt": "Vibrant modern Latin salsa fusion, passionate energetic vocals, syncopated piano montuno, fiery brass trumpets, congas, timbales, tropical dancefloor groove"
+        },
+        "⚡ A 90-es Évek Magyar Alternatív & Grunge Lázadója": {
+            "voice": "Szarkasztikus, kissé flegma, mégis torokszorítóan őszinte költői énekhang",
+            "style": "Torzított gitárfalak, feszes basszusgitár, klubkoncertes nyers energia és hipnotikus szövegmondás",
+            "signature": "Csendes, ironikus verzék után robbanó, katartikus gitárzúzás a refrénben",
+            "suno_prompt": "1990s Eastern European alternative rock grunge, raw poetic baritone vocals, fuzzy distorted guitars, driving bassline, melancholic yet explosive live club energy"
+        }
+    }
+
+    if all_songs:
+        sorted_av_songs = sorted(
+            all_songs,
+            key=lambda x: (x.get("artist", ""), x.get("year", 9999), x.get("title", ""))
+        )
+        song_labels_av = [
+            f"{s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '?')}) [{s.get('decade', '?')}]"
+            for s in sorted_av_songs
+        ]
+
+        default_av_idx = 0
+        cur_s_av = st.session_state.get("current_selected_song")
+        if cur_s_av:
+            for idx, item in enumerate(sorted_av_songs):
+                if item.get("artist") == cur_s_av.get("artist") and item.get("title") == cur_s_av.get("title"):
+                    default_av_idx = idx
+                    break
+
+        av_c1, av_c2 = st.columns(2)
+        with av_c1:
+            sel_av_song_idx = st.selectbox(
+                "1️⃣ Válaszd ki az eredeti slágert:",
+                range(len(sorted_av_songs)),
+                index=default_av_idx,
+                format_func=lambda i: song_labels_av[i],
+                key="avatar_song_select"
+            )
+        with av_c2:
+            chosen_avatar_name = st.selectbox(
+                "2️⃣ Válaszd ki az új előadó Avatárt & Stílust:",
+                list(AVATAR_PROFILES.keys()),
+                key="avatar_profile_select"
+            )
+
+        orig_song = sorted_av_songs[sel_av_song_idx]
+        av_data = AVATAR_PROFILES[chosen_avatar_name]
+
+        with st.container(border=True):
+            st.markdown(f"### 🎛️ Stúdió Koncepció: *{orig_song.get('title')}* ➡️ {chosen_avatar_name}")
+            st.markdown(
+                f"- **Eredeti verzió:** {orig_song.get('artist')} ({orig_song.get('year')}, *{orig_song.get('genre')}*)\n"
+                f"- **Új énekkarakter:** {av_data['voice']}\n"
+                f"- **Új hangszerelés:** {av_data['style']}\n"
+                f"- **Jellegzetes stúdió-csavar:** {av_data['signature']}"
+            )
+
+        cache_key_av = f"av_ai_{orig_song.get('artist')}_{orig_song.get('title')}_{chosen_avatar_name[:12]}"
+        if st.button("🚀 Átalakítás indítása & Feldolgozás megtervezése", type="primary", use_container_width=True, key="btn_run_avatar"):
+            avatar_prompt = (
+                f"Te egy kreatív zenei producer vagy. Képzeld el, mi történne, ha a következő klasszikus dalt:\n"
+                f"Eredeti előadó: {orig_song.get('artist')} – {orig_song.get('title')} ({orig_song.get('year')}, eredeti műfaj: {orig_song.get('genre')})\n"
+                f"Ikonikus idézet: {orig_song.get('iconic_lyric', '')}\n"
+                f"Háttér: {orig_song.get('history', '')}\n\n"
+                f"teljesen áthangszerelné és előadná ez a zenei karakter:\n"
+                f"Avatár: {chosen_avatar_name}\n"
+                f"Hangkarakter: {av_data['voice']}\n"
+                f"Zenei stílus: {av_data['style']}\n\n"
+                f"Írj magyarul egy izgalmas, filmszerű stúdió-víziót 3 pontban:\n"
+                f"### 🎛️ 1. Hogyan szólna a dal a stúdióban? (Hangszerelés & Hangulat)\n"
+                f"(Írd le pontosan, hogyan indul a dal, mi történik a refrénnél, és hogyan változik meg az eredeti hangzás.)\n\n"
+                f"### 🎤 2. Újraértelmezett refrén / előadásmód\n"
+                f"(Mutass be egy rövid, 4-6 soros részletet vagy előadói instrukciót, ahogy ez az avatár énekelné a dal csúcspontját – zárójelben jelezve a zenei és vokális díszítéseket!)\n\n"
+                f"### 🗞️ 3. Képzeletbeli lemezkritika\n"
+                f"(Egy 2-3 mondatos szórakoztató kritika arról, hogyan fogadná a világ ezt a verziót.)"
+            )
+            with st.spinner("Stúdió-sávok újrakeverése és a feldolgozás megkomponálása..."):
+                ai_cover_text = call_gemini_optional(avatar_prompt)
+
+                if ai_cover_text:
+                    st.session_state[cache_key_av] = ai_cover_text
+                else:
+                    st.session_state[cache_key_av] = (
+                        f"### 🎛️ 1. Hogyan szólna a dal a stúdióban?\n"
+                        f"Az eredeti **{orig_song.get('year')}-es {orig_song.get('genre')}** alapokat teljesen félretesszük. "
+                        f"A dal új verziója a következő hangzásvilágra épül: **{av_data['style'].lower()}**. "
+                        f"Az éneket egy **{av_data['voice'].lower()}** viszi, a dal csúcspontján pedig megjelenik "
+                        f"a karakter védjegye: *{av_data['signature'].lower()}*.\n\n"
+                        f"### 🎤 2. Az előadás csúcspontja\n"
+                        f"> *„{orig_song.get('iconic_lyric') or orig_song.get('title')}...”*\n"
+                        f"> *(A tempó itt drámaian megváltozik, a hangszerelés kiteljesedik, és az új karakter teljesen a saját képére formálja a dallamot.)*\n\n"
+                        f"### 🗞️ 3. Képzeletbeli kritikusi visszhang\n"
+                        f"*„Merész húzás volt hozzányúlni {orig_song.get('artist')} klasszikusához, de ebben a feldolgozásban "
+                        f"a dal teljesen új jelentést kapott – egyszerre tiszteleg az eredeti előtt és teremt új műfajt.”*\n\n"
+                        f"*(💡 Tipp: Ha a bal oldali sávba beírsz egy ingyenes Gemini API kulcsot, az AI minden dalhoz és avatárhoz teljesen egyedi, részletes dalszöveg- és hangszerelési elemzést ír!)*"
+                    )
+
+        if cache_key_av in st.session_state:
+            with st.container(border=True):
+                st.markdown(st.session_state[cache_key_av])
+
+        st.divider()
+        st.markdown("#### 🎧 Szeretnéd ténylegesen meghallgatni ezt a verziót?")
+        st.caption(
+            "Másold ki az alábbi angol nyelvű zenei leírást (promptot), és illeszd be egy AI zene-generátorba "
+            "(pl. Suno vagy Udio), hogy hangban is elkészüljön a feldolgozás:"
+        )
+        suno_box = (
+            f"Cover / reimagined version of '{orig_song.get('title')}' originally by {orig_song.get('artist')}. "
+            f"Style: {av_data['suno_prompt']}."
+        )
+        st.code(suno_box, language="text")
