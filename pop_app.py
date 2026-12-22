@@ -226,8 +226,8 @@ with tab_browse:
 with tab_radio:
     st.subheader("📻 Sláger Rádió – Folyamatos Zenehallgatás")
     st.markdown(
-        "Állítsd be a rádiót **kedvenc zenekarodra** vagy egy **műfajra**, és hallgasd a dalokat "
-        "vagy lépkedj a műsorlistán!"
+        "Állítsd be a rádiót **kedvenc zenekarodra** vagy egy **műfajra**, és indítsd el a dalokat "
+        "vagy a folyamatos YouTube lejátszási listát!"
     )
 
     r_col1, r_col2 = st.columns([1, 2])
@@ -283,7 +283,6 @@ with tab_radio:
             if current_song.get("iconic_lyric"):
                 st.caption(f"💬 *„{current_song['iconic_lyric']}”*")
 
-            # Lejátszó vezérlőgombok
             b1, b2, b3, b4 = st.columns(4)
             with b1:
                 if st.button("⏮️ Előző dal", use_container_width=True, key="rad_prev"):
@@ -304,22 +303,18 @@ with tab_radio:
                     yt_direct = build_yt_url(f"{current_song.get('artist', '')} {current_song.get('title', '')} official")
                 st.link_button("▶️ Dal indítása YouTube-on", yt_direct, type="primary", use_container_width=True)
 
-            # Ha van konkrét videó URL a JSON-ban, beágyazza
             cur_yt = current_song.get("youtube_url", "").strip()
             if "watch?v=" in cur_yt or "youtu.be/" in cur_yt:
                 st.video(cur_yt)
 
-            # Folyamatos YouTube Mix / Rádió indítása az egész zenekarhoz vagy műfajhoz
             if radio_mode == "🎤 Zenekar / Előadó alapján":
-                mix_query = clean_query(f"{chosen_radio_artist} best songs mix playlist")
-                mix_link = f"https://youtube.com{mix_query}&sp=EgIQAw%253D%253D"
+                mix_link = build_yt_url(f"{chosen_radio_artist} best songs mix playlist") + "&sp=EgIQAw%253D%253D"
                 st.link_button(f"🎶 Folyamatos {chosen_radio_artist} lejátszási lista indítása a YouTube-on", mix_link, use_container_width=True)
             elif radio_mode == "🎸 Műfaj alapján":
-                mix_query = clean_query(f"{chosen_radio_genre} greatest hits mix playlist")
-                mix_link = f"https://youtube.com{mix_query}&sp=EgIQAw%253D%253D"
+                mix_link = build_yt_url(f"{chosen_radio_genre} greatest hits mix playlist") + "&sp=EgIQAw%253D%253D"
                 st.link_button(f"🎶 Folyamatos {chosen_radio_genre} rádió-mix indítása a YouTube-on", mix_link, use_container_width=True)
 
-        st.markdown("#### 📋 Következő dalok a műsorlistán (kattints a kiválasztáshoz):")
+        st.markdown("#### 📋 Műsorlista (kattints a dal kiválasztásához vagy indításához):")
         for idx, item in enumerate(playlist):
             prefix = "🔊 **MOST SZÓL:** " if idx == cur_idx else f"{idx + 1}. "
             col_list1, col_list2, col_list3 = st.columns([4, 1, 1])
@@ -335,27 +330,6 @@ with tab_radio:
                     item_yt = build_yt_url(f"{item.get('artist', '')} {item.get('title', '')}")
                 st.link_button("▶️ Indít", item_yt, use_container_width=True)
 
-
-
-            # Beágyazott lejátszó MINDEN dalhoz (ha van direkt link, azt játssza; ha nincs, keresési lejátszót ágyaz be)
-            cur_yt = current_song.get("youtube_url", "").strip()
-            if "watch?v=" in cur_yt or "youtu.be/" in cur_yt:
-                st.video(cur_yt)
-            else:
-                search_q_embed = clean_query(f"{current_song.get('artist', '')} {current_song.get('title', '')}")
-                embed_url = f"https://youtube.com{search_q_embed}"
-                st.components.v1.iframe(embed_url, height=400)
-
-        st.markdown("#### 📋 Következő dalok a műsorlistán (kattints a kiválasztáshoz):")
-        for idx, item in enumerate(playlist):
-            prefix = "🔊 **MOST SZÓL:** " if idx == cur_idx else f"{idx + 1}. "
-            col_list1, col_list2 = st.columns([4, 1])
-            with col_list1:
-                st.markdown(f"{prefix}**{item.get('artist')}** – {item.get('title')} ({item.get('year', '')}) • *{item.get('genre', '')}*")
-            with col_list2:
-                if st.button("▶️ Kiválaszt", key=f"play_rad_{idx}", use_container_width=True):
-                    st.session_state.radio_idx = idx
-                    st.rerun()
 
 
 # ==============================================================================
