@@ -75,15 +75,15 @@ def clean_query(text):
 
 def build_yt_url(query_text):
     q = clean_query(query_text)
-    return "https://youtube.com" + q
+    return "https://youtube.com" + "/results" + "?search_query=" + q
 
 def build_lyrics_url(artist, title):
     q = clean_query(f"{artist} {title} lyrics")
-    return "https://genius.com" + q
+    return "https://genius.com" + "/search" + "?q=" + q
 
 def build_chords_url(artist, title):
     q = clean_query(f"{artist} {title}")
-    return "https://ultimate-guitar.com" + q
+    return "https://ultimate-guitar.com" + "/search.php" + "?search_type=title&value=" + q
 
 AVAILABLE_GEMINI_MODELS = {
     "⚡ Automatikus (Legjobb elérhető modell)": [
