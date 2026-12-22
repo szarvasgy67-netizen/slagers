@@ -9,18 +9,18 @@ from collections import Counter
 
 # 1. Oldalbeállítás (Mindig az első Streamlit parancs!)
 st.set_page_config(
-    page_title="Könnyűzenei Világslágerek Top 100 (1950–2020s)",
+    page_title="Könnyűzenei Világslágerek Top 500 (1950–2020s)",
     page_icon="📻",
     layout="wide"
 )
 
-# 2. Jelszavas védelem (opcionális: ha nincs secrets.toml, alapértelmezett jelszóval megy)
+# 2. Jelszavas védelem (ha nem szeretnéd, ezt a blokkot nyugodtan törölheted)
 if "pop_authenticated" not in st.session_state:
     st.session_state.pop_authenticated = False
 
 if not st.session_state.pop_authenticated:
     pwd = st.text_input("Add meg a belépési jelszót:", type="password")
-    expected_pwd = st.secrets.get("APP_PASSWORD", "Hajni2026+-")
+    expected_pwd = st.secrets.get("APP_PASSWORD", "slager2026")
     if pwd == expected_pwd:
         st.session_state.pop_authenticated = True
         st.rerun()
@@ -46,12 +46,11 @@ GENRES = [
     "Rock & Roll", "Vocal Jazz / Swing", "Chanson", "Pop / Klasszikus Pop",
     "Rock / Klasszikus Rock", "Diszkó / Funk", "New Wave / Szintipop",
     "Hard Rock / Metal", "R&B / Soul", "Hip-Hop", "Indie / Alternatív",
-    "Elektronikus / Dance", "Latin Pop / Rock"
+    "Elektronikus / Dance", "Latin Pop / Rock", "Instrumentális / Jazz Fusion"
 ]
 
 def load_all_songs():
     songs = []
-    # Automatikusan beolvassa az összes songs_1950s.json, songs_1960s.json stb. fájlt
     json_files = sorted(glob.glob("songs_*.json"))
     if not json_files and os.path.exists("songs.json"):
         json_files = ["songs.json"]
@@ -83,7 +82,6 @@ def build_chords_url(artist, title):
     q = clean_query(f"{artist} {title}")
     return "https://ultimate-guitar.com" + "/search.php?search_type=title&value=" + q
 
-
 if "added_songs" not in st.session_state:
     st.session_state.added_songs = []
 
@@ -102,13 +100,13 @@ tab_browse, tab_add, tab_history = st.tabs([
 ])
 
 # ==============================================================================
-# 1. FÜL: SLÁGEREK BÖNGÉSZÉSE
+# 1. FÜL: SLÁGEREK BÖNGÉSZÉSE + MEGLEPETÉS SLÁGER RÁDIÓ
 # ==============================================================================
 with tab_browse:
     st.sidebar.header("🔍 Szűrés és Keresés")
     selected_decade = st.sidebar.selectbox("Évtized választása:", ["Összes évtized"] + DECADES)
     selected_origin = st.sidebar.selectbox("Régió / Ország:", ["Összes régió", "USA", "Egyesült Királyság", "Európa", "Világ"])
-    search_q = st.sidebar.text_input("Keresés (előadó, dalcím, műfaj):", placeholder="pl. Sinatra, Queen, ABBA, 1958...")
+    search_q = st.sidebar.text_input("Keresés (előadó, dalcím, műfaj):", placeholder="pl. Sinatra, Queen, ABBA, 1975...")
 
     filtered = all_songs
 
@@ -138,7 +136,21 @@ with tab_browse:
             f"[{s.get('decade', '')} #{s.get('rank', '?')}] {s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '')}) [{idx+1}]": s
             for idx, s in enumerate(filtered)
         }
-        chosen_label = st.selectbox("Válassz egy dalt a listából:", list(song_options.keys()))
+        option_keys = list(song_options.keys())
+
+        if "radio_pick" not in st.session_state or st.session_state.radio_pick not in option_keys:
+            st.session_state.radio_pick = option_keys[0]
+
+        sel_col1, sel_col2 = st.columns([3, 1])
+        with sel_col2:
+            if st.button("🎲 Meglepetés sláger", use_container_width=True, help="Véletlenszerű dal sorsolása a találatokból"):
+                st.session_state.radio_pick = random.choice(option_keys)
+        with sel_col1:
+            chosen_label = st.selectbox(
+                "Válassz egy dalt a listából (vagy sorsolj egyet):",
+                option_keys,
+                key="radio_pick"
+            )
         song = song_options[chosen_label]
 
         st.divider()
@@ -162,7 +174,6 @@ with tab_browse:
         st.markdown("### 📖 A dal története és nemzetközi sikere")
         st.write(song.get("history", "Ehhez a dalhoz még nincs rögzített háttértörténet."))
 
-        # --- EREDETI VIDEÓKLIP / FŐ FELVÉTEL ---
         st.markdown("### 🎬 Eredeti felvétel & Legendás verziók")
         main_yt = song.get("youtube_url", "").strip()
         if "watch?v=" in main_yt or "youtu.be/" in main_yt:
@@ -190,7 +201,6 @@ with tab_browse:
 
         st.divider()
 
-        # --- EREDETI DALSZÖVEG (LYRICS) ÉS AKKORDOK ---
         st.markdown("### 📝 Eredeti dalszöveg (Lyrics) és Gitár/Zongora akkordok")
         l_col1, l_col2 = st.columns(2)
         with l_col1:
@@ -210,7 +220,7 @@ with tab_browse:
 # ==============================================================================
 with tab_add:
     st.subheader("➕ Új világsláger hozzáadása a katalógushoz")
-    st.markdown("Vedd fel a kedvenc slágereidet (pl. Queen, ABBA, Beatles, Michael Jackson), és töltsd le a frissített évtizedes JSON fájlt GitHubhoz!")
+    st.markdown("Vedd fel a kedvenc slágereidet, és töltsd le a frissített JSON fájlt GitHubhoz!")
 
     with st.form("add_song_form", clear_on_submit=True):
         c1, c2 = st.columns(2)
@@ -220,7 +230,7 @@ with tab_add:
             new_decade = st.selectbox("Évtized*", DECADES, index=2)
             new_year = st.number_input("Megjelenés éve", min_value=1950, max_value=2026, value=1975)
         with c2:
-            new_rank = st.number_input("Évtizeden belüli rangsor (1–100)", min_value=1, max_value=200, value=1)
+            new_rank = st.number_input("Évtizeden belüli rangsor", min_value=1, max_value=500, value=1)
             new_genre = st.selectbox("Műfaj", GENRES)
             new_origin = st.selectbox("Származás / Régió", ORIGINS)
             new_lyric = st.text_input("Ikonikus idézet a dalból (opcionális)", placeholder="pl. Is this the real life? Is this just fantasy?")
@@ -264,27 +274,39 @@ with tab_add:
                 st.success(f"Sikeresen hozzáadtad: {new_artist} – {new_title} ({new_decade})!")
 
     st.divider()
-    st.markdown("### 📥 Frissített évtizedes JSON letöltése GitHubhoz")
-    export_decade = st.selectbox("Melyik évtized fájlját szeretnéd letölteni?", DECADES, key="export_dec")
-    decade_songs = sorted(
-        [s for s in all_songs if s.get("decade") == export_decade],
-        key=lambda x: x.get("rank", 999)
-    )
-    json_export = json.dumps(decade_songs, ensure_ascii=False, indent=2)
-    st.download_button(
-        label=f"⬇️ songs_{export_decade}.json letöltése ({len(decade_songs)} dal)",
-        data=json_export,
-        file_name=f"songs_{export_decade}.json",
-        mime="application/json"
-    )
+    st.markdown("### 📥 Frissített JSON letöltése GitHubhoz")
+    dl_col1, dl_col2 = st.columns(2)
+    with dl_col1:
+        full_json = json.dumps(all_songs, ensure_ascii=False, indent=2)
+        st.download_button(
+            label=f"⬇️ Teljes gyűjtemény letöltése ({len(all_songs)} dal)",
+            data=full_json,
+            file_name="songs_1950s.json",
+            mime="application/json",
+            use_container_width=True
+        )
+    with dl_col2:
+        export_decade = st.selectbox("Vagy csak egy évtized letöltése:", DECADES, key="export_dec")
+        decade_songs = sorted(
+            [s for s in all_songs if s.get("decade") == export_decade],
+            key=lambda x: x.get("rank", 999)
+        )
+        json_export = json.dumps(decade_songs, ensure_ascii=False, indent=2)
+        st.download_button(
+            label=f"⬇️ songs_{export_decade}.json letöltése ({len(decade_songs)} dal)",
+            data=json_export,
+            file_name=f"songs_{export_decade}.json",
+            mime="application/json",
+            use_container_width=True
+        )
 # ==============================================================================
-# 3. FÜL: ZENEI IDŐUTAZÁS & KVÍZ
+# 3. FÜL: ZENEI IDŐUTAZÁS, ELŐADÓI ÉLETMŰ & KVÍZ
 # ==============================================================================
 with tab_history:
     st.header("🕰️ Könnyűzenei időutazás: Frank Sinatrától napjainkig")
     st.markdown(
         "Fedezd fel a 20. és 21. század legnagyobb nemzetközi slágereinek korszakait, "
-        "a stílusok átalakulását és a dalok mögötti izgalmas történeteket!"
+        "az előadók életművét és a dalok mögötti izgalmas történeteket!"
     )
 
     if all_songs:
@@ -315,6 +337,25 @@ with tab_history:
                 [{"Régió": k, "Dalok száma": v} for k, v in orig_counts.most_common()]
             ).set_index("Régió")
             st.bar_chart(df_orig, use_container_width=True)
+
+    st.divider()
+
+    st.subheader("🎤 Előadó szerinti életmű-áttekintő")
+    all_artists = sorted({s.get("artist", "Ismeretlen") for s in all_songs if s.get("artist")})
+    if all_artists:
+        default_idx = next((i for i, a in enumerate(all_artists) if a == "Queen"), 0)
+        chosen_artist = st.selectbox("Válassz egy előadót vagy zenekart:", all_artists, index=default_idx)
+        artist_songs = sorted(
+            [s for s in all_songs if s.get("artist") == chosen_artist],
+            key=lambda x: (x.get("year", 9999), x.get("rank", 999))
+        )
+        st.caption(f"**{chosen_artist}** – összesen **{len(artist_songs)} sláger** a gyűjteményben:")
+        for s in artist_songs:
+            with st.expander(f"{s.get('year', '?')} | {s.get('title')} ({s.get('decade')} #{s.get('rank', '?')})"):
+                st.write(s.get("history", ""))
+                if s.get("iconic_lyric"):
+                    st.caption(f"Idézet: „{s['iconic_lyric']}”")
+                st.link_button("▶️ Meghallgatás YouTube-on", build_yt_url(f"{chosen_artist} {s.get('title', '')}"))
 
     st.divider()
 
@@ -349,7 +390,7 @@ with tab_history:
             "summary": (
                 "A videóklip vált a legfontosabb fegyverré: **Michael Jackson** (Thriller), **Madonna** és **Prince** látványos "
                 "produkciói mellett a brit szintipop és new wave (Depeche Mode, Eurythmics, George Michael, U2) meghatározta "
-                "a évtized hangzását, amelyet az 1985-ös Live Aid koncert koronázott meg."
+                "az évtized hangzását, amelyet az 1985-ös Live Aid koncert koronázott meg."
             ),
             "milestone": "A CD-lemez megjelenése, a dobgépek és szintetizátorok dominanciája, valamint a globális videóklip-kultúra."
         },
@@ -403,12 +444,25 @@ with tab_history:
 
     st.divider()
 
-    # --- KÖNNYŰZENEI SZTORY-KVÍZ ---
     st.subheader("🎯 Világsláger Kvíz: Háttérsztorik, idézetek és párbajok")
     if "pop_quiz_score" not in st.session_state:
         st.session_state.pop_quiz_score = 0
         st.session_state.pop_quiz_total = 0
 
+    POP_CURATED_Q = [
+        {
+            "q": "Melyik 1958-as olasz dal lett az első nem angol nyelvű szerzemény, amely elnyerte az Év Dala Grammy-díjat?",
+            "options": ["Domenico Modugno: Nel blu, dipinto di blu (Volare)", "Édith Piaf: Hymne à l'amour", "Jacques Brel: Ne me quitte pas", "Ritchie Valens: La Bamba"],
+            "answer": "Domenico Modugno: Nel blu, dipinto di blu (Volare)",
+            "info": "Az 1958-as Sanremói Dalfesztivál győztese az egész világon letarolta a slágerlistákat."
+        },
+        {
+            "q": "Melyik 1958-as rock & roll dal került fel a Voyager űrszondák aranylemezére az emberiség zenei örökségeként?",
+            "options": ["Chuck Berry: Johnny B. Goode", "Bill Haley: Rock Around the Clock", "Elvis Presley: Jailhouse Rock", "Little Richard: Tutti Frutti"],
+            "answer": "Chuck Berry: Johnny B. Goode",
+            "info": "Carl Sagan csapata választotta be 1977-ben a csillagközi utazásra induló aranylemezre."
+        },
+        {
     POP_CURATED_Q = [
         {
             "q": "Melyik 1958-as olasz dal lett az első nem angol nyelvű szerzemény, amely elnyerte az Év Dala Grammy-díjat?",
@@ -432,17 +486,7 @@ with tab_history:
 
     def build_pop_question(songs_list):
         story_songs = [s for s in songs_list if len(s.get("history", "")) > 50]
-        lyric_songs = [s for s in songs_list if len(s.get("iconic_lyric", "")) > 10]
-
-        if len(story_songs) >= 4 and random.random() < 0.65:
-            target = random.choice(story_songs)
-            distractors = random.sample([s for s in story_songs if s != target], 3)
-            masked = target["history"].replace(target.get("artist", ""), "[Az előadó]")
-            correct = f"{target['artist']} – {target['title']}"
-            opts = [correct] + [f"{d['artist']} – {d['title']}" for d in distractors]
-    def build_pop_question(songs_list):
-        story_songs = [s for s in songs_list if len(s.get("history", "")) > 50]
-        lyric_songs = [s for s in songs_list if len(s.get("iconic_lyric", "")) > 10]
+        lyric_songs = [s for s in songs_list if len(s.get("iconic_lyric", "")) > 10 and not s.get("iconic_lyric", "").startswith("(")]
 
         if len(story_songs) >= 4 and random.random() < 0.65:
             target = random.choice(story_songs)
