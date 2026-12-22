@@ -823,14 +823,196 @@ with tab_press:
             with st.container(border=True):
                 st.markdown(st.session_state[cache_key_press])
 # ==============================================================================
-# 6. FÜL: „MI LENNE, HA?” AI AVATÁR & STÍLUS SZIMULÁTOR
+# 6. FÜL: „MI LENNE, HA?” AI AVATÁR & INTERAKTÍV HANGSZINTETIZÁTOR STÚDIÓ
 # ==============================================================================
 with tab_avatar:
-    st.header("🎭 „Mi lenne, ha?” – AI Zenei Avatár & Stílus Stúdió")
+    st.header("🎭 „Mi lenne, ha?” – Zenei Avatár & Stílus Átalakító Stúdió")
     st.markdown(
-        "Válassz ki egy klasszikus slágert, és helyezd át egy teljesen más zenei univerzumba! "
-        "Nézd meg, hogyan szólna a dal egy **másik énekkarakter és zenei stílus** előadásában."
+        "Alakíts át ikonikus slágereket más zenei stílusba **helyben, előfizetés nélkül** a beépített "
+        "Python hangszintetizátorral, vagy tervezz meg teljes stúdió-feldolgozásokat!"
     )
+
+    # --------------------------------------------------------------------------
+    # 1. RÉSZ: VALÓDI PYTHON HANGSZINTETIZÁTOR (ELŐFIZETÉS NÉLKÜL, AZONNALI LEJÁTSZÁS)
+    # --------------------------------------------------------------------------
+    import io
+    import math
+    import wave
+    import struct
+
+    NOTE_FREQS = {
+        "R": 0.0,
+        "G3": 196.00, "A3": 220.00, "B3": 246.94,
+        "C4": 261.63, "C#4": 277.18, "D4": 293.66, "D#4": 311.13,
+        "E4": 329.63, "F4": 349.23, "F#4": 369.99, "G4": 392.00,
+        "G#4": 415.30, "A4": 440.00, "A#4": 466.16, "B4": 493.88,
+        "C5": 523.25, "C#5": 554.37, "D5": 587.33, "D#5": 622.25,
+        "E5": 659.25, "F5": 698.46, "F#5": 739.99, "G5": 783.99, "A5": 880.00
+    }
+
+    BUILT_IN_MELODIES = {
+        "👑 Queen – We Will Rock You (Ikonikus riff & refrén)": [
+            ("G4", 0.35), ("F#4", 0.35), ("E4", 0.35), ("D4", 0.35),
+            ("E4", 0.5), ("E4", 0.5), ("R", 0.2),
+            ("G4", 0.35), ("F#4", 0.35), ("E4", 0.35), ("D4", 0.35),
+            ("E4", 0.5), ("E4", 0.5)
+        ],
+        "🇭🇺 Omega – Gyöngyhajú lány (Főtéma)": [
+            ("E4", 0.45), ("G4", 0.45), ("A4", 0.9), ("G4", 0.45), ("E4", 0.45),
+            ("D4", 0.9), ("R", 0.15),
+            ("E4", 0.45), ("G4", 0.45), ("A4", 0.7), ("B4", 0.35), ("A4", 0.45), ("G4", 0.45),
+            ("E4", 1.0)
+        ],
+        "🎸 Bill Haley – Rock Around the Clock (Boogie dallam)": [
+            ("C4", 0.3), ("E4", 0.3), ("G4", 0.3), ("A4", 0.3),
+            ("A#4", 0.3), ("A4", 0.3), ("G4", 0.3), ("E4", 0.3),
+            ("F4", 0.3), ("A4", 0.3), ("C5", 0.3), ("D5", 0.3),
+            ("C5", 0.3), ("A4", 0.3), ("G4", 0.6)
+        ],
+        "🕺 Michael Jackson – Billie Jean (Legendás basszus & ének)": [
+            ("F#4", 0.25), ("C#4", 0.25), ("E4", 0.25), ("F#4", 0.25),
+            ("E4", 0.25), ("C#4", 0.25), ("B3", 0.25), ("C#4", 0.25),
+            ("F#4", 0.25), ("C#4", 0.25), ("E4", 0.25), ("F#4", 0.25),
+            ("E4", 0.25), ("C#4", 0.25), ("B3", 0.25), ("C#4", 0.25)
+        ],
+        "🇸🇪 ABBA – Dancing Queen (Refrén dallam)": [
+            ("B4", 0.4), ("A4", 0.4), ("F#4", 0.6), ("R", 0.1),
+            ("B4", 0.4), ("A4", 0.4), ("F#4", 0.6), ("R", 0.1),
+            ("A4", 0.35), ("G#4", 0.35), ("F#4", 0.35), ("E4", 0.35), ("F#4", 0.8)
+        ],
+        "🎹 Beethoven / Chuck Berry – Örömóda Rock-átirat": [
+            ("E4", 0.35), ("E4", 0.35), ("F4", 0.35), ("G4", 0.35),
+            ("G4", 0.35), ("F4", 0.35), ("E4", 0.35), ("D4", 0.35),
+            ("C4", 0.35), ("C4", 0.35), ("D4", 0.35), ("E4", 0.35),
+            ("E4", 0.55), ("D4", 0.2), ("D4", 0.7)
+        ],
+        "✍️ Saját dallam írása (Írd be a hangjegyeket!)": []
+    }
+
+    SYNTH_AVATARS = {
+        "🕹️ 8-bites Retro Videójáték (Nintendo / C64 Chiptune)": {
+            "wave": "square",
+            "tempo_mult": 0.85,
+            "octave_shift": 1.0,
+            "desc": "Pattogós, nosztalgikus 80-as évekbeli videójáték-hangzás (négyszöghullám)."
+        },
+        "🎸 Torzított Stadionrock Gitár (Overdrive Riff)": {
+            "wave": "overdrive",
+            "tempo_mult": 0.9,
+            "octave_shift": 0.5,
+            "desc": "Mélyebb fekvésű, túlhajtott, zúzós elektromos gitárhangzás."
+        },
+        "🎹 80-as Évek Szintipop (Meleg Analóg Szinti)": {
+            "wave": "sawtooth",
+            "tempo_mult": 1.0,
+            "octave_shift": 1.0,
+            "desc": "Klasszikus analóg szintetizátor hangszín (fűrészfog-hullám)."
+        },
+        "🎶 Klasszikus Zenedoboz & Harangjáték (Lassú, meghitt)": {
+            "wave": "musicbox",
+            "tempo_mult": 1.35,
+            "octave_shift": 2.0,
+            "desc": "Magas, csilingelő, lassított zenedoboz-feldolgozás."
+        }
+    }
+
+    def synthesize_wav(notes_list, style_cfg):
+        sample_rate = 22050
+        buf = io.BytesIO()
+        wav_file = wave.open(buf, "wb")
+        wav_file.setnchannels(1)
+        wav_file.setsampwidth(2)
+        wav_file.setframerate(sample_rate)
+
+        wave_type = style_cfg["wave"]
+        tempo_mult = style_cfg["tempo_mult"]
+        oct_shift = style_cfg["octave_shift"]
+
+        frames = bytearray()
+        for note_name, dur in notes_list:
+            freq = NOTE_FREQS.get(note_name.upper(), 0.0) * oct_shift
+            actual_dur = dur * tempo_mult
+            num_samples = int(sample_rate * actual_dur)
+
+            for i in range(num_samples):
+                t = i / sample_rate
+                # Lágy felfutás és lecsengés, hogy ne kattogjon
+                env = 1.0
+                if i < 300:
+                    env = i / 300.0
+                elif i > num_samples - 600:
+                    env = max(0.0, (num_samples - i) / 600.0)
+
+                if freq <= 0:
+                    val = 0.0
+                else:
+                    phase = (freq * t) % 1.0
+                    if wave_type == "square":
+                        val = 0.6 if phase < 0.5 else -0.6
+                    elif wave_type == "sawtooth":
+                        val = (2.0 * phase - 1.0) * 0.7
+                    elif wave_type == "overdrive":
+                        raw = math.sin(2.0 * math.pi * freq * t) * 3.0
+                        val = max(-0.85, min(0.85, raw))
+                    else:  # musicbox
+                        decay = math.exp(-4.0 * t)
+                        val = math.sin(2.0 * math.pi * freq * t) * decay * 0.9
+
+                sample_int = int(val * env * 14000)
+                frames.extend(struct.pack("<h", max(-32767, min(32767, sample_int))))
+
+        wav_file.writeframes(bytes(frames))
+        wav_file.close()
+        return buf.getvalue()
+
+    with st.container(border=True):
+        st.subheader("🎹 1. Játékos Dallam-Átalakító (Azonnal meghallgatható, 100% ingyenes!)")
+        st.caption("Válassz egy ismert sláger-témát és egy zenei stílust – a Python azonnal újraszintetizálja és lejátssza!")
+
+        sc1, sc2 = st.columns(2)
+        with sc1:
+            chosen_melody_name = st.selectbox(
+                "Válassz egy ismert dallamot:",
+                list(BUILT_IN_MELODIES.keys()),
+                key="synth_melody_sel"
+            )
+        with sc2:
+            chosen_synth_style = st.selectbox(
+                "Milyen stílusban szólaljon meg?",
+                list(SYNTH_AVATARS.keys()),
+                key="synth_style_sel"
+            )
+
+        st.info(f"🎛️ **Hangzás:** {SYNTH_AVATARS[chosen_synth_style]['desc']}")
+
+        active_notes = BUILT_IN_MELODIES[chosen_melody_name]
+        if chosen_melody_name.startswith("✍️"):
+            custom_str = st.text_input(
+                "Írj be hangjegyeket szóközzel elválasztva (pl. C4 D4 E4 G4 E4 D4 C4):",
+                value="C4 E4 G4 A4 G4 E4 C4 R D4 F4 A4 G4 E4 C4"
+            )
+            active_notes = [(tok.strip(), 0.35) for tok in custom_str.split() if tok.strip()]
+
+        if st.button("🔊 Átalakítás és Lejátszás most!", type="primary", use_container_width=True, key="btn_play_synth"):
+            if active_notes:
+                wav_bytes = synthesize_wav(active_notes, SYNTH_AVATARS[chosen_synth_style])
+                st.audio(wav_bytes, format="audio/wav")
+                st.download_button(
+                    "⬇️ Feldolgozás letöltése (WAV hangfájl)",
+                    data=wav_bytes,
+                    file_name="avatar_remix.wav",
+                    mime="audio/wav",
+                    use_container_width=True
+                )
+            else:
+                st.warning("Adj meg legalább néhány hangjegyet!")
+
+    st.divider()
+
+    # --------------------------------------------------------------------------
+    # 2. RÉSZ: „MI LENNE, HA?” KREATÍV STÚDIÓ-VÍZIÓ ÉS UDIO/SUNO PROMPT GENERÁTOR
+    # --------------------------------------------------------------------------
+    st.subheader("🎬 2. „Mi lenne, ha?” – Stúdió Koncepció & Udio/Suno Stílusleíró")
 
     AVATAR_PROFILES = {
         "👑 A Stadionrock Királya (70-es évekbeli teátrális tenor)": {
@@ -844,137 +1026,72 @@ with tab_avatar:
             "style": "Lassú, füstös éjszakai jazz-ballada, nagybőgő, seprűs dob, zongora és szaxofonszóló",
             "signature": "Intim suttogás a verzében, majd libabőrös, erőteljes soul-kitörés a fináléban",
             "suno_prompt": "Smoky late-night jazz lounge ballad, velvety deep female alto vocals, upright double bass, brushed drums, warm Rhodes piano, soulful saxophone solo, intimate club vibe"
-        },
+        },"signature": "Hipnotikus, ismétlődő szintetizátor-riff és drámai refrén-robbanás",
+"suno_prompt": "1980s dark synthpop new wave, melancholic deep male baritone vocals, analog Moog bassline, gated reverb snare drum machine, atmospheric retro synthesizers"
+},
+"🎻 A Táncdalfesztivál Legendája (60-as évekbeli magyar nagyzenekar)": {
+"voice": "Elegáns, tiszta artikulációjú, érzelmes klasszikus táncdalénekes",
+"style": "1968-as budapesti stúdió-nagyzenekar: vonóskar, fúvósok, hammond orgona és elegáns keringő/beat lüktetés",
+"signature": "Teátrális kézmozdulatokat idéző, felemelő nagyzenekari finálé",
+"suno_prompt": "1960s classic European festival pop, elegant dramatic crooner vocals, lush orchestral strings, brass section, vintage Hammond organ, nostalgic vinyl warmth"
+},
+"🎸 A Rekedtes Blues-Vándor (Delta & Akusztikus Rock)": {
+"voice": "Élettől megfáradt, karcos, mélyről jövő rekedtes blues-hang",
+"style": "Nyers akusztikus slide-gitár, lábdobogás, síró szájharmonika és tábortűz-hangulat",
+"signature": "Lassú, súlyos gitárpengetés, minden egyes szónak súlya van",
+"suno_prompt": "Gritty acoustic Delta blues rock, raspy weathered male vocals, resonator slide guitar, stomping foot percussion, wailing harmonica, raw live recording"
+},
+"💃 A Modern Latin & Salsa Szupersztár (Karibi fesztivál)": {
+"voice": "Szenvedélyes, energikus, ritmusos latin pop- és salsa-énekes",
+"style": "Forró karibi salsa és modern latin pop: kongák, timbales, tüzes trombiták és táncolható montuno zongora",
+"signature": "Tüzes fúvós-kiállások és ellenállhatatlan tánctéri ritmusváltás",
+"suno_prompt": "Vibrant modern Latin salsa fusion, passionate energetic vocals, syncopated piano montuno, fiery brass trumpets, congas, timbales, tropical dancefloor groove"
+}
+}
+if all_songs:
+sorted_av_songs = sorted(
+all_songs,
+key=lambda x: (x.get("artist", ""), x.get("year", 9999), x.get("title", ""))
+)
+song_labels_av = [
+f"{s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '?')}) [{s.get('decade', '?')}]"
+for s in sorted_av_songs
+]
+default_av_idx = 0
+cur_s_av = st.session_state.get("current_selected_song")
+if cur_s_av:
+for idx, item in enumerate(sorted_av_songs):
+if item.get("artist") == cur_s_av.get("artist") and item.get("title") == cur_s_av.get("title"):
+default_av_idx = idx
+break
+av_c1, av_c2 = st.columns(2)
+with av_c1:
+sel_av_song_idx = st.selectbox(
+"1️⃣ Válaszd ki az eredeti slágert:",
+range(len(sorted_av_songs)),
+index=default_av_idx,
+format_func=lambda i: song_labels_av[i],
+key="avatar_song_select"
+)
+with av_c2:
+chosen_avatar_name = st.selectbox(
+"2️⃣ Válaszd ki az új előadó Avatárt & Stílust:",
+list(AVATAR_PROFILES.keys()),
+key="avatar_profile_select"
+)
+orig_song = sorted_av_songs[sel_av_song_idx]
+av_data = AVATAR_PROFILES[chosen_avatar_name]
+with st.container(border=True):
+st.markdown(f"#### 🎛️ Stúdió Koncepció: {orig_song.get('title')} ➡️ {chosen_avatar_name}")
+st.markdown(
+f"- Eredeti verzió: {orig_song.get('artist')} ({orig_song.get('year')}, {orig_song.get('genre')})\n"
+f"- Új énekkarakter: {av_data['voice']}\n"
+f"- Új hangszerelés: {av_data['style']}\n"
+f"- Jellegzetes stúdió-csavar: {av_data['signature']}"
+)
+st.caption("Tiszta, szerzői jog-biztos stílusleíró Udio / Suno Custom módhoz (előadónév nélkül):")
+st.code(av_data["suno_prompt"], language="text")
         "🎹 A 80-as Évek Szintipop Úttörője (Neon & New Wave)": {
             "voice": "Melankolikus, mély férfi bariton, visszhangosított (reverb) stúdióhangzással",
             "style": "1984-es analóg szintipop, lüktető basszusszinti, elektronikus dobgép és hideg neon-hangulat",
-            "signature": "Hipnotikus, ismétlődő szintetizátor-riff és drámai refrén-robbanás",
-            "suno_prompt": "1980s dark synthpop new wave, melancholic deep male baritone vocals, analog Moog bassline, gated reverb snare drum machine, atmospheric retro synthesizers"
-        },
-        "🎻 A Táncdalfesztivál Legendája (60-as évekbeli magyar nagyzenekar)": {
-            "voice": "Elegáns, tiszta artikulációjú, érzelmes klasszikus táncdalénekes",
-            "style": "1968-as budapesti stúdió-nagyzenekar: vonóskar, fúvósok, hammond orgona és elegáns keringő/beat lüktetés",
-            "signature": "Teátrális kézmozdulatokat idéző, felemelő nagyzenekari finálé",
-            "suno_prompt": "1960s classic European festival pop, elegant dramatic crooner vocals, lush orchestral strings, brass section, vintage Hammond organ, nostalgic vinyl warmth"
-        },
-        "🎸 A Rekedtes Blues-Vándor (Delta & Akusztikus Rock)": {
-            "voice": "Élettől megfáradt, karcos, mélyről jövő rekedtes blues-hang",
-            "style": "Nyers akusztikus slide-gitár, lábdobogás, síró szájharmonika és tábortűz-hangulat",
-            "signature": "Lassú, súlyos gitárpengetés, minden egyes szónak súlya van",
-            "suno_prompt": "Gritty acoustic Delta blues rock, raspy weathered male vocals, resonator slide guitar, stomping foot percussion, wailing harmonica, raw live recording"
-        },
-        "💃 A Modern Latin & Salsa Szupersztár (Karibi fesztivál)": {
-            "voice": "Szenvedélyes, energikus, ritmusos latin pop- és salsa-énekes",
-            "style": "Forró karibi salsa és modern latin pop: kongák, timbales, tüzes trombiták és táncolható montuno zongora",
-            "signature": "Tüzes fúvós-kiállások és ellenállhatatlan tánctéri ritmusváltás",
-            "suno_prompt": "Vibrant modern Latin salsa fusion, passionate energetic vocals, syncopated piano montuno, fiery brass trumpets, congas, timbales, tropical dancefloor groove"
-        },
-        "⚡ A 90-es Évek Magyar Alternatív & Grunge Lázadója": {
-            "voice": "Szarkasztikus, kissé flegma, mégis torokszorítóan őszinte költői énekhang",
-            "style": "Torzított gitárfalak, feszes basszusgitár, klubkoncertes nyers energia és hipnotikus szövegmondás",
-            "signature": "Csendes, ironikus verzék után robbanó, katartikus gitárzúzás a refrénben",
-            "suno_prompt": "1990s Eastern European alternative rock grunge, raw poetic baritone vocals, fuzzy distorted guitars, driving bassline, melancholic yet explosive live club energy"
-        }
-    }
 
-    if all_songs:
-        sorted_av_songs = sorted(
-            all_songs,
-            key=lambda x: (x.get("artist", ""), x.get("year", 9999), x.get("title", ""))
-        )
-        song_labels_av = [
-            f"{s.get('artist', 'Ismeretlen')} – {s.get('title', 'Cím nélkül')} ({s.get('year', '?')}) [{s.get('decade', '?')}]"
-            for s in sorted_av_songs
-        ]
-
-        default_av_idx = 0
-        cur_s_av = st.session_state.get("current_selected_song")
-        if cur_s_av:
-            for idx, item in enumerate(sorted_av_songs):
-                if item.get("artist") == cur_s_av.get("artist") and item.get("title") == cur_s_av.get("title"):
-                    default_av_idx = idx
-                    break
-
-        av_c1, av_c2 = st.columns(2)
-        with av_c1:
-            sel_av_song_idx = st.selectbox(
-                "1️⃣ Válaszd ki az eredeti slágert:",
-                range(len(sorted_av_songs)),
-                index=default_av_idx,
-                format_func=lambda i: song_labels_av[i],
-                key="avatar_song_select"
-            )
-        with av_c2:
-            chosen_avatar_name = st.selectbox(
-                "2️⃣ Válaszd ki az új előadó Avatárt & Stílust:",
-                list(AVATAR_PROFILES.keys()),
-                key="avatar_profile_select"
-            )
-
-        orig_song = sorted_av_songs[sel_av_song_idx]
-        av_data = AVATAR_PROFILES[chosen_avatar_name]
-
-        with st.container(border=True):
-            st.markdown(f"### 🎛️ Stúdió Koncepció: *{orig_song.get('title')}* ➡️ {chosen_avatar_name}")
-            st.markdown(
-                f"- **Eredeti verzió:** {orig_song.get('artist')} ({orig_song.get('year')}, *{orig_song.get('genre')}*)\n"
-                f"- **Új énekkarakter:** {av_data['voice']}\n"
-                f"- **Új hangszerelés:** {av_data['style']}\n"
-                f"- **Jellegzetes stúdió-csavar:** {av_data['signature']}"
-            )
-
-        cache_key_av = f"av_ai_{orig_song.get('artist')}_{orig_song.get('title')}_{chosen_avatar_name[:12]}"
-        if st.button("🚀 Átalakítás indítása & Feldolgozás megtervezése", type="primary", use_container_width=True, key="btn_run_avatar"):
-            avatar_prompt = (
-                f"Te egy kreatív zenei producer vagy. Képzeld el, mi történne, ha a következő klasszikus dalt:\n"
-                f"Eredeti előadó: {orig_song.get('artist')} – {orig_song.get('title')} ({orig_song.get('year')}, eredeti műfaj: {orig_song.get('genre')})\n"
-                f"Ikonikus idézet: {orig_song.get('iconic_lyric', '')}\n"
-                f"Háttér: {orig_song.get('history', '')}\n\n"
-                f"teljesen áthangszerelné és előadná ez a zenei karakter:\n"
-                f"Avatár: {chosen_avatar_name}\n"
-                f"Hangkarakter: {av_data['voice']}\n"
-                f"Zenei stílus: {av_data['style']}\n\n"
-                f"Írj magyarul egy izgalmas, filmszerű stúdió-víziót 3 pontban:\n"
-                f"### 🎛️ 1. Hogyan szólna a dal a stúdióban? (Hangszerelés & Hangulat)\n"
-                f"(Írd le pontosan, hogyan indul a dal, mi történik a refrénnél, és hogyan változik meg az eredeti hangzás.)\n\n"
-                f"### 🎤 2. Újraértelmezett refrén / előadásmód\n"
-                f"(Mutass be egy rövid, 4-6 soros részletet vagy előadói instrukciót, ahogy ez az avatár énekelné a dal csúcspontját – zárójelben jelezve a zenei és vokális díszítéseket!)\n\n"
-                f"### 🗞️ 3. Képzeletbeli lemezkritika\n"
-                f"(Egy 2-3 mondatos szórakoztató kritika arról, hogyan fogadná a világ ezt a verziót.)"
-            )
-            with st.spinner("Stúdió-sávok újrakeverése és a feldolgozás megkomponálása..."):
-                ai_cover_text = call_gemini_optional(avatar_prompt)
-
-                if ai_cover_text:
-                    st.session_state[cache_key_av] = ai_cover_text
-                else:
-                    st.session_state[cache_key_av] = (
-                        f"### 🎛️ 1. Hogyan szólna a dal a stúdióban?\n"
-                        f"Az eredeti **{orig_song.get('year')}-es {orig_song.get('genre')}** alapokat teljesen félretesszük. "
-                        f"A dal új verziója a következő hangzásvilágra épül: **{av_data['style'].lower()}**. "
-                        f"Az éneket egy **{av_data['voice'].lower()}** viszi, a dal csúcspontján pedig megjelenik "
-                        f"a karakter védjegye: *{av_data['signature'].lower()}*.\n\n"
-                        f"### 🎤 2. Az előadás csúcspontja\n"
-                        f"> *„{orig_song.get('iconic_lyric') or orig_song.get('title')}...”*\n"
-                        f"> *(A tempó itt drámaian megváltozik, a hangszerelés kiteljesedik, és az új karakter teljesen a saját képére formálja a dallamot.)*\n\n"
-                        f"### 🗞️ 3. Képzeletbeli kritikusi visszhang\n"
-                        f"*„Merész húzás volt hozzányúlni {orig_song.get('artist')} klasszikusához, de ebben a feldolgozásban "
-                        f"a dal teljesen új jelentést kapott – egyszerre tiszteleg az eredeti előtt és teremt új műfajt.”*\n\n"
-                        f"*(💡 Tipp: Ha a bal oldali sávba beírsz egy ingyenes Gemini API kulcsot, az AI minden dalhoz és avatárhoz teljesen egyedi, részletes dalszöveg- és hangszerelési elemzést ír!)*"
-                    )
-
-        if cache_key_av in st.session_state:
-            with st.container(border=True):
-                st.markdown(st.session_state[cache_key_av])
-
-        st.divider()
-        st.markdown("#### 🎧 Szeretnéd ténylegesen meghallgatni ezt a verziót?")
-        st.caption(
-            "Másold ki az alábbi angol nyelvű zenei leírást (promptot), és illeszd be egy AI zene-generátorba "
-            "(pl. Suno vagy Udio), hogy hangban is elkészüljön a feldolgozás:"
-        )
-        suno_box = (
-            f"Cover / reimagined version of '{orig_song.get('title')}' originally by {orig_song.get('artist')}. "
-            f"Style: {av_data['suno_prompt']}."
-        )
-        st.code(suno_box, language="text")
