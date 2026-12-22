@@ -9,19 +9,19 @@ from collections import Counter
 
 # 1. Oldalbeállítás (Mindig az első Streamlit parancs!)
 st.set_page_config(
-    page_title="Könnyűzenei Világslágerek Top 500 (1950–2020s)",
+    page_title="Könnyűzenei Világslágerek Top 700+ (1950–2020s)",
     page_icon="📻",
     layout="wide"
 )
 
-# 2. Jelszavas védelem (ha nem szeretnéd, ezt a blokkot nyugodtan törölheted)
+# 2. Jelszavas védelem (Streamlit Secrets-ből olvassa az APP_PASSWORD-öt)
 if "pop_authenticated" not in st.session_state:
     st.session_state.pop_authenticated = False
 
 if not st.session_state.pop_authenticated:
     pwd = st.text_input("Add meg a belépési jelszót:", type="password")
-    expected_pwd = st.secrets.get("APP_PASSWORD", "Hajni2026+-")
-    if pwd == expected_pwd:
+    expected_pwd = st.secrets.get("APP_PASSWORD", "")
+    if expected_pwd and pwd == expected_pwd:
         st.session_state.pop_authenticated = True
         st.rerun()
     elif pwd:
@@ -36,9 +36,11 @@ st.info(
 DECADES = ["1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"]
 
 ORIGINS = [
+    "Magyarország",
     "USA",
     "Egyesült Királyság",
     "Európa (Svédország / Franciaország / Olaszország / stb.)",
+    "Puerto Rico / Kolumbia / Latin-Amerika",
     "Világ / Egyéb"
 ]
 
@@ -46,7 +48,7 @@ GENRES = [
     "Rock & Roll", "Vocal Jazz / Swing", "Chanson", "Pop / Klasszikus Pop",
     "Rock / Klasszikus Rock", "Diszkó / Funk", "New Wave / Szintipop",
     "Hard Rock / Metal", "R&B / Soul", "Hip-Hop", "Indie / Alternatív",
-    "Elektronikus / Dance", "Latin Pop / Rock", "Instrumentális / Jazz Fusion"
+    "Elektronikus / Dance", "Latin Pop / Rock", "Salsa", "Instrumentális / Jazz Fusion"
 ]
 
 def load_all_songs():
@@ -60,7 +62,7 @@ def load_all_songs():
             with open(filepath, "r", encoding="utf-8") as f:
                 data = json.load(f)
                 if isinstance(data, list):
-                    songs.extend(data)
+                    songs.extend([item for item in data if isinstance(item, dict)])
         except Exception as e:
             st.error(f"Hiba a(z) {filepath} beolvasásakor: {e}")
     return songs
@@ -87,26 +89,29 @@ if "added_songs" not in st.session_state:
 
 all_songs = load_all_songs() + st.session_state.added_songs
 
-st.title("📻 Nemzetközi Könnyűzenei Világslágerek (1950–2020s)")
+st.title("📻 Nemzetközi & Magyar Könnyűzenei Világslágerek (1950–2020s)")
 st.markdown(
-    f"Jelenleg **{len(all_songs)} ikonikus világsláger** érhető el a gyűjteményben – "
-    "Frank Sinatrától a Queenen és az ABBÁ-n át a modern klasszikusokig."
+    f"Jelenleg **{len(all_songs)} ikonikus sláger** érhető el a gyűjteményben – "
+    "Frank Sinatrától és az Illéstől a Queenen át a modern klasszikusokig."
 )
 
-tab_browse, tab_add, tab_history = st.tabs([
+tab_browse, tab_radio, tab_add, tab_history = st.tabs([
     "🎵 Slágerek Böngészése",
+    "📻 Sláger Rádió (Folyamatos)",
     "➕ Új Sláger Hozzáadása",
     "🕰️ Zenei Időutazás & Kvíz"
 ])
-
 # ==============================================================================
 # 1. FÜL: SLÁGEREK BÖNGÉSZÉSE + MEGLEPETÉS SLÁGER RÁDIÓ
 # ==============================================================================
 with tab_browse:
     st.sidebar.header("🔍 Szűrés és Keresés")
     selected_decade = st.sidebar.selectbox("Évtized választása:", ["Összes évtized"] + DECADES)
-    selected_origin = st.sidebar.selectbox("Régió / Ország:", ["Összes régió", "USA", "Egyesült Királyság", "Európa", "Világ"])
-    search_q = st.sidebar.text_input("Keresés (előadó, dalcím, műfaj):", placeholder="pl. Sinatra, Queen, ABBA, 1975...")
+    selected_origin = st.sidebar.selectbox(
+        "Régió / Ország:",
+        ["Összes régió", "Magyarország", "USA", "Egyesült Királyság", "Európa", "Puerto Rico", "Kolumbia", "Világ"]
+    )
+    search_q = st.sidebar.text_input("Keresés (előadó, dalcím, műfaj):", placeholder="pl. Queen, Illés, Salsa, 1980...")
 
     filtered = all_songs
 
@@ -171,7 +176,7 @@ with tab_browse:
         if song.get("iconic_lyric"):
             st.success(f"💬 *„{song['iconic_lyric']}”*")
 
-        st.markdown("### 📖 A dal története és nemzetközi sikere")
+        st.markdown("### 📖 A dal története és sikere")
         st.write(song.get("history", "Ehhez a dalhoz még nincs rögzített háttértörténet."))
 
         st.markdown("### 🎬 Eredeti felvétel & Legendás verziók")
@@ -216,10 +221,125 @@ with tab_browse:
                 chords_link = build_chords_url(song.get("artist", ""), song.get("title", ""))
                 st.link_button("🎼 Akkordok keresése", chords_link, use_container_width=True)
 # ==============================================================================
-# 2. FÜL: ÚJ SLÁGER HOZZÁADÁSA
+# 2. FÜL: SLÁGER RÁDIÓ (FOLYAMATOS ZENEKAR- VAGY MŰFAJALAPÚ LEJÁTSZÁS)
+# ==============================================================================
+with tab_radio:
+    st.subheader("📻 Sláger Rádió – Folyamatos Zenehallgatás")
+    st.markdown(
+        "Állítsd be a rádiót **kedvenc zenekarodra** vagy egy **műfajra**, és hallgasd a dalokat "
+        "egymás után megállás nélkül, vagy lépkedj a lejátszási sorban!"
+    )
+
+    r_col1, r_col2 = st.columns([1, 2])
+    with r_col1:
+        radio_mode = st.radio(
+            "Rádió üzemmód:",
+            ["🎤 Zenekar / Előadó alapján", "🎸 Műfaj alapján", "🎲 Teljes gyűjtemény (Véletlen mix)"],
+            key="radio_mode_select"
+        )
+
+    radio_pool = []
+    station_name = ""
+
+    with r_col2:
+        if radio_mode == "🎤 Zenekar / Előadó alapján":
+            artists_list = sorted({s.get("artist", "Ismeretlen") for s in all_songs if s.get("artist")})
+            default_art_idx = next((i for i, a in enumerate(artists_list) if "Omega" in a or "Queen" in a), 0)
+            chosen_radio_artist = st.selectbox("Válassz zenekart vagy előadót:", artists_list, index=default_art_idx, key="radio_artist")
+            radio_pool = [s for s in all_songs if s.get("artist") == chosen_radio_artist]
+            station_name = f"🎤 {chosen_radio_artist} Rádió"
+
+        elif radio_mode == "🎸 Műfaj alapján":
+            all_genres_raw = sorted({s.get("genre", "Egyéb") for s in all_songs if s.get("genre")})
+            chosen_radio_genre = st.selectbox("Válassz műfajt (pl. Salsa, Rock, Pop):", all_genres_raw, key="radio_genre")
+            radio_pool = [s for s in all_songs if s.get("genre") == chosen_radio_genre]
+            station_name = f"🎸 {chosen_radio_genre} Rádió"
+
+        else:
+            radio_pool = list(all_songs)
+            station_name = "🎲 Világ- és Magyar Sláger Mix FM"
+
+    if not radio_pool:
+        st.warning("Ehhez a beállításhoz jelenleg nincs dal az adatbázisban.")
+    else:
+        playlist_key = f"{radio_mode}_{station_name}"
+        if st.session_state.get("radio_current_station") != playlist_key:
+            shuffled_pool = list(radio_pool)
+            random.shuffle(shuffled_pool)
+            st.session_state.radio_playlist = shuffled_pool
+            st.session_state.radio_current_station = playlist_key
+            st.session_state.radio_idx = 0
+
+        playlist = st.session_state.radio_playlist
+        cur_idx = st.session_state.radio_idx % len(playlist)
+        current_song = playlist[cur_idx]
+
+        # Összefűzött YouTube lejátszási sor (ha vannak konkrét YouTube ID-k a listában)
+        yt_ids = []
+        for s in playlist:
+            u = s.get("youtube_url", "")
+            if "watch?v=" in u:
+                yt_ids.append(u.split("watch?v=")[1].split("&")[0])
+            elif "youtu.be/" in u:
+                yt_ids.append(u.split("youtu.be/")[1].split("?")[0])
+
+        with st.container(border=True):
+            st.markdown(f"### 📡 Adásban: **{station_name}** ({len(playlist)} dal a műsorlistán)")
+            st.markdown(
+                f"#### ▶️ Most szól ({cur_idx + 1} / {len(playlist)}): "
+                f"**{current_song.get('artist')} – {current_song.get('title')}** ({current_song.get('year', '')})"
+            )
+            if current_song.get("iconic_lyric"):
+                st.caption(f"💬 *„{current_song['iconic_lyric']}”*")
+
+            # Lejátszó vezérlőgombok
+            b1, b2, b3, b4 = st.columns(4)
+            with b1:
+                if st.button("⏮️ Előző dal", use_container_width=True, key="rad_prev"):
+                    st.session_state.radio_idx = (cur_idx - 1) % len(playlist)
+                    st.rerun()
+            with b2:
+                if st.button("⏭️ Következő dal", use_container_width=True, key="rad_next"):
+                    st.session_state.radio_idx = (cur_idx + 1) % len(playlist)
+                    st.rerun()
+            with b3:
+                if st.button("🔀 Műsorlista keverése", use_container_width=True, key="rad_shuf"):
+                    random.shuffle(st.session_state.radio_playlist)
+                    st.session_state.radio_idx = 0
+                    st.rerun()
+            with b4:
+                yt_direct = current_song.get("youtube_url", "").strip()
+                if not ("watch?v=" in yt_direct or "youtu.be/" in yt_direct):
+                    yt_direct = build_yt_url(f"{current_song.get('artist', '')} {current_song.get('title', '')} official")
+                st.link_button("▶️ Indítás YouTube-on", yt_direct, use_container_width=True)
+
+            # Beágyazott videó, ha van közvetlen YouTube linkje a dalnak
+            cur_yt = current_song.get("youtube_url", "").strip()
+            if "watch?v=" in cur_yt or "youtu.be/" in cur_yt:
+                st.video(cur_yt)
+
+            # Ha több dalnak is van konkrét YouTube ID-ja, automatikus folyamatos YouTube Mix gomb
+            if len(yt_ids) >= 2:
+                mix_url = "https://youtube.com" + ",".join(yt_ids[:50])
+                st.info("💡 **Tipp folyamatos lejátszáshoz:** Az alábbi gombbal egyetlen kattintással elindíthatod az egész lejátszási listát megállás nélkül a YouTube-on!")
+                st.link_button(f"🎶 Teljes {station_name} lejátszási lista indítása (Folyamatos)", mix_url, use_container_width=True)
+
+        st.markdown("#### 📋 Következő dalok a műsorlistán (kattints a választáshoz):")
+        for idx, item in enumerate(playlist):
+            prefix = "🔊 **MOST SZÓL:** " if idx == cur_idx else f"{idx + 1}. "
+            col_list1, col_list2 = st.columns([4, 1])
+            with col_list1:
+                st.markdown(f"{prefix}**{item.get('artist')}** – {item.get('title')} ({item.get('year', '')}) • *{item.get('genre', '')}*")
+            with col_list2:
+                if st.button("▶️ Lejátszás", key=f"play_rad_{idx}", use_container_width=True):
+                    st.session_state.radio_idx = idx
+                    st.rerun()
+
+# ==============================================================================
+# 3. FÜL: ÚJ SLÁGER HOZZÁADÁSA
 # ==============================================================================
 with tab_add:
-    st.subheader("➕ Új világsláger hozzáadása a katalógushoz")
+    st.subheader("➕ Új sláger hozzáadása a katalógushoz")
     st.markdown("Vedd fel a kedvenc slágereidet, és töltsd le a frissített JSON fájlt GitHubhoz!")
 
     with st.form("add_song_form", clear_on_submit=True):
@@ -230,7 +350,7 @@ with tab_add:
             new_decade = st.selectbox("Évtized*", DECADES, index=2)
             new_year = st.number_input("Megjelenés éve", min_value=1950, max_value=2026, value=1975)
         with c2:
-            new_rank = st.number_input("Évtizeden belüli rangsor", min_value=1, max_value=500, value=1)
+            new_rank = st.number_input("Évtizeden belüli rangsor", min_value=1, max_value=1000, value=1)
             new_genre = st.selectbox("Műfaj", GENRES)
             new_origin = st.selectbox("Származás / Régió", ORIGINS)
             new_lyric = st.text_input("Ikonikus idézet a dalból (opcionális)", placeholder="pl. Is this the real life? Is this just fantasy?")
@@ -299,13 +419,14 @@ with tab_add:
             mime="application/json",
             use_container_width=True
         )
+
 # ==============================================================================
-# 3. FÜL: ZENEI IDŐUTAZÁS, ELŐADÓI ÉLETMŰ & KVÍZ
+# 4. FÜL: ZENEI IDŐUTAZÁS, ELŐADÓI ÉLETMŰ & KVÍZ
 # ==============================================================================
 with tab_history:
-    st.header("🕰️ Könnyűzenei időutazás: Frank Sinatrától napjainkig")
+    st.header("🕰️ Könnyűzenei időutazás: Frank Sinatrától és az Illéstől napjainkig")
     st.markdown(
-        "Fedezd fel a 20. és 21. század legnagyobb nemzetközi slágereinek korszakait, "
+        "Fedezd fel a 20. és 21. század legnagyobb nemzetközi és magyar slágereinek korszakait, "
         "az előadók életművét és a dalok mögötti izgalmas történeteket!"
     )
 
@@ -356,7 +477,6 @@ with tab_history:
                 if s.get("iconic_lyric"):
                     st.caption(f"Idézet: „{s['iconic_lyric']}”")
                 st.link_button("▶️ Meghallgatás YouTube-on", build_yt_url(f"{chosen_artist} {s.get('title', '')}"))
-
     st.divider()
 
     st.subheader("📻 Korszakok krónikája és a gyűjtemény dalai")
@@ -370,60 +490,61 @@ with tab_history:
             ),
             "milestone": "A kislemez-piac születése, az elektromos gitár térhódítása és a globális popsztárok megjelenése."
         },
-        "1960s – A Brit Invázió, a Soul és a Woodstock-generáció": {
+        "1960s – A Brit Invázió, a Beatkorszak és a Woodstock-generáció": {
             "summary": (
-                "A **Beatles** és a **Rolling Stones** vezette brit invázió megfordította a zenei irányt: Európa hódította meg Amerikát. "
-                "Ezzel párhuzamosan a Motown kiadó (Supremes, Marvin Gaye), Aretha Franklin soul-klasszikusai, valamint Bob Dylan "
-                "és Jimi Hendrix forradalmasították a dalszövegírást és a stúdiótechnikát."
+                "A **Beatles** és a **Rolling Stones** vezette brit invázió megfordította a zenei irányt, miközben "
+                "Magyarországon az **Illés**, az **Omega** és a Táncdalfesztivál sztárjai elindították a magyar nyelvű beatkorszakot. "
+                "Ezzel párhuzamosan Aretha Franklin soul-klasszikusai, Bob Dylan és Jimi Hendrix forradalmasították a könnyűzenét."
             ),
-            "milestone": "A stúdió mint hangszer (konceptalbumok), a pszichedelikus rock és a társadalmi üzenetű dalszövegek."
+            "milestone": "A konceptalbumok megjelenése, a magyar nyelvű beat születése és a társadalmi üzenetű dalszövegek."
         },
-        "1970s – A Stadionrock, a Diszkó és a Svéd Popcsoda (ABBA & Queen)": {
+        "1970s – A Stadionrock, a Diszkó és a Magyar Rock Aranykora": {
             "summary": (
                 "A hetvenes évek a zenei sokszínűség aranykora: a **Queen** szimfonikus stadionrockja, a Led Zeppelin és a Pink Floyd "
-                "monumentális albumai mellett a svéd **ABBA** tökéletesre csiszolt popdalai és a Bee Gees diszkóláza uralta "
-                "a világ tánctereit, miközben Stevie Wonder és Elton John sorra írta az örökzöldeket."
+                "mellett a svéd **ABBA** és a Bee Gees diszkóláza uralta a világ tánctereit, itthon pedig az **LGT**, az **Omega**, "
+                "a **Piramis**, a **Fonográf** és **Máté Péter** írták meg örökzöld klasszikusaikat."
             ),
-            "milestone": "A szintetizátorok elterjedése, az arénakoncertek és az európai popzene világsikere."
+            "milestone": "A szintetizátorok elterjedése, az arénakoncertek és az európai valamint magyar rockzene csúcskorszaka."
         },
-        "1980s – Az MTV korszaka, a Szintipop és a Pop Királyai": {
+        "1980s – Az MTV korszaka, a Szintipop és a Magyar Újhullám": {
             "summary": (
-                "A videóklip vált a legfontosabb fegyverré: **Michael Jackson** (Thriller), **Madonna** és **Prince** látványos "
-                "produkciói mellett a brit szintipop és new wave (Depeche Mode, Eurythmics, George Michael, U2) meghatározta "
-                "az évtized hangzását, amelyet az 1985-ös Live Aid koncert koronázott meg."
+                "A videóklip vált a legfontosabb fegyverré: **Michael Jackson**, **Madonna** és **Prince** látványos "
+                "produkciói mellett a brit szintipop (Depeche Mode, George Michael, U2) hódított, Magyarországon pedig "
+                "a **Hungária**, az **Edda**, a **KFT**, a **Bikini**, az **R-GO** és a **Neoton Família** töltötte meg a stadionokat."
             ),
-            "milestone": "A CD-lemez megjelenése, a dobgépek és szintetizátorok dominanciája, valamint a globális videóklip-kultúra."
+            "milestone": "A CD-lemez megjelenése, a szintetizátorok dominanciája és a globális videóklip-kultúra."
         },
-        "1990s – Grunge, Britpop, Eurodance és R&B": {
+        "1990s – Grunge, Britpop, Eurodance és a Magyar Megújulás": {
             "summary": (
-                "A Nirvana nyers grunge-hangzása után az Egyesült Királyságban az Oasis és a Blur (Britpop) vívott csatát, "
-                "Európát az Eurodance slágerek (Ace of Base, Haddaway) táncoltatták meg, miközben Whitney Houston, Céline Dion, "
-                "a Backstreet Boys és Tupac/Dr. Dre új csúcsokra vitték a popot, az R&B-t és a hip-hopot."
+                "A Nirvana grunge-hangzása után az Egyesült Királyságban az Oasis és a Blur vívott csatát, Európát az Eurodance "
+                "táncoltatta meg, miközben itthon a rendszerváltás után a **Republic**, a **Bonanza Banzai**, a **Rapülők**, "
+                "**Ákos**, **Charlie**, a **Tankcsapda** és a **Kispál és a Borz** új korszakot nyitott."
             ),
             "milestone": "A hip-hop mainstream áttörése, az elektronikus tánczene és a CD-eladások történelmi csúcsa."
         },
         "2000s – A Digitális forradalom, Pop-Rock és Modern R&B": {
             "summary": (
                 "Az iPod és az MP3 korszakában Coldplay, Amy Winehouse, Adele, Beyoncé, Eminem és Rihanna uralták a listákat, "
-                "miközben a modern pop-rock (Linkin Park, Green Day, The Killers) és az elektronikus zene (Daft Punk) "
-                "új hangzásokat hozott a rádiókba."
+                "miközben Magyarországon a **Quimby**, a **Hooligans**, a **30Y**, **Rúzsa Magdi** és a **Magna Cum Laude** "
+                "vált a fesztiválok és rádiók meghatározó erejévé."
             ),
             "milestone": "A digitális zeneletöltés kezdete és a műfajok közötti határok elmosódása."
         },
         "2010s – A Streaming-korszak és a Globális Pop": {
             "summary": (
                 "A Spotify és a YouTube átírta a zeneipart: Ed Sheeran, Taylor Swift, Bruno Mars, The Weeknd és Dua Lipa "
-                "milliárdos lejátszásokat értek el, miközben a latin pop (Despacito) és a K-pop (BTS) nyelvi határok nélkül "
-                "hódította meg a világot."
+                "milliárdos lejátszásokat értek el, miközben itthon a **Halott Pénz**, a **Wellhello**, a **Bagossy Brothers Company**, "
+                "a **Follow The Flow** és a **Punnany Massif** uralta a hazai fesztiválokat."
             ),
             "milestone": "A streaming-algoritmusok kora és a nem angol nyelvű slágerek globális visszatérése."
         },
-        "2020s – Retro-reneszánsz és a TikTok-slágerek": {
+        "2020s – Retro-reneszánsz, Latin Hullám és az Új Generáció": {
             "summary": (
-                "A 80-as évek szintihangzásának újjászületése (The Weeknd: Blinding Lights, Dua Lipa), Billie Eilish "
-                "minimalista hálószoba-popja és a közösségi médián keresztül pillanatok alatt világsikerré váló dalok évtizede."
+                "A 80-as évek szintihangzásának újjászületése (The Weeknd, Dua Lipa), a modern salsa és latin slágerek "
+                "(Bad Bunny, Rauw Alejandro, Marc Anthony), valamint itthon **Azahriah**, **Krúbi**, **Beton.Hofi**, "
+                "**Carson Coma** és **Dzsúdló** stadiontöltő sikereinek évtizede."
             ),
-            "milestone": "A rövid videós platformok hatása és a klasszikus évtizedek hangzásának modern újraértelmezése."
+            "milestone": "A közösségi platformok hatása és a magyar előadók történelmi arénarekordjai."
         }
     }
 
@@ -444,11 +565,10 @@ with tab_history:
 
     st.divider()
 
-    st.subheader("🎯 Világsláger Kvíz: Háttérsztorik, idézetek és párbajok")
+    st.subheader("🎯 Világ- és Magyar Sláger Kvíz: Háttérsztorik, idézetek és párbajok")
     if "pop_quiz_score" not in st.session_state:
         st.session_state.pop_quiz_score = 0
         st.session_state.pop_quiz_total = 0
-
 
     POP_CURATED_Q = [
         {
@@ -464,10 +584,10 @@ with tab_history:
             "info": "Carl Sagan csapata választotta be 1977-ben a csillagközi utazásra induló aranylemezre."
         },
         {
-            "q": "Melyik 1959-es belga sanzonklasszikus zongorakíséretét inspirálta Liszt Ferenc 6. magyar rapszódiája?",
-            "options": ["Jacques Brel: Ne me quitte pas", "Édith Piaf: Hymne à l'amour", "Frank Sinatra: Come Fly with Me", "Bobby Darin: Mack the Knife"],
-            "answer": "Jacques Brel: Ne me quitte pas",
-            "info": "A dal angolul 'If You Go Away' címen is világsiker lett, több száz előadó feldolgozta."
+            "q": "Melyik 1969-es magyar rockballadát dolgozta fel a Scorpions 'White Dove' címen és használta fel Kanye West is?",
+            "options": ["Omega: Gyöngyhajú lány", "Illés: Az utcán", "Locomotiv GT: Ringasd el magad", "Bergendy: Iskolatáska"],
+            "answer": "Omega: Gyöngyhajú lány",
+            "info": "Presser Gábor és Adamis Anna szerzeménye minden idők legismertebb magyar dala a világon."
         }
     ]
 
@@ -497,7 +617,7 @@ with tab_history:
             random.shuffle(opts)
             return {
                 "type": "💬 Dalszöveg-felismerő",
-                "q": f"Melyik világslágerből származik ez az ikonikus sor?\n\n*„{target['iconic_lyric']}”*",
+                "q": f"Melyik slágerből származik ez az ikonikus sor?\n\n*„{target['iconic_lyric']}”*",
                 "options": opts,
                 "answer": correct,
                 "info": target.get("history", "")
