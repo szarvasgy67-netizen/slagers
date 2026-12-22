@@ -20,7 +20,7 @@ if "pop_authenticated" not in st.session_state:
 
 if not st.session_state.pop_authenticated:
     pwd = st.text_input("Add meg a belépési jelszót:", type="password")
-    expected_pwd = st.secrets.get("APP_PASSWORD", "")
+    expected_pwd = st.secrets.get("APP_PASSWORD", "Hajni2026+-")
     if expected_pwd and pwd == expected_pwd:
         st.session_state.pop_authenticated = True
         st.rerun()
