@@ -1047,7 +1047,6 @@ with tab_avatar:
 "signature": "Tüzes fúvós-kiállások és ellenállhatatlan tánctéri ritmusváltás",
 "suno_prompt": "Vibrant modern Latin salsa fusion, passionate energetic vocals, syncopated piano montuno, fiery brass trumpets, congas, timbales, tropical dancefloor groove"
 }
-}
 if all_songs:
 sorted_av_songs = sorted(
 all_songs,
