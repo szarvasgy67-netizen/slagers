@@ -699,7 +699,7 @@ with tab_press:
             "Gemini API kulcs (opcionális):",
             type="password",
             key="user_gemini_key",
-            help="Ha megadsz egy Google AI Studio kulcsot (vagy beteszed a Secrets-be GEMINI_API_KEY néven), élő sajtóelemzést és egyedi avatár-átiratokat generál."
+            help="Ha megadsz egy Google AI Studio kulcsot (vagy beteszed a Secrets-be GEMINI_API_KEY néven), élő sajtóelemzést generál."
         )
 
     if all_songs:
@@ -772,7 +772,7 @@ with tab_press:
                 wiki_q = clean_query(f"{p_artist} zenekar énekes wikipedia")
                 st.link_button(
                     "🔎 Publikus életrajz keresése",
-                    f"https://google.com{wiki_q}",
+                    "https://google.com" + wiki_q,
                     use_container_width=True
                 )
 
@@ -787,7 +787,7 @@ with tab_press:
                 review_q = clean_query(f"{p_artist} {p_title} review kritika")
                 st.link_button(
                     "📰 Korabeli kritikák keresése",
-                    f"https://google.com{review_q}",
+                    "https://google.com" + review_q,
                     use_container_width=True
                 )
 
