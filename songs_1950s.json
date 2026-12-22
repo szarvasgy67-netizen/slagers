@@ -8403,8 +8403,508 @@
         "note": "A kétezres évek legsikeresebb kelet-európai világslágere."
       }
     ]
-  }
+  },
+  {
+    "decade": "1960s",
+    "rank": 38,
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "Folk Rock / Klasszikus Rock",
+    "origin": "USA",
+    "iconic_lyric": "How does it feel, to be without a home, like a complete unknown, like a rolling stone?",
+    "history": "Bob Dylan hatperces mesterműve – amelyben a fiatal Al Kooper véletlenül beült a stúdió Hammond-orgonája mögé, és létrehozta a dal ikonikus hangzását – örökre megváltoztatta a könnyűzenei dalszövegírás határait. A Rolling Stone magazin évtizedeken át minden idők legjobb dalának tartotta.",
+    "versions": [
+      {
+        "label": "Bob Dylan – 1965-ös Highway 61 Revisited verzió",
+        "note": "A folk-rock robbanás legfontosabb alapműve."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 39,
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "year": 1961,
+    "genre": "Pop / Ballada",
+    "origin": "USA",
+    "iconic_lyric": "Wise men say only fools rush in, but I can't help falling in love with you...",
+    "history": "Egy 18. századi francia szerelmes dal ('Plaisir d'amour') dallamára épülő ballada a Kék Hawaii című filmből, amely a hetvenes években minden Elvis-koncert megható zárószáma lett.",
+    "versions": [
+      {
+        "label": "Elvis Presley – 1961-es eredeti filmverzió",
+        "note": "Minden idők egyik legtöbbet feldolgozott romantikus balladája."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 40,
+    "title": "Hit the Road Jack",
+    "artist": "Ray Charles",
+    "year": 1961,
+    "genre": "R&B / Soul / Jazz",
+    "origin": "USA",
+    "iconic_lyric": "Hit the road Jack and don't you come back no more, no more, no more, no more!",
+    "history": "Percy Mayfield szerzeménye, amelyben Ray Charles és Margie Hendricks (a The Raelettes énekesnője) szellemes, civakodó párbeszéde Grammy-díjat és globális listavezető helyet hozott 1961-ben.",
+    "versions": [
+      {
+        "label": "Ray Charles – 1961-es eredeti felvétel",
+        "note": "A ritmusos R&B-zene egyik legvidámabb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 41,
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "year": 1963,
+    "genre": "Country / Rockabilly",
+    "origin": "USA",
+    "iconic_lyric": "I fell into a burning ring of fire, I went down, down, down and the flames went higher...",
+    "history": "June Carter (Johnny Cash későbbi felesége) írta a bimbózó, viharos szerelmükről, Johnny Cash pedig álmában hallott mexikói mariachi-trombitákkal egészítette ki – ez lett pályafutása legnagyobb slágere.",
+    "versions": [
+      {
+        "label": "Johnny Cash – 1963-as eredeti stúdióverzió",
+        "note": "A country és a rock határán álló halhatatlan klasszikus."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 42,
+    "title": "Suspicious Minds",
+    "artist": "Elvis Presley",
+    "year": 1969,
+    "genre": "Soul / Pop Rock",
+    "origin": "USA",
+    "iconic_lyric": "We're caught in a trap, I can't walk out, because I love you too much, baby...",
+    "history": "Elvis Presley nagy visszatérésének (1968 Comeback Special) csúcspontja, amely meghozta számára az utolsó Billboard #1 helyezést és a hetvenes évek Las Vegas-i koncertjeinek legenergikusabb pillanatát.",
+    "versions": [
+      {
+        "label": "Elvis Presley – 1969-es memphisi stúdióverzió",
+        "note": "A dal végén hallható lehalkítás-felhangosítás stúdiótrükkjével."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 43,
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "year": 1969,
+    "genre": "Pszichedelikus Folk / Art Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Ground Control to Major Tom...",
+    "history": "Stanley Kubrick 2001: Űrodüsszeia című filmje ihlette Major Tom űrhajós történetét, amelyet a BBC az Apollo–11 holdraszállásának televíziós közvetítése alatt is játszott, világsztárrá téve David Bowie-t.",
+    "versions": [
+      {
+        "label": "David Bowie – 1969-es eredeti felvétel",
+        "note": "Rick Wakeman (Yes) Mellotron-játékával."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 139,
+    "title": "Hallelujah",
+    "artist": "Leonard Cohen / Jeff Buckley",
+    "year": 1984,
+    "genre": "Folk Rock / Ballada",
+    "origin": "Világ (Kanada / USA)",
+    "iconic_lyric": "Now I've heard there was a secret chord that David played, and it pleased the Lord...",
+    "history": "Leonard Cohen több mint 80 versszakot írt hozzá egy New York-i szállodai szoba padlóján ülve 1984-ben, majd John Cale, Jeff Buckley (1994) és a Shrek című film tette a modern zenetörténet egyik legkatartikusabb himnuszává.",
+    "versions": [
+      {
+        "label": "Jeff Buckley – 1994-es Grace albumverzió",
+        "note": "Csak egy szóló elektromos gitár és Jeff Buckley angyali énekhangja."
+      },
+      {
+        "label": "Leonard Cohen – Live in London (2008)",
+        "note": "A szerző mély, bölcs baritonjával előadott felejthetetlen verzió."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 140,
+    "title": "Sledgehammer",
+    "artist": "Peter Gabriel",
+    "year": 1986,
+    "genre": "Pop Rock / Funk Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "You could have a steam train, if you'd just lay down your tracks...",
+    "history": "A Genesis egykori énekese a 60-as évek soul-fúvósai előtt tisztelgett ezzel a dallal, amelynek gyurmaanimációs videóklipje rekordot döntő 9 MTV Video Music Awards díjat nyert, és a csatorna történetének legtöbbet játszott klipje lett.",
+    "versions": [
+      {
+        "label": "Peter Gabriel – 1986-os Aardman animációs klip",
+        "note": "A Wallace és Gromit alkotói által készített legendás videó."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 141,
+    "title": "Need You Tonight",
+    "artist": "INXS",
+    "year": 1987,
+    "genre": "Dance-Rock / Funk Rock",
+    "origin": "Világ (Ausztrália)",
+    "iconic_lyric": "Come over here, all you got is this moment...",
+    "history": "Andrew Farriss billentyűs egy taxiba szállva azonnal lejátszotta a kazettán rögzített riffet Michael Hutchence énekesnek, aki tíz perc alatt megírta hozzá a szöveget – az ausztrál zenekar egyetlen amerikai #1 slágere lett.",
+    "versions": [
+      {
+        "label": "INXS – 1987-es Kick albumverzió",
+        "note": "Michael Hutchence karizmatikus, érzéki előadásával."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 142,
+    "title": "Land of Confusion",
+    "artist": "Genesis",
+    "year": 1986,
+    "genre": "Pop Rock / Art Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "This is the world we live in, and these are the hands we're given...",
+    "history": "Phil Collins, Tony Banks és Mike Rutherford a hidegháborús politikai feszültségeket figurázta ki a brit Spitting Image bábkészítőivel forgatott szatirikus videóklipben.",
+    "versions": [
+      {
+        "label": "Genesis – 1986-os bábos videóklip",
+        "note": "Grammy-díjas videóklip és az Invisible Touch album egyik legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 107,
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "year": 1990,
+    "genre": "Hard Rock",
+    "origin": "Világ (Ausztrália)",
+    "iconic_lyric": "You've been thunderstruck!",
+    "history": "Angus Young egy kézzel (tapping-szerű technikával) játszott, villámgyors nyitó gitárfutamára és a 'Thunder!' kiáltásokra épülő stadionrock-himnusz az AC/DC egyik legnépszerűbb és legtöbbet streamelt klasszikusa.",
+    "versions": [
+      {
+        "label": "AC/DC – Live at River Plate (2009)",
+        "note": "Buenos Airesben 70 ezer tomboló néző előtt előadott elképesztő koncertfelvétel."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 108,
+    "title": "Innuendo",
+    "artist": "Queen",
+    "year": 1991,
+    "genre": "Progresszív Rock / Flamenco Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "While the sun hangs in the sky and the desert has sand...",
+    "history": "A Queen utolsó, Freddie Mercury életében megjelent albumának hat és fél perces címadó dala, amelyben a Yes gitárosa, Steve Howe játszotta a villámgyors flamenco-gitárszólót – a dal azonnal az 1. helyen debütált Angliában.",
+    "versions": [
+      {
+        "label": "Queen – 1991-es animációs videóklip",
+        "note": "Leonardo da Vinci rajzait és a zenekar korábbi klipjeit ötvöző remekmű."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 22,
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "Alternatív Rock / Britpop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Look at the stars, look how they shine for you...",
+    "history": "Chris Martin egy walesi stúdió udvarán a csillagos eget nézve találta ki a dallamot, a címet pedig a stúdióban heverő sárga telefonkönyv (Yellow Pages) adta – ez a dal tette világhírűvé a Coldplayt.",
+    "versions": [
+      {
+        "label": "Coldplay – 2000-es tengerparton sétálós videóklip",
+        "note": "Egyetlen vágás nélkül, esős hajnalon forgatott klip."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 23,
+    "title": "Can't Stop",
+    "artist": "Red Hot Chili Peppers",
+    "year": 2002,
+    "genre": "Funk Rock / Alternatív Rock",
+    "origin": "USA",
+    "iconic_lyric": "Can't stop, addicted to the shindig...",
+    "history": "John Frusciante pattogó funk-gitárriffjére és Flea slap-basszusjátékára épülő sláger a By the Way albumról, amely évtizedek óta a zenekar koncertjeinek robbanékony nyitószáma.",
+    "versions": [
+      {
+        "label": "Red Hot Chili Peppers – 2003-as Mark Romanek videóklip",
+        "note": "Erwin Wurm 'One Minute Sculptures' szobrai által ihletett humoros klip."
+      }
+    ]
+  },
+  {
 
-]
+    "decade": "2000s",
+    "rank": 24,
+    "title": "Chop Suey!",
+    "artist": "System of a Down",
+    "year": 2001,
+    "genre": "Alternatív Metal / Nu Metal",
+    "origin": "USA / Örményország",
+    "iconic_lyric": "Wake up! Grab a brush and put a little make-up!",
+    "history": "Az örmény-amerikai zenekar Toxicity albumának vezető dala, amelyben a villámgyors hadarás, a kemény gitárriffek és a szimfonikus, dallamos refrén váltakozása meghozta az első egymilliárdos YouTube-megtekintést a metál műfajban.",
+    "versions": [
+      {
+        "label": "System of a Down – 2001-es hivatalos videóklip",
+        "note": "Rick Rubin producer irányításával készült modern metálklasszikus."
+      }
+    ]
+  }
+  {
+    "decade": "2000s",
+    "rank": 25,
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "Alternatív Rock / Zongorás Ballada",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Nobody said it was easy, it's such a shame for us to part...",
+    "history": "Chris Martin George Harrison 'All Things Must Pass' című albumának hatására, egy elhangolódott pianínón írta meg ezt a szívszorító balladát, amelynek visszafelé lejátszott videóklipjéhez az énekes hetekig tanulta visszafelé énekelni a dalszöveget.",
+    "versions": [
+      {
+        "label": "Coldplay – 2002-es visszafelé forgatott videóklip",
+        "note": "Három MTV Video Music Awards díjat nyert el."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 26,
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "genre": "Soul / R&B",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "They tried to make me go to rehab, I said, 'No, no, no'...",
+    "history": "Amy Winehouse és Mark Ronson producer egy londoni séta során beszélgettek, amikor Amy elmesélte, hogy az apja elvonóra akarta küldeni – Ronson azonnal meglátta benne a slágert, amely három Grammy-díjat (köztük az Év Dalát és az Év Felvételét) nyert el.",
+    "versions": [
+      {
+        "label": "Amy Winehouse – 2006-os hivatalos videóklip",
+        "note": "A Back to Black album világsikerű nyitókislemeze."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 27,
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "year": 2003,
+    "genre": "Garage Rock / Alternatív Rock",
+    "origin": "USA",
+    "iconic_lyric": "I'm gonna fight 'em off, a seven nation army couldn't hold me back...",
+    "history": "Jack White egy 1950-es évekbeli félakusztikus gitáron, oktávpedállal játszotta fel a zenetörténet legismertebb stadion-riffjét (amely basszusgitárnak hangzik, pedig nincs is basszusgitáros a zenekarban). Azóta a világ összes futballstadionjában ezt énekli a közönség.",
+    "versions": [
+      {
+        "label": "The White Stripes – 2003-as háromszöges videóklip",
+        "note": "Grammy-díjas 'Legjobb rockdal' győztes."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 28,
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "genre": "Alternatív Rock / Nu Metal",
+    "origin": "USA",
+    "iconic_lyric": "I've become so numb, I can't feel you there...",
+    "history": "A Meteora album záródala, amelynek Prágában (a Károly hídon és a Szent Vitus-székesegyházban) forgatott videóklipje a 2000-es évek rockzenéjének egyik legnézettebb alkotása lett.",
+    "versions": [
+      {
+        "label": "Linkin Park – 2003-as prágai videóklip",
+        "note": "Chester Bennington elsöprő énekével."
+      },
+      {
+        "label": "Jay-Z & Linkin Park – Numb/Encore (2004)",
+        "note": "Grammy-díjas rock és hip-hop mashup."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 29,
+    "title": "Chasing Cars",
+    "artist": "Snow Patrol",
+    "year": 2006,
+    "genre": "Alternatív Rock / Pop Rock",
+    "origin": "Egyesült Királyság (Skócia / Észak-Írország)",
+    "iconic_lyric": "If I lay here, if I just lay here, would you lie with me and just forget the world?",
+    "history": "Gary Lightbody énekes egy pohár fehérbor után, tíz perc alatt írta meg a kertben ülve: a Grace klinika sorozat egyik kulcsjelenete után a 21. század legtöbbet játszott dala lett a brit rádiókban.",
+    "versions": [
+      {
+        "label": "Snow Patrol – 2006-os eredeti stúdióverzió",
+        "note": "A csendes gitár-arpeggióból monumentális fináléba ívelő ballada."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 30,
+    "title": "Boulevard of Broken Dreams / Wake Me Up When September Ends",
+    "artist": "Green Day",
+    "year": 2005,
+    "genre": "Pop Punk / Alternatív Rock",
+    "origin": "USA",
+    "iconic_lyric": "Summer has come and passed, the innocent can never last...",
+    "history": "Billie Joe Armstrong édesapja korai halálának emlékére írta ezt a megható akusztikus-elektromos balladát az American Idiot albumra, amely az évtized egyik legérzelmesebb rockdala lett.",
+    "versions": [
+      {
+        "label": "Green Day – 2005-ös hivatalos videóklip",
+        "note": "Az American Idiot korszak másik világsikerű klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 27,
+    "title": "Skyfall",
+    "artist": "Adele",
+    "year": 2012,
+    "genre": "Szimfonikus Pop / Filmzene",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Let the sky fall, when it crumbles, we will stand tall...",
+    "history": "A 23. James Bond-film főcímdala, amelyet Adele és Paul Epworth 77 tagú szimfonikus zenekarral vett fel az Abbey Road Stúdióban – ez lett az első Bond-betétdal, amely elnyerte az Oscar-díjat és a Golden Globe-díjat is.",
+    "versions": [
+      {
+        "label": "Adele – 2012-es eredeti filmzene",
+        "note": "A klasszikus Shirley Bassey-féle Bond-dalok méltó utódja."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 28,
+    "title": "Hello",
+    "artist": "Adele",
+    "year": 2015,
+    "genre": "Soul / Pop Ballada",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Hello from the other side, I must've called a thousand times...",
+    "history": "A 25 album visszatérő kislemeze rekordidő (87 nap) alatt érte el az egymilliárdos YouTube-megtekintést, 36 országban lett listavezető, és három Grammy-díjat (köztük az Év Dalát) nyert.",
+    "versions": [
+      {
+        "label": "Adele – 2015-ös Xavier Dolan szépia videóklip",
+        "note": "IMAX kamerákkal forgatott, ikonikus videóklip."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 29,
+    "title": "Cheap Thrills",
+    "artist": "Sia",
+    "year": 2016,
+    "genre": "Dance-Pop / Tropical Pop",
+    "origin": "Világ (Ausztrália)",
+    "iconic_lyric": "Baby, I don't need dollar bills to have fun tonight, I love cheap thrills!",
+    "history": "Sia eredetileg Rihannának írta a dalt, de amikor Rihanna visszautasította, saját maga vette fel a This Is Acting albumra – az első Billboard #1 slágere lett, és egész Európát meghódította.",
+    "versions": [
+      {
+        "label": "Sia – 2016-os hivatalos videóklip",
+        "note": "Maddie Ziegler táncával és az ikonikus fekete-fehér parókával."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 30,
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "year": 2013,
+    "genre": "Pop Rock / Folk Pop",
+    "origin": "USA",
+    "iconic_lyric": "Lately, I've been, I've been losing sleep, dreaming about the things that we could be...",
+    "history": "Ryan Tedder eredetileg Beyoncé számára kezdte el írni a dalt, végül a OneRepublic Native albumának legnagyobb világsikere lett, több mint 4 milliárdos YouTube-nézettséggel.",
+    "versions": [
+      {
+        "label": "OneRepublic – 2013-as New Orleans-i videóklip",
+        "note": "Az évtized egyik legenergikusabb pop-rock slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 31,
+    "title": "Take Me to Church",
+    "artist": "Hozier",
+    "year": 2013,
+    "genre": "Indie Rock / Soul",
+    "origin": "Európa (Írország)",
+    "iconic_lyric": "Take me to church, I'll worship like a dog at the shrine of your lies...",
+    "history": "Az ír Andrew Hozier-Byrne saját szülei padlásán vette fel a demót, amely gospel- és blues-ihletésű drámai erejével az évtized egyik legelismertebb alternatív világslágere lett.",
+    "versions": [
+      {
+        "label": "Hozier – 2013-as fekete-fehér videóklip",
+        "note": "Grammy-jelölt 'Az év dala' mestermű."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 32,
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "year": 2013,
+    "genre": "Neo-Soul / Funk Pop",
+    "origin": "USA",
+    "iconic_lyric": "Clap along if you feel like a room without a roof...",
+    "history": "A Gru 2 (Despicable Me 2) című animációs filmhez írt dal a világ legelső 24 órás interaktív videóklipjével 35 országban lett listavezető, és több mint 13 millió példányban kelt el.",
+    "versions": [
+      {
+        "label": "Pharrell Williams – 2013-as hivatalos klip",
+        "note": "Az évtized legvidámabb, örök jókedvet sugárzó slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 15,
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "genre": "Pop Rock / Funk Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Watermelon sugar high!",
+    "history": "A Fine Line album Grammy-díjas nyári slágere fúvósokkal és hetvenes évekbeli soft-rock hangzással hódította meg a világot 2020 nyarán.",
+    "versions": [
+      {
+        "label": "Harry Styles – 2020-as malibui tengerparti videóklip",
+        "note": "A Harry Styles első amerikai Billboard #1 kislemeze."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 16,
+    "title": "Easy on Me",
+    "artist": "Adele",
+    "year": 2021,
+    "genre": "Pop / Zongorás Ballada",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Go easy on me, baby, I was still a child...",
+    "history": "Hat év kihagyás után Adele visszatérő zongorás balladája a 30 albumról rekordot döntő 24 millió első napi Spotify-lejátszással debütált, és Grammy-díjat nyert.",
+    "versions": [
+      {
+        "label": "Adele – 2021-es Xavier Dolan videóklip",
+        "note": "A kottalapok szélben szálló ikonikus jelenetével."
+      }
+    ]
+  }
 
 
