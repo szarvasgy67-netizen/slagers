@@ -737,8 +737,15 @@ with tab_press:
     )
 
     with st.sidebar:
+        
         st.divider()
         st.markdown("### 🤖 AI Stúdió Beállítás")
+        st.selectbox(
+            "Válassz Gemini modellt:",
+            list(AVAILABLE_GEMINI_MODELS.keys()),
+            key="selected_gemini_model",
+            help="Automatikus módban a rendszer végigpróbálja a legújabb elérhető modelleket."
+        )
         st.text_input(
             "Gemini API kulcs (opcionális):",
             type="password",
