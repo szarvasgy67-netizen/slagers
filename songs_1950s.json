@@ -14872,5 +14872,329 @@
         "note": "Harrison halála után egy évvel Eric Clapton, Paul McCartney és Ringo Starr kíséretében adott előadás a YouTube-on közel 300 milliós megtekintést ért el."
       }
     ]
+  },
+  [
+  {
+    "decade": "2010s",
+    "rank": 882,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "genre": "Synthwave / Synth-Pop",
+    "origin": "Kanada",
+    "iconic_lyric": "I said, ooh, I'm blinded by the lights, no, I can't sleep until I feel your touch...",
+    "history": "Az After Hours album nyolcvanas évekbeli szintipop-hangzást megidéző világsikere, amely több mint 5,7 milliárd lejátszással minden idők legtöbbet streamelt dala a Spotify-on.",
+    "versions": [
+      {
+        "label": "The Weeknd – 2019-es stúdióverzió",
+        "note": "Rekordideig, 90 hétig szerepelt az amerikai Billboard Hot 100 listán, és minden idők legsikeresebb kislemezévé vált."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 883,
+    "title": "Sweater Weather",
+    "artist": "The Neighbourhood",
+    "year": 2012,
+    "genre": "Indie Rock / Alternative Pop",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "'Cause it's too cold for you here, and now, so let me hold both your hands in the holes of my sweater...",
+    "history": "Az I Love You. című debütáló album kultikus slágere, amely laza, kaliforniai indie-rock hangulatával és fülbemászó dallamával átlépte az 5 milliárdos lejátszást a Spotify-on.",
+    "versions": [
+      {
+        "label": "The Neighbourhood – 2012-es stúdióverzió",
+        "note": "A megjelenése után évekkel a közösségi médiának köszönhetően újabb hullámban vált a Z generáció egyik legkedveltebb himnuszává."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 884,
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "genre": "Synth-Pop / Indie Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "In this world, it's just us, you know it's not the same as it was...",
+    "history": "A Harry's House album első kislemeze, amely vidám, pattogó szintipop-ritmusa mögött melankolikus, személyes szöveget rejt, és 15 hétig vezette a Billboard Hot 100 listát.",
+    "versions": [
+      {
+        "label": "Harry Styles – 2022-es stúdióverzió",
+        "note": "A 2020-as évtized egyik legnagyobb globális popslágere, több mint 4,7 milliárdos lejátszással."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 885,
+    "title": "Sunflower",
+    "artist": "Post Malone & Swae Lee",
+    "year": 2018,
+    "genre": "Dream Pop / Hip-Hop",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "Then you're left in the dust, unless I stuck by ya, you're the sunflower...",
+    "history": "A Pókember: Irány a Pókverzum! animációs film betétdalaként született könnyed, dallamos sláger, amely az amerikai RIAA történetének első kétszeres gyémántlemezévé (20x platina) vált.",
+    "versions": [
+      {
+        "label": "Post Malone & Swae Lee – 2018-as stúdióverzió",
+        "note": "A filmzene és a streaming-korszak egyik legnagyobb közös diadala."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 886,
+    "title": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "year": 2018,
+    "genre": "Pop Ballad / Blue-Eyed Soul",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Now the day bleeds into nightfall, and you're not here to get me through it all...",
+    "history": "Egyszerű zongorakíséretre és Lewis Capaldi nyers, érzelemdús énekhangjára épülő ballada a veszteségről és a gyászról, amely hét hétig vezette a brit slágerlistát és az USA-ban is #1 lett.",
+    "versions": [
+      {
+        "label": "Lewis Capaldi – 2018-as stúdióverzió",
+        "note": "A brit zenetörténet egyik legtöbbet streamelt dala, több mint 4,5 milliárd lejátszással."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 887,
+    "title": "BIRDS OF A FEATHER",
+    "artist": "Billie Eilish",
+    "year": 2024,
+    "genre": "Indie Pop / Synth-Pop",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "Birds of a feather, we should stick together, I know I said I'd never think I wasn't better alone...",
+    "history": "A Hit Me Hard and Soft album egyik legvilágosabb, legdallamosabb szerzeménye, amelyet Billie Eilish bátyjával, Finneasszal írt, és rekordgyorsasággal lépte át a 4 milliárdos lejátszást.",
+    "versions": [
+      {
+        "label": "Billie Eilish – 2024-es stúdióverzió",
+        "note": "A 2024-es év legtöbbet streamelt dala lett világszerte."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 888,
+    "title": "I Wanna Be Yours",
+    "artist": "Arctic Monkeys",
+    "year": 2013,
+    "genre": "Indie Rock / Psychedelic Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "I wanna be your vacuum cleaner, breathing in your dust...",
+    "history": "Az AM című album záródala, amely John Cooper Clarke brit punkköltő azonos című versét zenésíti meg lassú, hipnotikus gitár- és dobalappal.",
+    "versions": [
+      {
+        "label": "Arctic Monkeys – AM (2013-as albumverzió)",
+        "note": "Bár sosem jelent meg kislemezen, az évek során a zenekar legnépszerűbb dalává nőtte ki magát több mint 4,1 milliárd lejátszással."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 889,
+    "title": "The Night We Met",
+    "artist": "Lord Huron",
+    "year": 2015,
+    "genre": "Indie Folk / Indie Rock",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "I had all and then most of you, some and now none of you...",
+    "history": "A Strange Trails album melankolikus, visszhangos gitárokra épülő folk-rock balladája, amely a 13 okom volt (13 Reasons Why) című sorozat kulcsjelenetében felcsendülve vált globális jelenséggé.",
+    "versions": [
+      {
+        "label": "Lord Huron – 2015-ös stúdióverzió",
+        "note": "Több mint 4,1 milliárdos lejátszással minden idők legsikeresebb indie-folk dalai közé tartozik."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 890,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "genre": "Pop Rock / Arena Rock",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "First things first, I'ma say all the words inside my head...",
+    "history": "Az Evolve album erőteljes, ütőhangszer-központú himnusza, amelyet Dan Reynolds személyes fájdalmai és küzdelmei ihlettek, és azonnali stadionrock-klasszikussá vált.",
+    "versions": [
+      {
+        "label": "Imagine Dragons – 2017-es stúdióverzió",
+        "note": "Több mint 4 milliárdos lejátszással a zenekar legsikeresebb dala."
+      }
+    ]
+  }
+  {
+    "decade": "2010s",
+    "rank": 891,
+    "title": "Starboy",
+    "artist": "The Weeknd & Daft Punk",
+    "year": 2016,
+    "genre": "R&B / Electropop",
+    "origin": "Kanada / Franciaország",
+    "iconic_lyric": "Look what you've done, I'm a motherfuckin' starboy...",
+    "history": "Az azonos című album címadó dala, amelyben a francia Daft Punk elektronikus alapjai és The Weeknd sötét R&B hangzásvilága találkozik; közel 5 milliárd lejátszással a Spotify örökranglistájának 4. helyezettje.",
+    "versions": [
+      {
+        "label": "The Weeknd feat. Daft Punk – 2016-os stúdióverzió",
+        "note": "Listavezető lett az Egyesült Államokban és számos európai országban is."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 892,
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "genre": "Electropop / Alt-Pop",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "So you're a tough guy, like it really rough guy, just can't get enough guy...",
+    "history": "Minimalista basszusvonalára és suttogó énekére épülő sláger a When We All Fall Asleep, Where Do We Go? albumról, amely Grammy-díjat nyert az Év Dala és az Év Felvétele kategóriában is.",
+    "versions": [
+      {
+        "label": "Billie Eilish – 2019-es stúdióverzió",
+        "note": "Több mint 3 milliárd lejátszással a 2010-es évek végének egyik legnagyobb popkulturális jelensége."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 893,
+    "title": "Do I Wanna Know?",
+    "artist": "Arctic Monkeys",
+    "year": 2013,
+    "genre": "Indie Rock / Garage Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Have you got colour in your cheeks? Do you ever get that fear that you can't shift the type...",
+    "history": "Az AM című album nyitódala, amely súlyos, hipnotikus gitárriffjével és Alex Turner sötét, éjszakai hangulatú dalszövegével a 2010-es évek egyik legikonikusabb rockdala lett.",
+    "versions": [
+      {
+        "label": "Arctic Monkeys – 2013-as stúdióverzió",
+        "note": "A YouTube-on közel 2 milliárdos megtekintést, a Spotify-on pedig több mint 2,5 milliárdos lejátszást ért el."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 894,
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "year": 2012,
+    "genre": "Alternative Rock / Electronic Rock",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "I'm waking up to ash and dust, I wipe my brow and I sweat my rust...",
+    "history": "A Night Visions debütáló album áttörést hozó slágere, amely apokaliptikus szövegével, dubstepes basszusaival és hatalmas dobjaival 87 hétig szerepelt a Billboard Hot 100 listán.",
+    "versions": [
+      {
+        "label": "Imagine Dragons – 2012-es stúdióverzió",
+        "note": "Grammy-díjat nyert a legjobb rockteljesítmény kategóriában, és gyémántlemez lett az USA-ban."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 895,
+    "title": "Circles",
+    "artist": "Post Malone",
+    "year": 2019,
+    "genre": "Pop Rock / Synth-Pop",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "Seasons change and our love went cold, feed the flame 'cause we can't let go...",
+    "history": "A Hollywood's Bleeding album egyik legdallamosabb, gitáralapú pop-rock slágere, amely lágy, melankolikus hangzásával több mint 3,3 milliárdos lejátszást gyűjtött a Spotify-on.",
+    "versions": [
+      {
+        "label": "Post Malone – 2019-es stúdióverzió",
+        "note": "Listavezető (#1) lett az amerikai Billboard Hot 100 listán, és több mint egy évig maradt a Top 10-ben."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 896,
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "genre": "Pop Rock / Funk Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Tastes like strawberries on a summer evenin', and it sounds just like a song...",
+    "history": "A Fine Line album nyári hangulatú, fúvósokkal és funkys gitárokkal dúsított slágere, amely meghozta Harry Styles első amerikai listavezető (#1) helyezését és első Grammy-díját.",
+    "versions": [
+      {
+        "label": "Harry Styles – 2019-es stúdióverzió",
+        "note": "Több mint 3,4 milliárd lejátszással a Spotify örökranglistájának Top 50-es szereplője."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 897,
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "year": 2013,
+    "genre": "Indie Folk / Indie Pop",
+    "origin": "Ausztrália",
+    "iconic_lyric": "Lady, running down to the riptide, taken away to the dark side...",
+    "history": "Ukulelére épülő, könnyed ausztrál indie-folk sláger, amely egyszerű akkordmenetével és fülbemászó refrénjével átlépte a 4 milliárdos lejátszást, és a Top 20-ba jutott.",
+    "versions": [
+      {
+        "label": "Vance Joy – 2013-as stúdióverzió",
+        "note": "A brit kislemezlistán rekordideig, több mint két évig szerepelt a Top 100-ban."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 898,
+    "title": "Heat Waves",
+    "artist": "Glass Animals",
+    "year": 2020,
+    "genre": "Indie Pop / Psychedelic Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Sometimes, all I think about is you, late nights in the middle of June...",
+    "history": "A Dreamland album lassan beérő világsikere, amely 59 hét után jutott fel a Billboard Hot 100 élére, ezzel minden idők leghosszabb útját tette meg a csúcsig.",
+    "versions": [
+      {
+        "label": "Glass Animals – 2020-as stúdióverzió",
+        "note": "Több mint 4 milliárdos lejátszással a 2020-as évtized egyik legnagyobb alvó slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 899,
+    "title": "Take Me to Church",
+    "artist": "Hozier",
+    "year": 2013,
+    "genre": "Indie Rock / Soul Rock",
+    "origin": "Írország",
+    "iconic_lyric": "Take me to church, I'll worship like a dog at the shrine of your lies...",
+    "history": "Az ír énekes-dalszerző padlásszobában rögzített, erőteljes gospel- és blues-ihletésű rockballadája, amely mély társadalmi mondanivalójával és drámai énekével világsikert aratott.",
+    "versions": [
+      {
+        "label": "Hozier – 2013-as stúdióverzió",
+        "note": "Több mint 3,7 milliárdos lejátszással a Spotify örökranglistájának Top 30-as szereplője."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 900,
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "year": 2013,
+    "genre": "Pop Rock / Folk Pop",
+    "origin": "Egyesült Államok",
+    "iconic_lyric": "Lately, I've been, I've been losing sleep, dreaming about the things that we could be...",
+    "history": "A Native album folk-popos lüktetésű, egyre gyorsuló tempójú slágere Ryan Tedder tollából, amely több mint 3,7 milliárd lejátszással a Top 30 állandó tagja.",
+    "versions": [
+      {
+        "label": "OneRepublic – 2013-as stúdióverzió",
+        "note": "Az Egyesült Királyságban listavezető (#1), az USA-ban pedig #2 lett."
+      }
+    ]
   }
 ]
