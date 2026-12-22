@@ -7082,7 +7082,330 @@
         "note": "Grammy-díjas rap-előadás és az évezredforduló nagy berobbanása."
       }
     ]
-   }
+   },
+    ,{
+    "decade": "1980s",
+    "rank": 101,
+    "title": "Beds Are Burning",
+    "artist": "Midnight Oil",
+    "year": 1987,
+    "genre": "Alternatív Rock / Heartland Rock",
+    "origin": "Világ (Ausztrália)",
+    "iconic_lyric": "How can we dance when our earth is turning? How do we sleep while our beds are burning?",
+    "history": "Az ausztrál zenekar az őslakos pintupi nép földjeinek visszaadásáért írt szenvedélyes környezetvédelmi és emberi jogi rockhimnuszát, amely az egész világon hatalmas sláger lett.",
+    "versions": [
+      {
+        "label": "Midnight Oil – 1987-es hivatalos videóklip",
+        "note": "Peter Garrett jellegzetes, energikus színpadi táncával és rézfúvós kíséretével."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 102,
+    "title": "Burning Heart",
+    "artist": "Survivor",
+    "year": 1985,
+    "genre": "Arénarock / Hard Rock",
+    "origin": "USA",
+    "iconic_lyric": "In the burning heart, just about to burst...",
+    "history": "Az Eye of the Tiger sikere után Sylvester Stallone a Rocky IV című filmhez is a Survivort kérte fel: a hidegháborús bokszmérkőzés feszültségét megidéző dal a Billboard lista 2. helyéig és az európai listák csúcsáig jutott.",
+    "versions": [
+      {
+        "label": "Survivor – 1985-ös Rocky IV videóklip",
+        "note": "Jimi Jamison erőteljes énekhangjával."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 103,
+    "title": "Can't Fight This Feeling",
+    "artist": "REO Speedwagon",
+    "year": 1984,
+    "genre": "Power Ballada / Soft Rock",
+    "origin": "USA",
+    "iconic_lyric": "And I can't fight this feeling anymore, I've forgotten what I started fighting for...",
+    "history": "Kevin Cronin énekes tíz éven át csiszolta ezt a zongorából robbanékony stadionrock-balladába átcsapó dalt, amely három héten át vezette az amerikai Billboard listát.",
+    "versions": [
+      {
+        "label": "REO Speedwagon – 1985-ös hivatalos videóklip",
+        "note": "A nyolcvanas évek arénarock-balladáinak egyik mintapéldája."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 104,
+    "title": "Heat of the Moment",
+    "artist": "Asia",
+    "year": 1982,
+    "genre": "Progresszív Rock / Arénarock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "And now you find yourself in '82, the disco hotspots hold no charm for you...",
+    "history": "A brit progresszív rock szupergroup (a Yes, a King Crimson, az ELP és a Buggles tagjaiból) bemutatkozó kislemeze John Wetton szárnyaló énekével és Geoff Downes billentyűjátékával azonnal világsiker lett.",
+    "versions": [
+      {
+        "label": "Asia – 1982-es hivatalos videóklip",
+        "note": "Az 1982-es év egyik legsikeresebb rockalbumának vezető dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 105,
+    "title": "Don't Cry",
+    "artist": "Asia",
+    "year": 1983,
+    "genre": "Arénarock / Pop Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Don't cry now that I've found you...",
+    "history": "Az Asia második albumának (Alpha) legnagyobb világslágere, amely fülbemászó refrénjével és dallamos gitárszólójával az amerikai Mainstream Rock lista 1. helyére ugrott.",
+    "versions": [
+      {
+        "label": "Asia – 1983-as hivatalos videóklip",
+        "note": "Steve Howe gitárjátékával és John Wetton erőteljes énekével."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 106,
+    "title": "I Surrender",
+    "artist": "Rainbow",
+    "year": 1981,
+    "genre": "Hard Rock / Melodic Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "I surrender to your heart, babe, do anything that you want me to do...",
+    "history": "Ritchie Blackmore zenekara Joe Lynn Turner énekessel készítette el ezt a dallamos hard rock klasszikust (Russ Ballard szerzeményét), amely Angliában a 3. helyig, Európában pedig a listák élére jutott.",
+    "versions": [
+      {
+        "label": "Rainbow – 1981-es hivatalos videóklip",
+        "note": "Ritchie Blackmore kristálytiszta gitárjátékával."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 107,
+    "title": "In the Army Now",
+    "artist": "Status Quo",
+    "year": 1986,
+    "genre": "Pop Rock / Boogie Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "You're in the army now, oh-oo-oh, you're in the army now...",
+    "history": "A holland Bolland & Bolland testvérpár dalából a brit Status Quo készített menetelős, háborúellenes himnuszt, amely egész Európában listavezető lett.",
+    "versions": [
+      {
+        "label": "Status Quo – 1986-os hivatalos videóklip",
+        "note": "A zenekar egyik legnagyobb európai sikere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 108,
+    "title": "Owner of a Lonely Heart",
+    "artist": "Yes",
+    "year": 1983,
+    "genre": "Pop Rock / Progresszív Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Move yourself, you always live your life never thinking of the future...",
+    "history": "Trevor Rabin gitáros hozta a dal alapját a Yesbe, amelyet Trevor Horn producer a nyolcvanas évek legmodernebb dobgép- és szintetizátorhangzásával ötvözött – ezzel a progresszív rock legenda megszerezte egyetlen Billboard #1 slágerét.",
+    "versions": [
+      {
+        "label": "Yes – 1983-as hivatalos videóklip",
+        "note": "A nyolcvanas évek egyik legikonikusabb gitárriffjével és zenekari ütéseivel."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 109,
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "genre": "Hard Rock / Arénarock",
+    "origin": "USA",
+    "iconic_lyric": "Take me down to the Paradise City, where the grass is green and the girls are pretty...",
+    "history": "Egy turnébusz hátuljában, akusztikus gitárokon született az Appetite for Destruction album hatperces stadionrock-himnusza, amely sípszóval indul és Slash villámgyors gitárszólójával robban szét a végén.",
+    "versions": [
+      {
+        "label": "Guns N' Roses – 1988-as stadionkoncert videóklip",
+        "note": "A zenekar koncertjeinek állandó zárószáma."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 110,
+    "title": "Out in the Fields",
+    "artist": "Gary Moore & Phil Lynott",
+    "year": 1985,
+    "genre": "Hard Rock / Celtic Rock",
+    "origin": "Európa (Írország / Egyesült Királyság)",
+    "iconic_lyric": "No flag, no uniform ever stopped a bullet from a gun...",
+    "history": "Két ír rocklegenda, Gary Moore és a Thin Lizzy frontembere, Phil Lynott közös háborúellenes mesterműve az észak-írországi konfliktusról – ez volt Phil Lynott utolsó stúdiófelvétele 1986-os halála előtt.",
+    "versions": [
+      {
+        "label": "Gary Moore & Phil Lynott – 1985-ös hivatalos videóklip",
+        "note": "Gary Moore síró, szenvedélyes gitárjátékával."
+      }
+    ]
+  },
+  ,{
+    "decade": "1980s",
+    "rank": 111,
+    "title": "Pride (In the Name of Love)",
+    "artist": "U2",
+    "year": 1984,
+    "genre": "Post-Punk / Arénarock",
+    "origin": "Európa (Írország)",
+    "iconic_lyric": "Early morning, April 4, shot rings out in the Memphis sky...",
+    "history": "Martin Luther King Jr. polgárjogi harcos életének és 1968-as meggyilkolásának állít emléket The Edge csillogó gitárjátékával és Bono szenvedélyes énekével – az egyik legtöbbet játszott U2-koncertdal.",
+    "versions": [
+      {
+        "label": "U2 – 1984-es hivatalos videóklip",
+        "note": "A The Unforgettable Fire album vezető kislemeze."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 112,
+    "title": "Rock You Like a Hurricane",
+    "artist": "Scorpions",
+    "year": 1984,
+    "genre": "Hard Rock / Heavy Metal",
+    "origin": "Európa (Németország)",
+    "iconic_lyric": "Here I am, rock you like a hurricane!",
+    "history": "Rudolf Schenker gitárriffje és Klaus Meine éneke tette ezt a dalt a nyolcvanas évek arénarockjának egyik legnagyobb globális himnuszává – amerikai sportcsapatok százainak bevonulózenéje lett.",
+    "versions": [
+      {
+        "label": "Scorpions – 1984-es hivatalos videóklip",
+        "note": "A Love at First Sting album legsikeresebb rockdala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 113,
+    "title": "Still Loving You",
+    "artist": "Scorpions",
+    "year": 1984,
+    "genre": "Power Ballada / Hard Rock",
+    "origin": "Európa (Németország)",
+    "iconic_lyric": "Still loving you, I need your love...",
+    "history": "Rudolf Schenker hat éven át őrizte a dallamot, mire megtalálta hozzá a tökéletes szöveget és hangszerelést: Franciaországban elképesztő tömeghisztériát és több mint 1,7 millió eladott kislemezt hozott a zenekarnak.",
+    "versions": [
+      {
+        "label": "Scorpions – 1984-es eredeti stúdióverzió",
+        "note": "Minden idők egyik legnépszerűbb európai rockballadája."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 114,
+    "title": "Walk of Life",
+    "artist": "Dire Straits",
+    "year": 1985,
+    "genre": "Roots Rock / Pop Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "And after all the violence and double talk, there's just a song in all the trouble and the strife...",
+    "history": "Alan Clark vidám, vidámparki orgona-témája és Mark Knopfler könnyed gitárjátéka egy londoni metróaluljáróban játszó utcazenész történetét meséli el – az Egyesült Királyságban a 2. helyig jutott.",
+    "versions": [
+      {
+        "label": "Dire Straits – 1985-ös sportbakis videóklip",
+        "note": "A Brothers in Arms album legvidámabb világslágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 115,
+    "title": "Tom Sawyer",
+    "artist": "Rush",
+    "year": 1981,
+    "genre": "Progresszív Rock / Hard Rock",
+    "origin": "Világ (Kanada)",
+    "iconic_lyric": "A modern-day warrior, mean, mean stride...",
+    "history": "Mark Twain regényhőse ihlette a kanadai trió legismertebb dalát, amelyben Geddy Lee mély Oberheim szintetizátor-hangja, Alex Lifeson gitárszólója és Neil Peart legendás, páratlan ütemmutatójú (7/8) dobolása egyesül.",
+    "versions": [
+      {
+        "label": "Rush – 1981-es Moving Pictures albumverzió",
+        "note": "A progresszív rock történetének egyik legfontosabb darabja."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 116,
+    "title": "New World Man",
+    "artist": "Rush",
+    "year": 1982,
+    "genre": "Progresszív Rock / New Wave Rock",
+    "origin": "Világ (Kanada)",
+    "iconic_lyric": "He's a rebel and a runner, he's a signal turning green...",
+    "history": "Az utolsó pillanatban írták meg a Signals albumra, mert maradt még négy percnyi üres hely a hanglemez oldalán – ez lett a Rush egyetlen Top 40-es amerikai slágere és kanadai #1 dala.",
+    "versions": [
+      {
+        "label": "Rush – 1982-es eredeti stúdióverzió",
+        "note": "A Police ihlette ritmikával és feszes elektronikus hangzással."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 117,
+    "title": "White Wedding",
+    "artist": "Billy Idol",
+    "year": 1982,
+    "genre": "Hard Rock / Post-Punk",
+    "origin": "Egyesült Királyság / USA",
+    "iconic_lyric": "It's a nice day to start again, it's a nice day for a white wedding...",
+    "history": "Billy Idol húga esküvője kapcsán írta meg Steve Stevens gitárossal ezt a sötét humorú, punkos energiájú rockhimnuszt, amely az MTV egyik legnépszerűbb klipje lett.",
+    "versions": [
+      {
+        "label": "Billy Idol – 1982-es hivatalos videóklip",
+        "note": "Steve Stevens ikonikus gitárriffjével."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 118,
+    "title": "Why Can't This Be Love",
+    "artist": "Van Halen",
+    "year": 1986,
+    "genre": "Arénarock / Pop Rock",
+    "origin": "USA",
+    "iconic_lyric": "Only time will tell if we stand the test of time...",
+    "history": "David Lee Roth távozása után Sammy Hagar énekessel ez volt a Van Halen legelső kislemeze az 5150 albumról: Eddie Van Halen szintetizátoros alapjával azonnal a Billboard 3. helyéig és a nemzetközi listák élmezőnyébe ugrott.",
+    "versions": [
+      {
+        "label": "Van Halen – 1986-os eredeti stúdióverzió",
+        "note": "A 'Van Hagar' korszak sikeres nyitánya."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 119,
+    "title": "The Best of Times",
+    "artist": "Styx",
+    "year": 1981,
+    "genre": "Arénarock / Progresszív Pop",
+    "origin": "USA",
+    "iconic_lyric": "Tonight's the night we'll make history, honey, you and I...",
+    "history": "Dennis DeYoung billentyűs írta a Paradise Theatre konceptalbumra: a lágy zongorabevezetőből himnikus arénarockba átcsapó dal a nyolcvanas évek elejének egyik legnagyobb amerikai és kanadai slágere lett.",
+    "versions": [
+      {
+        "label": "Styx – 1981-es hivatalos videóklip",
+        "note": "A Paradise Theatre album vezető kislemeze."
+      }
+    ]
+  }
 ]
 
 
