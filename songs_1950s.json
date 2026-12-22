@@ -13457,6 +13457,57 @@
         "note": "Különleges koncertverzió a Dead Can Dance énekesnőjének vendégszereplésével."
       }
     ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 801,
+    "title": "Spring Wind (Tavaszi szél)",
+    "artist": "Havasi Balázs",
+    "year": 2012,
+    "genre": "Folk Crossover / Symphonic",
+    "origin": "Magyarország",
+    "iconic_lyric": "Tavaszi szél vizet áraszt, virágom, virágom...",
+    "history": "Az egyik legismertebb magyar népdal nagyszabású, szimfonikus zenekarra, kórusra, zongorára és népi énekhangra írt átirata, amely hidat képez a magyar népzenei hagyományok és a modern koncertzene között.",
+    "versions": [
+      {
+        "label": "HAVASI – Symphonic Concert Show (Budapest Aréna)",
+        "note": "A koncertsorozatok állandó és egyik legmeghatóbb pillanata, amelyet gyakran népi énekesek közreműködésével adnak elő."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 802,
+    "title": "The Duel",
+    "artist": "Havasi Balázs",
+    "year": 2013,
+    "genre": "Symphonic Rock / Crossover Classical",
+    "origin": "Magyarország",
+    "iconic_lyric": "Instrumentális mű (zongora és dob párbaja).",
+    "history": "Egy rendkívül energikus, ritmusközpontú zenei párbaj a klasszikus koncertzongora és a modern rockdob között, amely a két műfaj közötti feszültséget és harmóniát állítja középpontba.",
+    "versions": [
+      {
+        "label": "HAVASI & Endi – The Duel (Live)",
+        "note": "Kiss Endre (Endi, a Hooligans dobosa) közreműködésével vált az arénakoncertek egyik leglátványosabb közönségkedvencévé."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 803,
+    "title": "Freedom",
+    "artist": "Havasi Balázs",
+    "year": 2014,
+    "genre": "Modern Classical / Cinematic",
+    "origin": "Magyarország",
+    "iconic_lyric": "Instrumentális mű (szöveg nélküli szimfonikus kompozíció).",
+    "history": "Felemelő, himnikus hangvételű kompozíció, amely finom zongoratémából indulva fokozatosan bontakozik ki egy teljes szimfonikus zenekari és kórusos fináléba.",
+    "versions": [
+      {
+        "label": "HAVASI – Symphonic (Live in Budapest)",
+        "note": "A zeneszerző nemzetközi turnéinak egyik visszatérő, katartikus záró- vagy csúcsponti darabja."
+      }
+    ]
   }
 ]
 
