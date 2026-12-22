@@ -823,7 +823,22 @@ with tab_press:
                 wiki_q = clean_query(f"{p_artist} zenekar énekes wikipedia")
                 st.link_button(
                     "🔎 Publikus életrajz keresése",
-                    "https://google.com" + wiki_q,
+                    f"https://google.com{wiki_q}",
+                    use_container_width=True
+                )
+
+        with col_press:
+            with st.container(border=True):
+                st.subheader("🗞️ Korabeli sajtóvisszhang & fogadtatás")
+                st.markdown(f"**Fókuszban:** *{p_artist} – {p_title}* ({p_year})")
+                st.write(p_song.get("history", "Nincs rögzített háttértörténet."))
+                if p_song.get("iconic_lyric"):
+                    st.caption(f"💬 A sajtó által legtöbbet idézett sor: *„{p_song['iconic_lyric']}”*")
+
+                review_q = clean_query(f"{p_artist} {p_title} review kritika")
+                st.link_button(
+                    "📰 Korabeli kritikák keresése",
+                    f"https://google.com{review_q}",
                     use_container_width=True
                 )
 
