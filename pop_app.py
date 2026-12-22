@@ -594,16 +594,7 @@ with tab_history:
         st.session_state.pop_quiz_score = 0
         st.session_state.pop_quiz_total = 0
 
-    POP_CURATED_Q = [
-        {
-            "q": "Melyik 1958-as olasz dal lett az első nem angol nyelvű szerzemény, amely elnyerte az Év Dala Grammy-díjat?",
-            "options": ["Domenico Modugno: Nel blu, dipinto di blu (Volare)", "Édith Piaf: Hymne à l'amour", "Jacques Brel: Ne me quitte pas", "Ritchie Valens: La Bamba"],
-            "answer": "Domenico Modugno: Nel blu, dipinto di blu (Volare)",
-            "info": "Az 1958-as Sanremói Dalfesztivál győztese az egész világon letarolta a slágerlistákat."
-        },
-        {
-            "q": "Melyik 1958-as rock & roll dal került fel a Voyager űrszondák aranylemezére az emberiség zenei örökségeként?",
-            "options": ["Chuck Berry: Johnny B. Goode", "Bill Haley: Rock Around the Clock", "Elvis Presley: Jailhouse Rock", "Little Richard: Tutti Frutti"],
+
     POP_CURATED_Q = [
         {
             "q": "Melyik 1958-as olasz dal lett az első nem angol nyelvű szerzemény, amely elnyerte az Év Dala Grammy-díjat?",
