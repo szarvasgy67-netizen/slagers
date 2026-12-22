@@ -9636,8 +9636,2379 @@
         "note": "Trópusi slágerlistás kislemez."
       }
     ]
-  }
-]
+  },
+    {
+    "decade": "1960s",
+    "rank": 556,
+    "title": "Az utcán",
+    "artist": "Illés",
+    "year": 1966,
+    "genre": "Beat / Magyar Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mikor az utcán átment a kedves, galambok ültek a fákon...",
+    "history": "Szörényi Levente és Bródy János egyik legelső és legismertebb klasszikusa, amely a magyar nyelvű beatkorszak nyitányát jelentette.",
+    "versions": [
+      {
+        "label": "Illés – 1966-os eredeti kislemez",
+        "note": "A magyar beatzene egyik alapműve."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 557,
+    "title": "Little Richard",
+    "artist": "Illés",
+    "year": 1968,
+    "genre": "Beat / Rock and Roll",
+    "origin": "Magyarország",
+    "iconic_lyric": "Little Richard énekel egy régi, kopott lemezen...",
+    "history": "Az 'Ezek a fiatalok' film és album egyik legpörgősebb slágere, amely a rock and roll szabadságérzetét hozta el a hatvanas évek Magyarországára.",
+    "versions": [
+      {
+        "label": "Illés – 1968-as stúdiófelvétel",
+        "note": "Frenetikus koncertkedvenc."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 558,
+    "title": "Gyöngyhajú lány",
+    "artist": "Omega",
+    "year": 1969,
+    "genre": "Pszichedelikus Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egyszer a Nap úgy elfáradt, elaludt mély zöld tó ölén...",
+    "history": "Minden idők legismertebb magyar rockballadája, amely világszerte több tucat feldolgozást ért meg, köztük a Scorpions 'White Dove' és Kanye West 'New Slaves' című dalát.",
+    "versions": [
+      {
+        "label": "Omega – 1969-es eredeti felvétel",
+        "note": "A '10000 lépés' album világhírű dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 559,
+    "title": "Petróleumlámpa",
+    "artist": "Omega",
+    "year": 1969,
+    "genre": "Beat / Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ég a petróleumlámpa, sárga fénye ránk ragyog...",
+    "history": "Presser Gábor és Adamis Anna szerzeménye, amely az Omega egyik legnagyobb hazai közönségkedvencévé vált.",
+    "versions": [
+      {
+        "label": "Omega – 1969-es stúdióverzió",
+        "note": "A '10000 lépés' nagylemez slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 560,
+    "title": "Ringasd el magad",
+    "artist": "Locomotiv GT",
+    "year": 1972,
+    "genre": "Progresszív Rock / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ringasd el magad, ringasd el magad, nézd, mindenki más is ezt teszi...",
+    "history": "A magyar szupergroup egyik legikonikusabb himnusza, amely a 'Képzelt riport egy amerikai popfesztiválról' című musicalben is halhatatlanná vált.",
+    "versions": [
+      {
+        "label": "LGT – 1972-es albumverzió",
+        "note": "Presser Gábor és Adamis Anna klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 561,
+    "title": "Kétforintos dal",
+    "artist": "P. Mobil",
+    "year": 1978,
+    "genre": "Hard Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kétforintos dal, kétforintos dal, ez az én dalom...",
+    "history": "Schuster Lóránt és Bencsik Sándor legendás hard rock himnusza, amely évekig csak koncerteken élhetett, mielőtt lemezre kerülhetett.",
+    "versions": [
+      {
+        "label": "P. Mobil – Élő koncertfelvétel",
+        "note": "A magyar hard rock történetének megkerülhetetlen darabja."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 562,
+    "title": "Utolsó cigaretta",
+    "artist": "P. Mobil",
+    "year": 1981,
+    "genre": "Hard Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Füstbe ment tervek, elszállt remények, utolsó cigaretta ég...",
+    "history": "A 'Mobilizmo' album egyik legsúlyosabb és legnépszerűbb szerzeménye, amely máig minden P. Mobil koncert csúcspontja.",
+    "versions": [
+      {
+        "label": "P. Mobil – 1981-es albumverzió",
+        "note": "A 'Mobilizmo' debütáló nagylemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 563,
+    "title": "Elhagyom a várost",
+    "artist": "Edda Művek",
+    "year": 1980,
+    "genre": "Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Elhagyom a várost, hol csak a füst és a por...",
+    "history": "Pataky Attila és a miskolci Edda áttörést hozó első nagylemezének nyitódala, amely az acélvárosi munkásfiatalok életérzését fogalmazta meg.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1980-as stúdióverzió",
+        "note": "Az 'Edda Művek 1.' aranylemez ikonikus dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 564,
+    "title": "A kör",
+    "artist": "Edda Művek",
+    "year": 1985,
+    "genre": "Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "A kör közepén állok, körbevesznek jó barátok...",
+    "history": "Az Edda legismertebb közösségi himnusza, amelyet évtizedek óta generációk énekelnek együtt tábortüzeknél és arénakoncerteken.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1985-ös koncertfelvétel",
+        "note": "Minden idők egyik legnépszerűbb magyar rockballadája."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 565,
+    "title": "Várj, míg felkel majd a Nap",
+    "artist": "V'Moto-Rock",
+    "year": 1980,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Várj, míg felkel majd a Nap, várj, míg új reggel virrad...",
+    "history": "Demjén Ferenc és Lerch István egyik legszebb, legidőtállóbb szerzeménye, amely a nyolcvanas évek rádiós játszásainak abszolút kedvence volt.",
+    "versions": [
+      {
+        "label": "V'Moto-Rock – 1980-as albumverzió",
+        "note": "A 'V'Moto-Rock II.' nagylemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 566,
+    "title": "Szerelemvonat",
+    "artist": "Demjén Ferenc",
+    "year": 1991,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Indul a szerelemvonat, szállj fel rá, ha mered...",
+    "history": "Demjén Ferenc szólókarrierjének egyik legnagyobb házibuli- és koncertslágere, amely máig a magyar könnyűzene megkerülhetetlen darabja.",
+    "versions": [
+      {
+        "label": "Demjén Ferenc – 1991-es stúdióverzió",
+        "note": "A 'A szabadság vándora' korszak egyik csúcspontja."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 567,
+    "title": "Introvertált dal",
+    "artist": "Azahriah",
+    "year": 2022,
+    "genre": "Pop / Trap / Reggae",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nem kell a dráma, nem kell a show, csak egy csendes hely, ahol jó...",
+    "history": "A modern magyar könnyűzene történelmi rekordere, amellyel Azahriah első magyar előadóként töltötte meg háromszor egymás után a Puskás Arénát.",
+    "versions": [
+      {
+        "label": "Azahriah – 2022-es hivatalos verzió",
+        "note": "Több tízmilliós streameléssel a 2020-as évek legnagyobb hazai slágere."
+      }
+    ]
+  },  {
+    "decade": "1970s",
+    "rank": 568,
+    "title": "Trombitás Frédi",
+    "artist": "Omega",
+    "year": 1968,
+    "genre": "Beat / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Trombitás Frédi, a trombitája régi, de mégis szépen szól...",
+    "history": "Az Omega első nagylemezének címadó slágere, amely vidám, fülbemászó dallamával azonnal országos népszerűséget hozott a zenekarnak.",
+    "versions": [
+      {
+        "label": "Omega – 1968-as albumverzió",
+        "note": "A 'Trombitás Frédi és a rettenetes emberek' nagylemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 569,
+    "title": "Régi csibészek",
+    "artist": "Omega",
+    "year": 1969,
+    "genre": "Beat / Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Régi csibészek, régi csibészek, rég nem láttalak már...",
+    "history": "Presser Gábor és Adamis Anna szerzeménye, amely a hatvanas-hetvenes évek fordulójának egyik legvidámabb pesti rockslágere lett.",
+    "versions": [
+      {
+        "label": "Omega – 1969-es eredeti felvétel",
+        "note": "A '10000 lépés' album közönségkedvence."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 570,
+    "title": "Ha én szél lehetnék",
+    "artist": "Omega",
+    "year": 1969,
+    "genre": "Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ha én szél lehetnék, elszállnék veled, messze túl a felhőkön...",
+    "history": "Kóbor János egyik legikonikusabb előadása, amely lírai szövegével és monumentális orgonakíséretével az Omega koncertjeinek állandó pillére maradt.",
+    "versions": [
+      {
+        "label": "Omega – 1969-es albumverzió",
+        "note": "A '10000 lépés' nagylemez egyik legnagyobb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 571,
+    "title": "Léna",
+    "artist": "Omega",
+    "year": 1978,
+    "genre": "Space Rock / Hard Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Léna, Léna, hideg a tél, Léna, Léna, süvít a szél...",
+    "history": "Az Omega 'space rock' korszakának egyik legerőteljesebb, orosz hangulatú klasszikusa, amely mind itthon, mind Nyugat-Európában óriási sikert aratott.",
+    "versions": [
+      {
+        "label": "Omega – 1978-as stúdióverzió",
+        "note": "A 'Csillagok útján' album húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 572,
+    "title": "Ő még csak most tizennégy",
+    "artist": "Locomotiv GT",
+    "year": 1973,
+    "genre": "Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ő még csak most tizennégy, de már mindent tudni vél...",
+    "history": "Barta Tamás legendás gitárriffjére épülő klasszikus, amely a magyar rocktörténet egyik legenergikusabb felvétele.",
+    "versions": [
+      {
+        "label": "LGT – 1973-as albumverzió",
+        "note": "A 'Bummm!' nagylemez nyitódala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 573,
+    "title": "Szólj rám, ha hangosan énekelek",
+    "artist": "Locomotiv GT",
+    "year": 1975,
+    "genre": "Pop-Rock / Funk",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szólj rám, ha hangosan énekelek, szólj rám, ha zavarlak vele...",
+    "history": "Somló Tamás egyik legnépszerűbb énekesi jutalomjátéka, amely fülbemászó dallamával évtizedek óta a rádiók állandó darabja.",
+    "versions": [
+      {
+        "label": "LGT – 1975-ös albumverzió",
+        "note": "A 'Mindig magasabbra' album slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 574,
+    "title": "Neked írom a dalt",
+    "artist": "Locomotiv GT",
+    "year": 1975,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Neked írom a dalt, neked, aki most is hallgatod...",
+    "history": "Presser Gábor vallomása a közönségnek, amely az LGT egyik legmeghittebb és legtöbbet idézett slágerévé vált.",
+    "versions": [
+      {
+        "label": "LGT – 1975-ös stúdióverzió",
+        "note": "A 'Mindig magasabbra' nagylemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 575,
+    "title": "Álomarcú lány",
+    "artist": "Locomotiv GT",
+    "year": 1975,
+    "genre": "Pop-Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Álomarcú lány, ne nézz így rám, mert elvarázsolsz...",
+    "history": "Somló Tamás egyik legemlékezetesebb lírai szerzeménye, amely a hetvenes évek egyik legromantikusabb magyar dala lett.",
+    "versions": [
+      {
+        "label": "LGT – 1975-ös albumverzió",
+        "note": "A 'Mindig magasabbra' albumról."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 576,
+    "title": "A Kicsi, a Nagy, az Arthur és az Indián",
+    "artist": "Locomotiv GT",
+    "year": 1976,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Megy a kicsi, a nagy, az Arthur és az indián...",
+    "history": "A zenekar négy tagjának önironikus, játékos bemutatkozása, amely generációk egyik legkedveltebb vidám LGT-slágere lett.",
+    "versions": [
+      {
+        "label": "LGT – 1976-os albumverzió",
+        "note": "A 'Locomotiv GT V.' dupla nagylemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 577,
+    "title": "Mindenki másképp csinálja",
+    "artist": "Locomotiv GT",
+    "year": 1977,
+    "genre": "Pop-Rock / Funk",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mindenki másképp csinálja, mindenki másképp csinálja...",
+    "history": "Karácsony János lendületes, életigenlő szerzeménye, amely pillanatok alatt a zenekar egyik legnagyobb koncertkedvencévé vált.",
+    "versions": [
+      {
+        "label": "LGT – 1977-es albumverzió",
+        "note": "A 'Zene – Mindenki másképp csinálja' album címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 578,
+    "title": "Embertelen dal",
+    "artist": "Locomotiv GT",
+    "year": 1980,
+    "genre": "Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Embertelen dal, embertelen szó, embertelen világ...",
+    "history": "Az LGT egyik legdrámaibb és legerőteljesebb hatású alkotása, amely a nyolcvanas évek elejének társadalmi feszültségeit sűrítette dalba.",
+    "versions": [
+      {
+        "label": "LGT – 1980-as albumverzió",
+        "note": "A 'Loksi' dupla nagylemez kiemelkedő darabja."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 579,
+    "title": "Iskolatáska",
+    "artist": "Bergendy (Demjén Ferenc)",
+    "year": 1971,
+    "genre": "Beat / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Iskolatáska, iskolatáska, benne a tudomány...",
+    "history": "Demjén Ferenc és Hajdu Sándor örökzöld slágere, amely minden szeptemberben kötelező darab a magyar rádiókban és iskolai ünnepségeken.",
+    "versions": [
+      {
+        "label": "Bergendy – 1971-es eredeti felvétel",
+        "note": "Demjén Ferenc pályájának egyik első óriási sikere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 580,
+    "title": "Sajtból van a Hold",
+    "artist": "Demjén Ferenc",
+    "year": 1977,
+    "genre": "Pop-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Sajtból van a Hold, és a csillagok is mind cukorból...",
+    "history": "Demjén Ferenc első szólólemezének ('Fújom a dalt') egyik legkedveltebb, mesés hangulatú slágere.",
+    "versions": [
+      {
+        "label": "Demjén Ferenc – 1977-es albumverzió",
+        "note": "A 'Fújom a dalt' című első szólóalbumról."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 581,
+    "title": "Darabokra törted a szívem",
+    "artist": "Bergendy (Demjén Ferenc)",
+    "year": 1972,
+    "genre": "Pop-Rock / Soul",
+    "origin": "Magyarország",
+    "iconic_lyric": "Darabokra törted a szívem, és most nem tudom, mit tegyek...",
+    "history": "Demjén Ferenc egyik legikonikusabb szakítós dala, amelyet a Bergendy együttessel tett halhatatlanná, majd később a Halott Pénz is újragondolt.",
+    "versions": [
+      {
+        "label": "Bergendy – 1972-es stúdióverzió",
+        "note": "A hetvenes évek egyik legnagyobb magyar slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 582,
+    "title": "Jöjj vissza, vándor",
+    "artist": "Bergendy (Demjén Ferenc)",
+    "year": 1973,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Jöjj vissza, vándor, vár a régi ház, vár a régi táj...",
+    "history": "Latzin Norbert és Demjén Ferenc felemelő klasszikusa, amely a hazatérés és az összetartozás egyik legszebb magyar himnusza.",
+    "versions": [
+      {
+        "label": "Bergendy – 1973-as albumverzió",
+        "note": "A 'Hétfő' dupla album egyik legnagyobb sikere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 583,
+    "title": "Szabadság vándorai",
+    "artist": "Demjén Ferenc",
+    "year": 1989,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mi vagyunk a szabadság vándorai, nem állíthat meg minket senki...",
+    "history": "A rendszerváltás évének egyik legmeghatározóbb szabadsághimnusza, amely Demjén Ferenc arénakoncertjeinek máig elmaradhatatlan csúcspontja.",
+    "versions": [
+      {
+        "label": "Demjén Ferenc – 1989-es albumverzió",
+        "note": "A 'A szabadság vándora' című szólólemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 584,
+    "title": "Honfoglalás (Kell még egy szó)",
+    "artist": "Demjén Ferenc",
+    "year": 1996,
+    "genre": "Filmzene / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kell még egy szó, mielőtt mennél, kell még egy ölelés...",
+    "history": "Koltay Gábor 'Honfoglalás' című történelmi filmjének betétdala, amely az elmúlt három évtized egyik legismertebb nemzeti és érzelmi himnuszává vált.",
+    "versions": [
+      {
+        "label": "Demjén Ferenc – 1996-os filmzeneverzió",
+        "note": "Minden idők egyik legtöbbet játszott magyar filmzenéje."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 585,
+    "title": "Hogyan tudnék élni nélküled",
+    "artist": "Demjén Ferenc",
+    "year": 1991,
+    "genre": "Pop-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Hogyan tudnék élni nélküled, hiszen minden percem te vagy...",
+    "history": "Demjén Ferenc egyik legnagyobb romantikus slágere, amely a 2024-es azonos című zenés film révén a fiatalabb generációk körében is újra slágerlistás lett.",
+    "versions": [
+      {
+        "label": "Demjén Ferenc – 1991-es eredeti felvétel",
+        "note": "A 'A szabadság vándora' korszak egyik legnagyobb balladája."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 586,
+    "title": "Csókkirály",
+    "artist": "Hungária",
+    "year": 1980,
+    "genre": "Rock and Roll / Jampi",
+    "origin": "Magyarország",
+    "iconic_lyric": "Én vagyok a csókkirály, ki minden lánynak imponál...",
+    "history": "Fenyő Miklós és a Hungária jampi-korszakának nyitóslágere a 'Rock and Roll Party' albumról, amely egy csapásra újra divatba hozta az 50-es évek rock and roll életérzését Magyarországon.",
+    "versions": [
+      {
+        "label": "Hungária – 1980-as albumverzió",
+        "note": "A többszörös aranylemezes 'Rock and Roll Party' nyitódala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 587,
+    "title": "Csavard fel a szőnyeget",
+    "artist": "Hungária",
+    "year": 1968,
+    "genre": "Beat / Rock and Roll",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csavard fel a szőnyeget még ma éjjel, csavard fel a szőnyeget...",
+    "history": "A Hungária első hatalmas sikere még a beatkorszakból, amely évtizedek óta minden magyar házibuli és esküvő kötelező táncparkett-indító slágere.",
+    "versions": [
+      {
+        "label": "Hungária – 1968-as eredeti kislemez",
+        "note": "Az 1968-as Táncdalfesztivál egyik legnépszerűbb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 588,
+    "title": "Hotel Menthol",
+    "artist": "Hungária",
+    "year": 1981,
+    "genre": "Rock and Roll / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Hotel Menthol, hol a jampi-szív megpihen, Hotel Menthol...",
+    "history": "Az azonos című sikeralbum címadó dala, amely Szikora Róbert és Fenyő Miklós legendás zenei korszakának egyik legfülbemászóbb slágere.",
+    "versions": [
+      {
+        "label": "Hungária – 1981-es albumverzió",
+        "note": "A 'Hotel Menthol' nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 589,
+    "title": "Limbó-hintó",
+    "artist": "Hungária",
+    "year": 1981,
+    "genre": "Rock and Roll / Twist",
+    "origin": "Magyarország",
+    "iconic_lyric": "Limbó-hintó, limbó-láz, beleremeg az egész ház...",
+    "history": "A 'Hotel Menthol' album egyik legnagyobb közönségkedvence, amely máig minden buliban előhozza a limbóléc alatti átbújást.",
+    "versions": [
+      {
+        "label": "Hungária – 1981-es stúdióverzió",
+        "note": "A nyolcvanas évek egyik legtöbbet játszott hazai táncdala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 590,
+    "title": "Ciao Marina",
+    "artist": "Hungária",
+    "year": 1981,
+    "genre": "Rock and Roll / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ciao, ciao Marina, vár a tengerpart, ciao, ciao Marina...",
+    "history": "Dolly énekével fémjelzett olaszos hangulatú nyári sláger, amely a 'Hotel Menthol' nagylemez egyik legnagyobb sikere lett.",
+    "versions": [
+      {
+        "label": "Hungária – 1981-es albumverzió",
+        "note": "Dolly egyik legikonikusabb szólóénekes felvétele a zenekarban."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 591,
+    "title": "Made in Hungária",
+    "artist": "Hungária",
+    "year": 1981,
+    "genre": "Rock and Roll",
+    "origin": "Magyarország",
+    "iconic_lyric": "Made in Hungária, ez itt a mi hazánk, Made in Hungária...",
+    "history": "Fenyő Miklós önéletrajzi ihletésű himnusza az amerikai álom és a pesti valóság találkozásáról, amelyből később sikeres zenés film és musical is készült.",
+    "versions": [
+      {
+        "label": "Hungária – 1981-es albumverzió",
+        "note": "A magyar popkultúra egyik legismertebb címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 592,
+    "title": "Isztambul",
+    "artist": "Hungária",
+    "year": 1980,
+    "genre": "Rock and Roll / Twist",
+    "origin": "Magyarország",
+    "iconic_lyric": "Isztambul, Isztambul, hol a keleti szél fúj...",
+    "history": "A 'Rock and Roll Party' album egyik legnagyobb közönségkedvence, amely keleties hangulatú dallamával és sodró ritmusával lett örökzöld.",
+    "versions": [
+      {
+        "label": "Hungária – 1980-as albumverzió",
+        "note": "A 'Rock and Roll Party' nagylemez egyik húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 593,
+    "title": "Multimilliomos jazz-dobos",
+    "artist": "Hungária",
+    "year": 1980,
+    "genre": "Rock and Roll / Swing",
+    "origin": "Magyarország",
+    "iconic_lyric": "Multimilliomos jazz-dobos vagyok én, a ritmus az én kenyerem...",
+    "history": "Szikora Róbert énekével és dobszólójával fémjelzett sláger, amely a Hungária koncertjeinek egyik leglátványosabb show-eleme volt.",
+    "versions": [
+      {
+        "label": "Hungária – 1980-as albumverzió",
+        "note": "Szikora Róbert egyik legismertebb Hungária-korszakos felvétele."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 594,
+    "title": "Cha-cha-cha",
+    "artist": "Hungária",
+    "year": 1982,
+    "genre": "Rock and Roll / Latin Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Cha-cha-cha, mindenki táncolja, cha-cha-cha...",
+    "history": "Az 'Aréna' nagylemez egyik legnagyobb bulislágere, amely a latin táncritmusokat ötvözte a Hungária jellegzetes stílusával.",
+    "versions": [
+      {
+        "label": "Hungária – 1982-es albumverzió",
+        "note": "Az 'Aréna' című nagylemez népszerű dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 595,
+    "title": "Casino Twist",
+    "artist": "Hungária",
+    "year": 1980,
+    "genre": "Rock and Roll / Twist",
+    "origin": "Magyarország",
+    "iconic_lyric": "Casino Twist, járja mindenki, Casino Twist...",
+    "history": "A nyolcvanas évek twist-őrületének egyik alapdarabja, amely Fenyő Miklós szólókoncertjeinek is elmaradhatatlan záróakkordja.",
+    "versions": [
+      {
+        "label": "Hungária – 1980-as albumverzió",
+        "note": "A 'Rock and Roll Party' egyik legpörgősebb táncdala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 596,
+    "title": "Ballag a katona",
+    "artist": "R-GO",
+    "year": 1983,
+    "genre": "Csikidam / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ballag a katona, sárga a csizmája, várja őt a kedvese...",
+    "history": "Szikora Róbert új zenekarának, az R-GO-nak egyik legelső hatalmas slágere, amely elindította a 'csikidam' stílus diadalútját.",
+    "versions": [
+      {
+        "label": "R-GO – 1983-as albumverzió",
+        "note": "Az 'R-GO' debütáló nagylemez egyik legnagyobb sikere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 597,
+    "title": "Bombázó",
+    "artist": "R-GO",
+    "year": 1983,
+    "genre": "Csikidam / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bombázó, bombázó, minden fiú szívét eltaláló...",
+    "history": "A 'gidák' látványos színpadi jelenlétével és Szikora Róbert karakteres előadásmódjával a nyolcvanas évek egyik legnagyobb magyar popslágere lett.",
+    "versions": [
+      {
+        "label": "R-GO – 1983-as stúdióverzió",
+        "note": "A csikidam korszak egyik legismertebb himnusza."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 598,
+    "title": "Szeretlek is + nem is",
+    "artist": "R-GO",
+    "year": 1984,
+    "genre": "Csikidam / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szeretlek is meg nem is, mondd, miért van ez így...",
+    "history": "Az 'Amulett' nagylemez legfülbemászóbb slágere, amely máig a hazai retró bulik és esküvők állandó kedvence.",
+    "versions": [
+      {
+        "label": "R-GO – 1984-es albumverzió",
+        "note": "Az 'Amulett' nagylemez legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 599,
+    "title": "Létezem",
+    "artist": "R-GO",
+    "year": 1985,
+    "genre": "Pop-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Létezem, amíg te vagy nekem, létezem...",
+    "history": "Szikora Róbert egyik legérzelmesebb és legidőtállóbb szerzeménye, amely az R-GO lírai oldalát mutatta meg.",
+    "versions": [
+      {
+        "label": "R-GO – 1985-ös albumverzió",
+        "note": "A 'Szeretlek is + nem is' korszak ikonikus balladája."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 600,
+    "title": "Santa Maria",
+    "artist": "Neoton Família",
+    "year": 1979,
+    "genre": "Disco / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Santa Maria, hajnalban indul a hajó, Santa Maria...",
+    "history": "A Neoton Família nemzetközi áttörését hozó diszkósláger, amely nemcsak itthon, hanem Spanyolországban és Japánban is hatalmas sikert aratott.",
+    "versions": [
+      {
+        "label": "Neoton Família – 1979-es eredeti felvétel",
+        "note": "A 'Napraforgó' album világszerte ismert slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 601,
+    "title": "Don Quijote",
+    "artist": "Neoton Família",
+    "year": 1980,
+    "genre": "Disco / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Don Quijote, szélmalmok ellen harcolsz újra meg újra...",
+    "history": "Csepregi Éva és a Neoton Família egyik legikonikusabb felvétele, amely Japánban is a slágerlisták élére került.",
+    "versions": [
+      {
+        "label": "Neoton Família – 1980-as albumverzió",
+        "note": "A 'Marathon' album legnagyobb sikere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 602,
+    "title": "220 felett",
+    "artist": "Neoton Família",
+    "year": 1981,
+    "genre": "Pop / Disco",
+    "origin": "Magyarország",
+    "iconic_lyric": "220 felett észre sem veszed, és elhagyod a valóságot...",
+    "history": "A magyar popzene egyik legpörgősebb örökzöldje, amely nélkül ma sem múlhat el egyetlen hazai retró buli sem.",
+    "versions": [
+      {
+        "label": "Neoton Família – 1981-es stúdióverzió",
+        "note": "A 'A família' nagylemez húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 603,
+    "title": "Holnap hajnalig",
+    "artist": "Neoton Família",
+    "year": 1983,
+    "genre": "Pop / Disco",
+    "origin": "Magyarország",
+    "iconic_lyric": "Holnap hajnalig még tart a tánc, holnap hajnalig...",
+    "history": "A tokiói Yamaha Fesztivál nagydíjas dala ('Time Goes By' címen), amely a Neoton Família nemzetközi karrierjének csúcspontját jelentette.",
+    "versions": [
+      {
+        "label": "Neoton Família – 1983-as albumverzió",
+        "note": "Az 1983-as tokiói Yamaha Fesztivál győztes dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 604,
+    "title": "Kölyköd voltam",
+    "artist": "Edda Művek",
+    "year": 1981,
+    "genre": "Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kölyköd voltam, kölyköd maradtam, mégis felnőttem már...",
+    "history": "A legendás 'bakancsos Edda' korszak egyik legmeghatározóbb dala a második nagylemezről, Slamovits István és Pataky Attila közös szerzeménye.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1981-es albumverzió",
+        "note": "Az 'Edda Művek 2.' nagylemez egyik legnagyobb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 605,
+    "title": "Keselyű",
+    "artist": "Edda Művek",
+    "year": 1981,
+    "genre": "Hard Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Köröz feletted egy keselyű, várja, mikor esel el...",
+    "history": "A korai Edda egyik legkeményebb hangzású, drámai erejű rockhimnusza, amely a mai napig a koncertprogram állandó része.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1981-es stúdióverzió",
+        "note": "Az 'Edda Művek 2.' album húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 606,
+    "title": "Hűtlen",
+    "artist": "Edda Művek",
+    "year": 1983,
+    "genre": "Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Hűtlen, hűtlen lettél hozzám, pedig mindent neked adtam...",
+    "history": "Az Edda egyik legismertebb szakítós rockballadája, amelyet generációk énekelnek teli torokból minden fellépésen.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1983-as albumverzió",
+        "note": "Az 'Edda Művek 3.' nagylemez legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 607,
+    "title": "Éjjel érkezem",
+    "artist": "Edda Művek",
+    "year": 1986,
+    "genre": "Pop-Rock / Hard Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Éjjel érkezem, ha mindenki alszik már...",
+    "history": "Az új felállású Edda első hatalmas sikere a '6. albumról', amely a nyolcvanas évek második felének egyik legnagyobb magyar rockslágere lett.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1986-os stúdióverzió",
+        "note": "Az 'Edda Művek 6.' album nyitóslágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 608,
+    "title": "Gyere őrült",
+    "artist": "Edda Művek",
+    "year": 1987,
+    "genre": "Hard Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Gyere őrült, gyere velem, vár ránk az éjszaka...",
+    "history": "Alapi István gitárjátékával fémjelzett, pörgős arénarock-klasszikus a 'Változó idők' albumról.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1987-es albumverzió",
+        "note": "A 'Változó idők' nagylemez egyik legnagyobb koncertkedvence."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 609,
+    "title": "Szálljunk fel",
+    "artist": "Edda Művek",
+    "year": 1988,
+    "genre": "Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szálljunk fel, magasra fel, ahol a szabadság vár...",
+    "history": "A nyolcvanas évek végének egyik legfelemelőbb Edda-himnusza, amely a 'Szaga van' nagylemezen jelent meg.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1988-as stúdióverzió",
+        "note": "A 'Szaga van' album népszerű dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 610,
+    "title": "Lelkünkből",
+    "artist": "Edda Művek",
+    "year": 1993,
+    "genre": "Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Lelkünkből szól ez a dal, nektek, akik velünk vagytok...",
+    "history": "A kilencvenes évek egyik legmeghatóbb Edda-balladája, amely a zenekar és a közönség közötti örök kötelékről szól.",
+    "versions": [
+      {
+        "label": "Edda Művek – 1993-as albumverzió",
+        "note": "Az 'Elveszett illúziók' nagylemez ikonikus balladája."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 611,
+    "title": "Induljon a banzáj!",
+    "artist": "Bonanza Banzai",
+    "year": 1989,
+    "genre": "Synth-Pop / New Wave",
+    "origin": "Magyarország",
+    "iconic_lyric": "Induljon a banzáj, essen szét a ház, induljon a banzáj...",
+    "history": "Kovács Ákos és a Bonanza Banzai áttörést hozó slágere, amely a magyar elektronikus popzene és a kilencvenes évek klubkultúrájának alapműve lett.",
+    "versions": [
+      {
+        "label": "Bonanza Banzai – 1989-es albumverzió",
+        "note": "Az 'Induljon a banzáj!' debütáló nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 612,
+    "title": "Szállj el kismadár",
+    "artist": "Republic",
+    "year": 1995,
+    "genre": "Pop-Rock / Folk-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szállj el kismadár, nézd meg, hogy merre jár...",
+    "history": "Bódi László 'Cipő' és a Republic legismertebb dala, amely három évtizede a hazai rádiók, tábortüzek és koncertek egyik legnagyobb közös éneklős himnusza.",
+    "versions": [
+      {
+        "label": "Republic – 1995-ös albumverzió",
+        "note": "A 'Tüzet viszek' nagylemez többszörös platinalemezes slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 613,
+    "title": "67-es út",
+    "artist": "Republic",
+    "year": 1995,
+    "genre": "Pop-Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "A 67-es úton, vár rám egy lány, a 67-es úton...",
+    "history": "A somogyi főút előtt tisztelgő kultikus ballada, amelynek tiszteletére még zenélő utat is építettek a 67-es főút mellett.",
+    "versions": [
+      {
+        "label": "Republic – 1995-ös stúdióverzió",
+        "note": "A 'Tüzet viszek' album másik halhatatlan klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 614,
+    "title": "Ilyenek voltunk",
+    "artist": "Ákos",
+    "year": 1997,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ilyenek voltunk, mint a tűz, mint a jég, ilyenek voltunk...",
+    "history": "Ákos szólókarrierjének egyik legmeghatározóbb, generációs életérzést megfogalmazó slágere a kilencvenes évek végéről.",
+    "versions": [
+      {
+        "label": "Ákos – 1997-es albumverzió",
+        "note": "Az 'Ilyenek voltunk' című album címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 615,
+    "title": "Mennyország tourist",
+    "artist": "Tankcsapda",
+    "year": 1999,
+    "genre": "Hard Rock / Punk Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mennyország tourist, visz a gép, a felhők felett minden szép...",
+    "history": "Lukács László és a debreceni Tankcsapda legnagyobb mainstream áttörése, amely a fesztiválok és házibulik örökzöld rockhimnusza lett.",
+    "versions": [
+      {
+        "label": "Tankcsapda – 1999-es albumverzió",
+        "note": "A 'Ha zajt akartok!' nagylemez legismertebb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 616,
+    "title": "Ha az életben",
+    "artist": "Kispál és a Borz",
+    "year": 1997,
+    "genre": "Alternatív Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ha az életben egyszer, csak egyszer, minden úgy lenne...",
+    "history": "Lovasi András és a pécsi Kispál és a Borz emblematikus dala, amely a kilencvenes évek magyar alternatív rockzenéjének csúcsát jelentette.",
+    "versions": [
+      {
+        "label": "Kispál és a Borz – 1997-es albumverzió",
+        "note": "A 'Bálnák, ki a partra' album kultikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 617,
+    "title": "Most múlik pontosan",
+    "artist": "Quimby",
+    "year": 2005,
+    "genre": "Alternatív Rock / Chanson",
+    "origin": "Magyarország",
+    "iconic_lyric": "Most múlik pontosan, engedem, hadd menjen...",
+    "history": "Kiss Tibi egyik legmélyebb és legismertebb szerzeménye, amely a Csík Zenekar népzenei feldolgozásával együtt az egész ország közös dalává vált.",
+    "versions": [
+      {
+        "label": "Quimby – 2005-ös eredeti albumverzió",
+        "note": "A 'Kilégzés' nagylemez legismertebb dala."
+      },
+      {
+        "label": "Csík Zenekar – 2008-as népzenei feldolgozás",
+        "note": "A 'Ez a vonat, ha elindult, hadd menjen...' album ikonikus átdolgozása."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 618,
+    "title": "Csillag vagy fecske",
+    "artist": "Kispál és a Borz",
+    "year": 2000,
+    "genre": "Alternatív Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csillag vagy fecske, mindegy már, csak szállj...",
+    "history": "A kétezres évek elejének egyik leglíraibb magyar alternatív rockballadája a 'Velőrózsák' albumról.",
+    "versions": [
+      {
+        "label": "Kispál és a Borz – 2000-es albumverzió",
+        "note": "A 'Velőrózsák' nagylemez kiemelkedő dala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 619,
+    "title": "Szerelem",
+    "artist": "Magna Cum Laude",
+    "year": 2009,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szerelem, szerelem, átkozott gyötrelem...",
+    "history": "Mező Misi és a Magna Cum Laude egyik legnagyobb rádiós sikere a '999' albumról, amely minden fesztiválon garantált közönségkedvenc.",
+    "versions": [
+      {
+        "label": "Magna Cum Laude – 2009-es albumverzió",
+        "note": "A '999' című nagylemez legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 620,
+    "title": "Rakpart",
+    "artist": "Wellhello",
+    "year": 2014,
+    "genre": "Pop / Hip-Hop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Rakparton ülünk, nézzük a Dunát, a város fényei...",
+    "history": "Fluor Tomi és Diaz közös projektjének első hatalmas slágere, amely a budapesti nyári éjszakák himnuszává vált és elindította a Wellhello sikerszériáját.",
+    "versions": [
+      {
+        "label": "Wellhello – 2014-es hivatalos verzió",
+        "note": "A 2010-es évek egyik legtöbbet játszott hazai popdala."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 621,
+    "title": "Valami van a levegőben",
+    "artist": "Halott Pénz",
+    "year": 2014,
+    "genre": "Pop / Hip-Hop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Valami van a levegőben, érzem, hogy ma éjjel...",
+    "history": "Marsalkó Dávid és a Halott Pénz áttörést hozó fesztiválhimnusza, amely egy csapásra az ország egyik legnépszerűbb zenekarává emelte őket.",
+    "versions": [
+      {
+        "label": "Halott Pénz – 2014-es stúdióverzió",
+        "note": "Fesztiválhimnusz és többszörös díjnyertes sláger."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 622,
+    "title": "Olyan Ő",
+    "artist": "Bagossy Brothers Company",
+    "year": 2019,
+    "genre": "Indie Rock / Folk-Pop",
+    "origin": "Erdély / Magyarország",
+    "iconic_lyric": "Olyan Ő, mint a nyári zápor, olyan Ő, mint a reggeli fény...",
+    "history": "A gyergyószentmiklósi zenekar mindent elsöprő sikere, amely több mint 60 milliós megtekintéssel a modern magyar zene egyik legnagyobb klasszikusa lett.",
+    "versions": [
+      {
+        "label": "Bagossy Brothers Company – 2019-es albumverzió",
+        "note": "A 'Veled utazom' nagylemez rekorddöntő slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 623,
+    "title": "Halleluja",
+    "artist": "Quimby",
+    "year": 1999,
+    "genre": "Alternatív Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Halleluja, szóljon az ének, halleluja...",
+    "history": "Az 'Ékszerelmére' album egyik legpörgősebb, kabaré- és sanzonelemekkel átszőtt koncertkedvence, amely a Quimby korai sikerkorszakának csúcspontja.",
+    "versions": [
+      {
+        "label": "Quimby – 1999-es albumverzió",
+        "note": "Az 'Ékszerelmére' nagylemez kultikus dala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 624,
+    "title": "Sehol se talállak",
+    "artist": "Quimby",
+    "year": 2005,
+    "genre": "Alternatív Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Sehol se talállak, pedig mindenhol kerestelek...",
+    "history": "A 'Kilégzés' című visszatérő nagylemez egyik legerősebb és legismertebb slágere a 'Most múlik pontosan' mellett.",
+    "versions": [
+      {
+        "label": "Quimby – 2005-ös albumverzió",
+        "note": "A 'Kilégzés' album egyik legnagyobb közönségkedvence."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 625,
+    "title": "Autó egy szerpentinen",
+    "artist": "Quimby",
+    "year": 2009,
+    "genre": "Alternatív Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egy autó egy szerpentinen kanyarog felfelé...",
+    "history": "Kiss Tibi egyik legérzékenyebb és leglíraibb szerzeménye, amely a kétezres évek végének egyik legemlékezetesebb magyar dala lett.",
+    "versions": [
+      {
+        "label": "Quimby – 2009-es stúdióverzió",
+        "note": "A 'Lármagyűjtögető' korszak egyik csúcspontja."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 626,
+    "title": "Ajjajjaj",
+    "artist": "Quimby",
+    "year": 2010,
+    "genre": "Alternatív Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ajjajjaj, mi lesz most velünk, ajjajjaj...",
+    "history": "A 'Kicsi ország' nagylemez sodró lendületű slágere, amely minden Quimby-koncerten garantáltan megmozgatja a közönséget.",
+    "versions": [
+      {
+        "label": "Quimby – 2010-es albumverzió",
+        "note": "A 'Kicsi ország' nagylemez húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 627,
+    "title": "Van egy ház",
+    "artist": "Bagossy Brothers Company",
+    "year": 2016,
+    "genre": "Indie Rock / Folk-Pop",
+    "origin": "Erdély / Magyarország",
+    "iconic_lyric": "Van egy ház a hegyen túl, ahol a csend is mesél...",
+    "history": "A Bagossy Brothers Company első országos áttörést hozó slágere az 'A Nap felé' albumról, amely megnyitotta előttük a magyarországi nagyszínpadokat.",
+    "versions": [
+      {
+        "label": "Bagossy Brothers Company – 2016-os albumverzió",
+        "note": "Az 'A Nap felé' album legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 628,
+    "title": "Visszajövök",
+    "artist": "Bagossy Brothers Company",
+    "year": 2019,
+    "genre": "Indie Rock / Pop-Rock",
+    "origin": "Erdély / Magyarország",
+    "iconic_lyric": "Visszajövök még, ha a szél is úgy akarja...",
+    "history": "A 'Veled utazom' nagylemez egyik legnagyobb fesztiválhimnusza, amely az 'Olyan Ő' mellett a zenekar védjegyévé vált.",
+    "versions": [
+      {
+        "label": "Bagossy Brothers Company – 2019-es albumverzió",
+        "note": "A 'Veled utazom' többszörös platinalemezes albumról."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 629,
+    "title": "Fekszünk a strandon",
+    "artist": "Bagossy Brothers Company",
+    "year": 2020,
+    "genre": "Indie Pop / Nyári sláger",
+    "origin": "Erdély / Magyarország",
+    "iconic_lyric": "Fekszünk a strandon, tűz a nap, nem érdekel most semmi más...",
+    "history": "A 2020-as nyár egyik legnépszerűbb hazai rádiós slágere, amely könnyed, vidám hangulatával azonnal közönségkedvenc lett.",
+    "versions": [
+      {
+        "label": "Bagossy Brothers Company – 2020-as kislemez",
+        "note": "A Petőfi Rádió egyik legtöbbet játszott nyári slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 630,
+    "title": "Mind1",
+    "artist": "Azahriah & Desh",
+    "year": 2021,
+    "genre": "Pop / Trap / Reggae",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nekem már mindegy, merre visz az út...",
+    "history": "Azahriah és Desh közös áttörése, amely hetekig vezette a hazai YouTube és Spotify toplistákat, elindítva a páros páratlan sikersorozatát.",
+    "versions": [
+      {
+        "label": "Azahriah & Desh – 2021-es hivatalos verzió",
+        "note": "Több tízmilliós megtekintéssel a modern magyar popzene mérföldköve."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 631,
+    "title": "Four Moods",
+    "artist": "Azahriah",
+    "year": 2022,
+    "genre": "Pop / R&B / Reggae",
+    "origin": "Magyarország",
+    "iconic_lyric": "Négy különböző hangulat, mégis ugyanaz a szív...",
+    "history": "Azahriah egyik legnépszerűbb szólódala, amely angol és magyar nyelvű részeivel nemzetközi szintű hangzást hozott a hazai slágerlistákra.",
+    "versions": [
+      {
+        "label": "Azahriah – 2022-es stúdióverzió",
+        "note": "A 'Silbak' EP egyik legnagyobb hallgatottságú dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 632,
+    "title": "3korty",
+    "artist": "Azahriah",
+    "year": 2023,
+    "genre": "Pop / Latin / Reggae",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csak három korty és máris szebb a világ...",
+    "history": "A 'Memento' album húzódala, amely latin és reggae ritmusokkal ötvözve 2023 egyik legnagyobb hazai nyári slágere lett.",
+    "versions": [
+      {
+        "label": "Azahriah – 2023-as hivatalos verzió",
+        "note": "A 'Memento' album rekorddöntő kislemeze."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 633,
+    "title": "Elmegyek",
+    "artist": "Máté Péter",
+    "year": 1975,
+    "genre": "Táncdal / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Elmegyek, elmegyek, milyen messze elmegyek...",
+    "history": "Máté Péter világhírűvé vált szerzeménye, amelyet Sylvie Vartan 'Nicolas' címen francia nyelven is világslágerré tett.",
+    "versions": [
+      {
+        "label": "Máté Péter – 1975-ös eredeti felvétel",
+        "note": "Nemzetközi sikert aratott magyar klasszikus."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 634,
+    "title": "Azért vannak a jóbarátok",
+    "artist": "Máté Péter",
+    "year": 1976,
+    "genre": "Pop / Táncdal",
+    "origin": "Magyarország",
+    "iconic_lyric": "Azért vannak a jóbarátok, hogy a bánatot megosszák...",
+    "history": "S. Nagy István szövegével és Máté Péter zenéjével a barátság legismertebb magyar himnuszává vált, amelyet generációk óta együtt énekel az ország.",
+    "versions": [
+      {
+        "label": "Máté Péter – 1976-os albumverzió",
+        "note": "A 'Éjszakák és nappalok' nagylemez örökzöldje."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 635,
+    "title": "Most élsz",
+    "artist": "Máté Péter",
+    "year": 1984,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Most élsz, most kell, hogy szeress, most kell, hogy nevetni tudj...",
+    "history": "Máté Péter utolsó nagy slágere a 'Szívhangok' albumról, amely életigenlő üzenetével a magyar könnyűzene egyik legfontosabb darabja maradt.",
+    "versions": [
+      {
+        "label": "Máté Péter – 1984-es albumverzió",
+        "note": "A 'Szívhangok' nagylemez legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 636,
+    "title": "Zene nélkül mit érek én",
+    "artist": "Máté Péter",
+    "year": 1981,
+    "genre": "Pop / Táncdal",
+    "origin": "Magyarország",
+    "iconic_lyric": "Zene nélkül mit érek én, csak egy árva hang a szélben...",
+    "history": "Máté Péter művészi hitvallása, amely minden magyar zenész és zenekedvelő egyik legkedveltebb himnuszává vált.",
+    "versions": [
+      {
+        "label": "Máté Péter – 1981-es stúdióverzió",
+        "note": "Minden idők egyik legismertebb magyar popdala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 637,
+    "title": "Hull az elsárgult levél",
+    "artist": "Máté Péter",
+    "year": 1974,
+    "genre": "Táncdal / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Hull az elsárgult levél, fúj a hideg őszi szél...",
+    "history": "Máté Péter egyik legérzelmesebb őszi hangulatú balladája, amely drámai előadásmódjával vált halhatatlanná.",
+    "versions": [
+      {
+        "label": "Máté Péter – 1974-es kislemez",
+        "note": "A hetvenes évek egyik legnagyobb rádiós slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 638,
+    "title": "Budapest",
+    "artist": "Cseh Tamás",
+    "year": 1977,
+    "genre": "Énekelt vers / Folk-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Budapest, Budapest, te csodás, te drága...",
+    "history": "Cseh Tamás és Bereményi Géza első nagylemezének ('Levél nővéremnek') nyitódala, amely a főváros különleges, melankolikus és szerethető arcát örökítette meg.",
+    "versions": [
+      {
+        "label": "Cseh Tamás – 1977-es albumverzió",
+        "note": "A 'Levél nővéremnek' kultikus nagylemez nyitódala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 639,
+    "title": "Antoine és Désiré",
+    "artist": "Cseh Tamás",
+    "year": 1978,
+    "genre": "Énekelt vers / Folk",
+    "origin": "Magyarország",
+    "iconic_lyric": "Antoine és Désiré, két jóbarát, ülnek a kávéházban...",
+    "history": "A Cseh–Bereményi szerzőpáros legendás alteregóinak története, amely a hetvenes évek értelmiségi fiatalságának kultikus alapműve lett.",
+    "versions": [
+      {
+        "label": "Cseh Tamás – 1978-as albumverzió",
+        "note": "Az 'Antoine és Désiré' album címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 640,
+    "title": "Csönded vagyok",
+    "artist": "Cseh Tamás",
+    "year": 1981,
+    "genre": "Énekelt vers / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csönded vagyok, ha beszélsz, árnyékod, ha lépkedsz...",
+    "history": "Cseh Tamás egyik legszebb, legintimebb lírai szerzeménye, amely évtizedek óta a magyar dalirodalom egyik legmagasabbra értékelt gyöngyszeme.",
+    "versions": [
+      {
+        "label": "Cseh Tamás – 1981-es albumverzió",
+        "note": "A 'Műcsarnok' című nagylemezről."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 641,
+    "title": "Filléres emlékeim",
+    "artist": "Bródy János",
+    "year": 1980,
+    "genre": "Folk-Rock / Énekelt vers",
+    "origin": "Magyarország",
+    "iconic_lyric": "Filléres emlékeim, oly kedvesek nekem...",
+    "history": "Bródy János első szólólemezének ('Hungarian Blues') legismertebb dala, amely az emlékezés és a nosztalgia örök érvényű himnusza.",
+    "versions": [
+      {
+        "label": "Bródy János – 1980-as albumverzió",
+        "note": "A 'Hungarian Blues' szólóalbum legnagyobb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 642,
+    "title": "Földvár felé félúton",
+    "artist": "Bródy János",
+    "year": 1980,
+    "genre": "Folk-Rock / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Földvár felé félúton, a nyári éjszakában...",
+    "history": "A Balaton és a nyári szabadság egyik legikonikusabb magyar dala, amely a 'Hungarian Blues' nagylemezen jelent meg.",
+    "versions": [
+      {
+        "label": "Bródy János – 1980-as stúdióverzió",
+        "note": "A 'Hungarian Blues' album másik örökzöldje."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 643,
+    "title": "Ha én rózsa volnék",
+    "artist": "Bródy János",
+    "year": 1984,
+    "genre": "Folk-Rock / Szimbolikus",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ha én rózsa volnék, nem csak egyszer nyílnék...",
+    "history": "Bródy János szabadságszimbólummá vált dala, amelyet eredetileg Koncz Zsuzsának írt, majd saját előadásában is generációk himnusza lett.",
+    "versions": [
+      {
+        "label": "Bródy János – 1984-es szólóverzió",
+        "note": "A 'Ne szólj szám' nagylemezről."
+      },
+      {
+        "label": "Koncz Zsuzsa – 1973-as eredeti felvétel",
+        "note": "A betiltott 'Jelbeszéd' album ikonikus dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 644,
+    "title": "Micimackó",
+    "artist": "Koncz Zsuzsa",
+    "year": 1971,
+    "genre": "Pop / Gyermekdal",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egy csekély értelmű medvebocs vagyok én...",
+    "history": "Bródy János zenéjével és Karinthy Frigyes fordításának felhasználásával készült örökzöld, amelyen generációk nőttek fel Magyarországon.",
+    "versions": [
+      {
+        "label": "Koncz Zsuzsa – 1971-es eredeti felvétel",
+        "note": "A 'Kis virág' album egyik legkedveltebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 645,
+    "title": "Valahol egy lány",
+    "artist": "Koncz Zsuzsa",
+    "year": 1971,
+    "genre": "Beat / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Valahol egy lány, várja a csodát, valahol egy lány...",
+    "history": "Szörényi Levente és Bródy János szerzeménye, amely Koncz Zsuzsa hetvenes évekbeli pályájának egyik legnagyobb slágere lett.",
+    "versions": [
+      {
+        "label": "Koncz Zsuzsa – 1971-es albumverzió",
+        "note": "A 'Kis virág' nagylemez egyik legnagyobb sikere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 646,
+    "title": "Kárpáthyék lánya",
+    "artist": "Koncz Zsuzsa",
+    "year": 1973,
+    "genre": "Beat / Folk-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kárpáthyék lánya, szép volt, mint az álom...",
+    "history": "A legendás, megjelenése után bezúzott 'Jelbeszéd' album egyik leghíresebb, balladai hangvételű dala.",
+    "versions": [
+      {
+        "label": "Koncz Zsuzsa – 1973-as stúdióverzió",
+        "note": "A 'Jelbeszéd' album kultikus felvétele."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 647,
+    "title": "Mama, kérlek",
+    "artist": "Koncz Zsuzsa",
+    "year": 1977,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mama, kérlek, meséld el nekem, hogy milyen volt az élet...",
+    "history": "Bródy János egyik legmeghatóbb dalszövege és zenéje Koncz Zsuzsa előadásában, amely anyák napján és családi ünnepeken máig megkerülhetetlen klasszikus.",
+    "versions": [
+      {
+        "label": "Koncz Zsuzsa – 1977-es albumverzió",
+        "note": "A 'Koncz Zsuzsa X.' nagylemez legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 648,
+    "title": "Nagy utazás",
+    "artist": "Presser Gábor",
+    "year": 1993,
+    "genre": "Pop-Rock / Filmzene",
+    "origin": "Magyarország",
+    "iconic_lyric": "Indul a nagy utazás, vár ránk az ismeretlen...",
+    "history": "A 'Sose halunk meg' című film főcímdala Koltai Róbert és Presser Gábor előadásában, amely a kilencvenes évek egyik legmeghatározóbb magyar klasszikusa lett.",
+    "versions": [
+      {
+        "label": "Presser Gábor – 1993-as filmzeneverzió",
+        "note": "A 'Sose halunk meg' című kultfilm betétdala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 649,
+    "title": "Csak hangos legyen",
+    "artist": "Presser Gábor",
+    "year": 1994,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csak hangos legyen, hogy ne halljam, amit mondanak...",
+    "history": "Presser Gábor első önálló szólólemezének ('Csak dalok') egyik legismertebb, energikus nyitódala.",
+    "versions": [
+      {
+        "label": "Presser Gábor – 1994-es albumverzió",
+        "note": "A 'Csak dalok' nagylemez népszerű dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 650,
+    "title": "Rozsdás szög",
+    "artist": "Presser Gábor",
+    "year": 1994,
+    "genre": "Pop-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egy rozsdás szög a falban, ennyi maradt utánunk...",
+    "history": "Sztevanovity Dusán szövegével és Presser Gábor zenéjével született mély, érzelmes ballada, amely a szólókoncertek állandó pillére.",
+    "versions": [
+      {
+        "label": "Presser Gábor – 1994-es albumverzió",
+        "note": "A 'Csak dalok' nagylemez ikonikus balladája."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 651,
+    "title": "Te majd kézenfogsz és hazavezetsz",
+    "artist": "Presser Gábor",
+    "year": 2000,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Te majd kézenfogsz és hazavezetsz, ha eltévednék...",
+    "history": "Presser Gábor egyik legmeghittebb és legtöbbet idézett szerelmes dala az 'Angyalok és emberek' albumról.",
+    "versions": [
+      {
+        "label": "Presser Gábor – 2000-es albumverzió",
+        "note": "Az 'Angyalok és emberek' nagylemez legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 652,
+    "title": "Lökd ide a sört!",
+    "artist": "Fonográf",
+    "year": 1974,
+    "genre": "Country Rock / Folk-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Lökd ide a sört, te jóbarát, lökd ide a sört...",
+    "history": "A Fonográf első nagylemezének legnagyobb közönségkedvence, amely a country-rock hangzást honosította meg Magyarországon.",
+    "versions": [
+      {
+        "label": "Fonográf – 1974-es albumverzió",
+        "note": "A 'Fonográf I.' debütáló nagylemez slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 653,
+    "title": "Levél a távolból",
+    "artist": "Fonográf",
+    "year": 1976,
+    "genre": "Folk-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Levél a távolból, mit írsz, kedvesem...",
+    "history": "Szörényi Levente és Bródy János egyik legszebb lírai szerzeménye, amely a zenekar vokális harmóniáinak csúcsteljesítménye.",
+    "versions": [
+      {
+        "label": "Fonográf – 1976-os albumverzió",
+        "note": "Az 'FG-4' nagylemez kiemelkedő dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 654,
+    "title": "Edison Magyarországon",
+    "artist": "Fonográf",
+    "year": 1977,
+    "genre": "Country Rock / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Edison Magyarországon járt, és feltalálta a...",
+    "history": "Bródy János szellemes, történelmi utalásokkal teli szövegére épülő sláger, amely a 'Edison Magyarországon' album címadó dala lett.",
+    "versions": [
+      {
+        "label": "Fonográf – 1977-es albumverzió",
+        "note": "Az 'Edison Magyarországon' nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 655,
+    "title": "Jöjj, kedvesem",
+    "artist": "Fonográf",
+    "year": 1978,
+    "genre": "Folk-Rock / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Jöjj, kedvesem, gyere velem, vár ránk az út...",
+    "history": "A Fonográf egyik legfülbemászóbb és legtöbbet játszott rádiós slágere a 'Útközben' albumról.",
+    "versions": [
+      {
+        "label": "Fonográf – 1978-as albumverzió",
+        "note": "Az 'Útközben' nagylemez legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 656,
+    "title": "Apám hitte",
+    "artist": "Zorán",
+    "year": 1977,
+    "genre": "Pop-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Apám hitte, hogy a világ egyszer szebb lesz...",
+    "history": "Presser Gábor zenéjével és Sztevanovity Dusán szövegével született generációs himnusz, Zorán szólókarrierjének egyik alapköve.",
+    "versions": [
+      {
+        "label": "Zorán – 1977-es albumverzió",
+        "note": "A 'Zorán' első szólóalbumának legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 657,
+    "title": "Amikor elmentél tőlem",
+    "artist": "Zorán",
+    "year": 1977,
+    "genre": "Pop-Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Amikor elmentél tőlem, megállt az idő...",
+    "history": "Zorán karakteres, rekedtes hangjával fémjelzett ikonikus szakítós ballada az első szólóalbumról.",
+    "versions": [
+      {
+        "label": "Zorán – 1977-es stúdióverzió",
+        "note": "A hetvenes évek egyik legnépszerűbb magyar lírai dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 658,
+    "title": "Kell ott fenn egy ország",
+    "artist": "Zorán",
+    "year": 1993,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kell ott fenn egy ország, ahol mindenki boldog...",
+    "history": "A kilencvenes évek egyik legmeghatóbb magyar dala, amely Zorán arénakoncertjeinek máig katartikus csúcspontja.",
+    "versions": [
+      {
+        "label": "Zorán – 1993-as albumverzió",
+        "note": "A 'Az élet dolgai' album legismertebb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 659,
+    "title": "Ma van a szülinapom!",
+    "artist": "Alma Együttes",
+    "year": 2005,
+    "genre": "Gyermekzene / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ma van a szülinapom, ma van a szülinapom, ugrálok örömömben...",
+    "history": "Minden magyar születésnapi zsúr elmaradhatatlan himnusza, amely több tízmilliós YouTube-nézettségével a legismertebb hazai gyerekdal lett.",
+    "versions": [
+      {
+        "label": "Alma Együttes – 2005-ös eredeti felvétel",
+        "note": "A magyar családok első számú születésnapi slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 660,
+    "title": "Mennyi selyemcukor",
+    "artist": "Alma Együttes",
+    "year": 2008,
+    "genre": "Gyermekzene / Folk-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mennyi selyemcukor, mennyi csokoládé...",
+    "history": "Buda Gábor és az Alma Együttes egyik legpörgősebb koncertkedvence, amelyet gyerekek és felnőttek egyaránt kívülről fújnak.",
+    "versions": [
+      {
+        "label": "Alma Együttes – 2008-as albumverzió",
+        "note": "A 'Bio-ritmus' nagylemez népszerű dala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 661,
+    "title": "Nád a házam teteje",
+    "artist": "Alma Együttes",
+    "year": 2006,
+    "genre": "Gyermekzene / Népzenei feldolgozás",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nád a házam teteje, rászállott a cinege...",
+    "history": "A klasszikus magyar gyermekdal modern, vidám hangzású feldolgozása, amely óvodák és családi rendezvények állandó darabja.",
+    "versions": [
+      {
+        "label": "Alma Együttes – 2006-os feldolgozás",
+        "note": "Több tízmilliós megtekintésű népszerű gyermekdal-verzió."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 662,
+    "title": "Helikopter",
+    "artist": "Alma Együttes",
+    "year": 2012,
+    "genre": "Gyermekzene / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Pörög a rotor, száll a helikopter...",
+    "history": "Az Alma Együttes egyik leginteraktívabb táncos slágere, amely minden fellépésen megmozgatja a legkisebbeket.",
+    "versions": [
+      {
+        "label": "Alma Együttes – 2012-es albumverzió",
+        "note": "A 'Kicsi a bors' album egyik legkedveltebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 663,
+    "title": "Bicamper",
+    "artist": "Gryllus Vilmos",
+    "year": 1998,
+    "genre": "Gyermekzene / Folk",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bicikli, bicikli, két kereke van neki...",
+    "history": "Gryllus Vilmos 'Biciklizős dalok' lemezének egyik legismertebb darabja, amely generációk számára tette emlékezetessé az első tekeréseket.",
+    "versions": [
+      {
+        "label": "Gryllus Vilmos – 1998-as albumverzió",
+        "note": "A 'Maszkabál' és a 'Biciklizős dalok' korszak klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 664,
+    "title": "Nótás Mikulás",
+    "artist": "Gryllus Vilmos",
+    "year": 2002,
+    "genre": "Gyermekzene / Ünnepi",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szállingózik a hó, itt van a Mikulás...",
+    "history": "December elejének legismertebb magyar gyerekdala, amelyet minden óvodás és kisiskolás énekel Mikulás-váráskor.",
+    "versions": [
+      {
+        "label": "Gryllus Vilmos – 2002-es felvétel",
+        "note": "A 'Karácsonyi angyalok' album ünnepi kedvence."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 665,
+    "title": "Sorompó (Maszkabál)",
+    "artist": "Gryllus Vilmos",
+    "year": 2001,
+    "genre": "Gyermekzene / Folk-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Áll a sorompó, jön a vonat, csilingel a jelző...",
+    "history": "A legendás 'Maszkabál' sorozat egyik legnépszerűbb dala, amely a farsangi időszak és a gyerekkoncertek megkerülhetetlen darabja.",
+    "versions": [
+      {
+        "label": "Gryllus Vilmos – 2001-es albumverzió",
+        "note": "A többszörös platinalemezes 'Maszkabál' albumról."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 666,
+    "title": "Áj láv jú",
+    "artist": "Rapülők (Geszti Péter)",
+    "year": 1992,
+    "genre": "Hip-Hop / Pop-Rap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Áj láv jú, ez itt a szerelem nyelve, áj láv jú...",
+    "history": "Geszti Péter, Berkes Gábor és Szentmihályi Gábor formációja forradalmasította a kilencvenes évek magyar popzenéjét; ez a dal a 'Rapülők' debütáló albumának egyik legnagyobb sikere.",
+    "versions": [
+      {
+        "label": "Rapülők – 1992-es albumverzió",
+        "note": "A többszörös platinalemezes debütáló albumról."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 667,
+    "title": "Nem adom fel",
+    "artist": "Rapülők (Geszti Péter)",
+    "year": 1993,
+    "genre": "Hip-Hop / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nem adom fel, míg egy csepp erőm van, nem adom fel...",
+    "history": "Geszti Péter egyik legismertebb motivációs pop-rap himnusza a 'Rapeta' nagylemezről, amely generációk szállóigéjévé vált.",
+    "versions": [
+      {
+        "label": "Rapülők – 1993-as albumverzió",
+        "note": "A 'Rapeta' nagylemez ikonikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 668,
+    "title": "Ma jól vagyok",
+    "artist": "Jazz+Az (Geszti Péter)",
+    "year": 1998,
+    "genre": "Acid Jazz / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ma jól vagyok, ma semmi sem fáj, ma jól vagyok...",
+    "history": "Dés László zenéjével és Geszti Péter sziporkázó szövegével a Jazz+Az formáció elhozta az acid jazz hangzást a hazai mainstream rádiókba.",
+    "versions": [
+      {
+        "label": "Jazz+Az – 1998-as albumverzió",
+        "note": "A 'Kalózok' filmzene és nagylemez egyik legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 669,
+    "title": "Pálinka dal",
+    "artist": "Gringo Sztár (Geszti Péter)",
+    "year": 2011,
+    "genre": "Balkán Pop / Folk-Rap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Pálinka, pálinka, mindenki kedvence, pálinka...",
+    "history": "Geszti Péter balkáni fúvósokkal és népi motívumokkal fűszerezett bulislágere, amely minden fesztivál és lakodalom kötelező eleme lett.",
+    "versions": [
+      {
+        "label": "Gringo Sztár – 2011-es hivatalos verzió",
+        "note": "A 'Pálinka Sunrise' album legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 670,
+    "title": "Királylány",
+    "artist": "Hooligans",
+    "year": 2003,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Te vagy a királylány, ki a toronyban vár...",
+    "history": "A Hooligans mindent elsöprő áttörése a 'Szenzáció' albumról, amely minden idők egyik legtöbbet játszott hazai pop-rock slágere lett.",
+    "versions": [
+      {
+        "label": "Hooligans – 2003-as albumverzió",
+        "note": "Az év dala díjas 'Szenzáció' album húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 671,
+    "title": "Legyen valami",
+    "artist": "Hooligans",
+    "year": 2003,
+    "genre": "Pop-Rock / Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Legyen valami, ami megmozgat, legyen valami...",
+    "history": "A 'Szenzáció' nagylemez másik hatalmas közönségkedvence, amely a zenekar koncertjeinek máig egyik legenergikusabb pillanata.",
+    "versions": [
+      {
+        "label": "Hooligans – 2003-as albumverzió",
+        "note": "A 'Szenzáció' nagylemez másik nagy slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 672,
+    "title": "Paradicsom",
+    "artist": "Hooligans",
+    "year": 2003,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Itt a paradicsom, itt minden jó, itt a paradicsom...",
+    "history": "Csipa és a Hooligans nyári fesztiválhimnusza, amely laza, életigenlő hangulatával azonnal slágerlistás lett.",
+    "versions": [
+      {
+        "label": "Hooligans – 2003-as stúdióverzió",
+        "note": "A Hooligans korai sikerkorszakának alapdarabja."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 673,
+    "title": "Nehézlábérzés",
+    "artist": "Krúbi",
+    "year": 2018,
+    "genre": "Hip-Hop / Rap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nehézlábérzés, mikor elindulok este...",
+    "history": "Horváth Krisztián 'Krúbi' debütáló albumának ('Nehézlábérzés') címadó dala, amellyel elindult a modern magyar hip-hop egyik legkarakteresebb pályafutása.",
+    "versions": [
+      {
+        "label": "Krúbi – 2018-as albumverzió",
+        "note": "Fonogram-díjas debütáló nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 674,
+    "title": "Kutya",
+    "artist": "Krúbi",
+    "year": 2020,
+    "genre": "Hip-Hop / Elektronika",
+    "origin": "Magyarország",
+    "iconic_lyric": "Én vagyok a kutya, aki ugat, de nem harap...",
+    "history": "Az 'Ösztönlény' nagylemez egyik legnagyobb koncertkedvence, amely provokatív humorával és elektronikus alapjaival telt házas arénákat mozgat meg.",
+    "versions": [
+      {
+        "label": "Krúbi – 2020-as albumverzió",
+        "note": "Az 'Ösztönlény' album egyik legnépszerűbb dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 675,
+    "title": "Ganxsta",
+    "artist": "Krúbi",
+    "year": 2023,
+    "genre": "Hip-Hop / Pop-Rap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nem vagyok ganxsta, csak egy pesti srác...",
+    "history": "A 'III. Krúbi' album egyik legnagyobb hallgatottságú slágere, amely fülbemászó refrénjével a fesztiválok egyik legismertebb himnusza lett.",
+    "versions": [
+      {
+        "label": "Krúbi – 2023-as albumverzió",
+        "note": "A 'III. Krúbi' nagylemez húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 676,
+    "title": "Pocsolyába léptem",
+    "artist": "Takáts Tamás Dirty Blues Band",
+    "year": 1995,
+    "genre": "Blues-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Pocsolyába léptem, sáros lett a cipőm...",
+    "history": "Minden idők egyik legvidámabb és legismertebb magyar blues-rock slágere, amely harminc éve minden házibuli garantált hangulatfelelőse.",
+    "versions": [
+      {
+        "label": "Takáts Tamás DBB – 1995-ös albumverzió",
+        "note": "A kilencvenes évek egyik legnépszerűbb hazai rockdala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 677,
+    "title": "Szállj fel szabad madár (István, a király)",
+    "artist": "Vikidál Gyula",
+    "year": 1983,
+    "genre": "Rockopera",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szállj fel szabad madár, szállj a felhők fölé...",
+    "history": "Szörényi Levente és Bródy János történelmi rockoperájának legikonikusabb dala, amely a magyar kultúrtörténet megkerülhetetlen alapműve.",
+    "versions": [
+      {
+        "label": "Vikidál Gyula – 1983-as eredeti felvétel",
+        "note": "Az 'István, a király' rockopera legendás betétdala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 678,
+    "title": "Csurran, cseppen",
+    "artist": "Majka",
+    "year": 2025,
+    "genre": "Hip-Hop / Rap / Szatíra",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egy kicsit csurran, cseppen, mert én mindent túlélek...",
+    "history": "Majka 2025 januárjában megjelent közéleti szatírája, amely a fiktív 'Bindzsisztán' miniszterelnökén keresztül figurázza ki a politikai korrupciót és hatalmi visszaéléseket, napok alatt rekordot döntve a magyar YouTube-on.",
+    "versions": [
+      {
+        "label": "Majka – 2025-ös hivatalos videóklip",
+        "note": "Több tízmilliós nézettségű, óriási közéleti visszhangot kiváltó kislemez."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 679,
+    "title": "Add már, uram, az esőt!",
+    "artist": "Kovács Kati",
+    "year": 1972,
+    "genre": "Beat / Soul-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Add már, uram, az esőt, csorogjon le az ablakomon...",
+    "history": "Koncz Tibor és Szenes Iván drámai erejű szerzeménye, amellyel Kovács Kati megnyerte az 1972-es Táncdalfesztivált és a drezdai nemzetközi fesztivált is.",
+    "versions": [
+      {
+        "label": "Kovács Kati – 1972-es eredeti felvétel",
+        "note": "Az 1972-es Táncdalfesztivál győztes dala."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 680,
+    "title": "Most kéne abbahagyni",
+    "artist": "Kovács Kati",
+    "year": 1972,
+    "genre": "Pop / Táncdal",
+    "origin": "Magyarország",
+    "iconic_lyric": "Most kéne abbahagyni, elfutni, elszaladni...",
+    "history": "Wolf Péter és S. Nagy István örökzöldje, amely Kovács Kati páratlan hangterjedelmével a magyar táncdal- és popirodalom egyik csúcspontja lett.",
+    "versions": [
+      {
+        "label": "Kovács Kati – 1972-es kislemez",
+        "note": "Minden idők egyik legismertebb magyar slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1960s",
+    "rank": 681,
+    "title": "Csak egy tánc volt",
+    "artist": "Szécsi Pál",
+    "year": 1967,
+    "genre": "Táncdal / Sanzon",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csak egy tánc volt, semmi több, mégis szép volt...",
+    "history": "Szécsi Pál áttörést hozó slágere az 1967-es Táncdalfesztiválról, amely bársonyos baritonjával örökre beírta nevét a magyar zenetörténetbe.",
+    "versions": [
+      {
+        "label": "Szécsi Pál – 1967-es eredeti felvétel",
+        "note": "Az 1967-es Táncdalfesztivál egyik legnagyobb közönségsikere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 682,
+    "title": "Reptér",
+    "artist": "Korda György",
+    "year": 1981,
+    "genre": "Táncdal / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Reptér, lobog a szélben a szélzsák, indul a gép...",
+    "history": "Máté Péter zenéjével és S. Nagy István szövegével született sláger, amely a 2020-as években elképesztő reneszánszát élte meg a fiatalok és a fesztiválközönség körében is.",
+    "versions": [
+      {
+        "label": "Korda György – 1981-es eredeti felvétel",
+        "note": "Generációkon átívelő kultikus magyar popsláger."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 683,
+    "title": "Közeli helyeken",
+    "artist": "Bikini",
+    "year": 1989,
+    "genre": "Pop-Rock / New Wave",
+    "origin": "Magyarország",
+    "iconic_lyric": "Közeli helyeken jártam, de messze még a cél...",
+    "history": "D. Nagy Lajos és a Bikini legnagyobb slágere a 'Közeli helyeken' albumról, amely harmincöt éve a hazai rádiók és házibulik elmaradhatatlan klasszikusa.",
+    "versions": [
+      {
+        "label": "Bikini – 1989-es albumverzió",
+        "note": "A 'Közeli helyeken' nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 684,
+    "title": "Adj helyet",
+    "artist": "Bikini",
+    "year": 1985,
+    "genre": "Rock / Újhullám",
+    "origin": "Magyarország",
+    "iconic_lyric": "Adj helyet magad mellett, adj helyet...",
+    "history": "D. Nagy Lajos csatlakozása utáni első nagy Bikini-sláger az 'Ezt nem tudom másképp mondani' albumról, amely a nyolcvanas évek egyik legfontosabb rockhimnusza lett.",
+    "versions": [
+      {
+        "label": "Bikini – 1985-ös stúdióverzió",
+        "note": "A Bikini megújulásának nyitóslágere."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 685,
+    "title": "Szállj fel magasra",
+    "artist": "Piramis",
+    "year": 1978,
+    "genre": "Hard Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szállj fel magasra, szállj a felhők közé...",
+    "history": "Révész Sándor és a Piramis legikonikusabb rockballadája, amely a hetvenes évek végének legnagyobb magyar koncertélményeit idézi meg.",
+    "versions": [
+      {
+        "label": "Piramis – 1978-as albumverzió",
+        "note": "A 'Piramis 2.' nagylemez halhatatlan klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 686,
+    "title": "Állj, vagy lövök!",
+    "artist": "Első Emelet",
+    "year": 1985,
+    "genre": "Synth-Pop / Újhullám",
+    "origin": "Magyarország",
+    "iconic_lyric": "Állj, vagy lövök, állj, vagy lövök, ez itt a szerelem...",
+    "history": "A nyolcvanas évek hazai szintipop-korszakának legpörgősebb slágere, amely Kiki jellegzetes hangjával a tinédzserek kedvence lett.",
+    "versions": [
+      {
+        "label": "Első Emelet – 1985-ös albumverzió",
+        "note": "Az 'Első Emelet 2.' nagylemez legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 687,
+    "title": "Azok a boldog szép napok",
+    "artist": "Beatrice",
+    "year": 1988,
+    "genre": "Punk Rock / Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Azok a boldog szép napok, ég veled, te régi világ...",
+    "history": "Nagy Feró és a Beatrice legismertebb közönségkedvence, amely évtizedek óta minden rockbuli és fesztivál közös éneklős csúcspontja.",
+    "versions": [
+      {
+        "label": "Beatrice – 1988-as stúdióverzió",
+        "note": "A 'Beatrice '78–'88' dupla album húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 688,
+    "title": "Jég dupla whiskyvel",
+    "artist": "Charlie",
+    "year": 1994,
+    "genre": "Soul / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Jég dupla whiskyvel, ez kell nekem most éjjel...",
+    "history": "Horváth Charlie reszelős hangjával és Lerch István zenéjével a kilencvenes évek egyik legstílusosabb és legnépszerűbb magyar slágere lett.",
+    "versions": [
+      {
+        "label": "Charlie – 1994-es albumverzió",
+        "note": "A 'Charlie' szólólemez többszörös platinalemezes slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 689,
+    "title": "Titkos üzenet",
+    "artist": "TNT",
+    "year": 2000,
+    "genre": "Pop / Dance",
+    "origin": "Magyarország",
+    "iconic_lyric": "Titkos üzenet, mit a szél hozott nekem...",
+    "history": "Dobrády Ákos és Inti duójának legnagyobb slágere, amely a kétezres évek elejének magyar popzenéjét meghatározta.",
+    "versions": [
+      {
+        "label": "TNT – 2000-es albumverzió",
+        "note": "A 'Három' nagylemez legnagyobb rádiós sikere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 690,
+    "title": "Élvezd",
+    "artist": "Punnany Massif",
+    "year": 2011,
+    "genre": "Hip-Hop / Funk-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Élvezd, amíg tart, élvezd minden percét...",
+    "history": "A pécsi Punnany Massif fesztiválhimnusza, amely pozitív üzenetével és élő zenekari hip-hop hangzásával a 2010-es évek egyik legfontosabb hazai dala lett.",
+    "versions": [
+      {
+        "label": "Punnany Massif – 2011-es albumverzió",
+        "note": "A 'Sun' EP rekorddöntő slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 691,
+    "title": "Pók",
+    "artist": "Carson Coma",
+    "year": 2021,
+    "genre": "Indie Rock / Garázsrock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egy pók a falon, nézi, ahogy alszom...",
+    "history": "A fiatal generáció legnépszerűbb gitárzenekarának áttörést hozó slágere, amely retró hangzásával és fülbemászó refrénjével azonnal fesztiválkedvenc lett.",
+    "versions": [
+      {
+        "label": "Carson Coma – 2021-es albumverzió",
+        "note": "A 'Digitális/Analóg' album legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 692,
+    "title": "Kék Hullám Kemping",
+    "artist": "Carson Coma",
+    "year": 2022,
+    "genre": "Indie Rock / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kék Hullám Kemping, ahol a nyár sosem ér véget...",
+    "history": "A 'KV' album húzódala, amely a balatoni nyarak nosztalgiáját hozta vissza a modern magyar alternatív rockzenébe.",
+    "versions": [
+      {
+        "label": "Carson Coma – 2022-es stúdióverzió",
+        "note": "A 'KV' nagylemez egyik legnagyobb közönségkedvence."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 693,
+    "title": "Bagira",
+    "artist": "Beton.Hofi",
+    "year": 2021,
+    "genre": "Hip-Hop / Trap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bagira a dzsungelben, nem félek senkitől...",
+    "history": "Schwarcz Ádám 'Beton.Hofi' 'comic sins' című debütáló mixtape-jének áttörést hozó dala, amely új szintre emelte a modern magyar újhullámos hip-hopot.",
+    "versions": [
+      {
+        "label": "Beton.Hofi – 2021-es albumverzió",
+        "note": "A 'comic sins' mixtape kultikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 694,
+    "title": "Lej",
+    "artist": "Dzsúdló",
+    "year": 2020,
+    "genre": "Pop / Trap / R&B",
+    "origin": "Magyarország",
+    "iconic_lyric": "Csak lefelé visz az út, csak lej...",
+    "history": "Juhász Márton 'Dzsúdló' első nagy országos slágere a 'Fotofóbia' albumról, amely a Z-generáció egyik legmeghatározóbb hangjává tette.",
+    "versions": [
+      {
+        "label": "Dzsúdló – 2020-as albumverzió",
+        "note": "A Fonogram-díjas 'Fotofóbia' album legismertebb dala."
+      }
+    ]
+  },
+
+
 
 
 
