@@ -12007,7 +12007,772 @@
       }
     ]
   },
-
+  {
+    "decade": "2020s",
+    "rank": 695,
+    "title": "Zúg a Volga",
+    "artist": "Pogány Induló",
+    "year": 2022,
+    "genre": "Hip-Hop / Boom Bap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Zúg a Volga, pörög a beat, hallgatja az egész utca...",
+    "history": "Szirmai Marcell 'Pogány Induló' debütáló sikere, amely a kilencvenes évek klasszikus boom bap hangzását hozta vissza elképesztő energiával a mai fiatalokhoz.",
+    "versions": [
+      {
+        "label": "Pogány Induló – 2022-es kislemez",
+        "note": "Több tízmilliós streameléssel a modern hazai rap egyik legnagyobb áttörése."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 696,
+    "title": "Bábu vagy",
+    "artist": "KFT",
+    "year": 1981,
+    "genre": "New Wave / Szatirikus Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bábu vagy, csak egy bábu vagy, kit mozgatnak...",
+    "history": "Laár András és Bornai Tibor zenekarának berobbanása az 1981-es Táncdalfesztiválon, ahol groteszk színpadi megjelenésükkel és fanyar humorukkal új színt hoztak a magyar könnyűzenébe.",
+    "versions": [
+      {
+        "label": "KFT – 1981-es eredeti felvétel",
+        "note": "Az 1981-es Táncdalfesztiválon bemutatott kultikus sláger."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 697,
+    "title": "Afrika",
+    "artist": "KFT",
+    "year": 1984,
+    "genre": "New Wave / Reggae-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Afrika, Afrika, vár ránk a nagy kaland, Afrika...",
+    "history": "A KFT legismertebb slágere a 'Bál az Operában' albumról, amely egzotikus dallamvilágával és humoros szövegével máig minden házibuli alapdarabja.",
+    "versions": [
+      {
+        "label": "KFT – 1984-es albumverzió",
+        "note": "A 'Bál az Operában' nagylemez legismertebb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 698,
+    "title": "Balatoni nyár",
+    "artist": "KFT",
+    "year": 1986,
+    "genre": "New Wave / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Balatoni nyár, a napfény ránk talál, balatoni nyár...",
+    "history": "Minden idők legnépszerűbb magyar nyári slágere, amely a 'Siker, pénz, nők, csillogás' albumon jelent meg, és közel negyven éve a nyaralások hivatalos himnusza.",
+    "versions": [
+      {
+        "label": "KFT – 1986-os albumverzió",
+        "note": "A magyar nyarak megkerülhetetlen örökzöldje."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 699,
+    "title": "Elizabeth",
+    "artist": "KFT",
+    "year": 1986,
+    "genre": "New Wave / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Elizabeth, Elizabeth, miért nem írsz nekem...",
+    "history": "Bornai Tibor egyik legfülbemászóbb, romantikus-ironikus szerzeménye a 'Siker, pénz, nők, csillogás' nagylemezről.",
+    "versions": [
+      {
+        "label": "KFT – 1986-os albumverzió",
+        "note": "A 'Siker, pénz, nők, csillogás' album másik nagy slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 700,
+    "title": "Bál az Operában",
+    "artist": "KFT",
+    "year": 1984,
+    "genre": "New Wave / Art Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bál az Operában, mindenki ott van, ki számít...",
+    "history": "Az azonos című sikeralbum címadó dala, amely sziporkázó iróniával állít görbe tükröt az úri társasági élet elé.",
+    "versions": [
+      {
+        "label": "KFT – 1984-es albumverzió",
+        "note": "A 'Bál az Operában' nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 701,
+    "title": "Éljen a szerelem",
+    "artist": "KFT",
+    "year": 1984,
+    "genre": "New Wave / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Éljen a szerelem, kiáltjuk együtt mindannyian...",
+    "history": "A 'Bál az Operában' lemez egyik leglendületesebb, lendületes ritmusú slágere, amely a KFT koncertjeinek állandó közönségkedvence.",
+    "versions": [
+      {
+        "label": "KFT – 1984-es stúdióverzió",
+        "note": "A 'Bál az Operában' nagylemez népszerű dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 702,
+    "title": "Siker, pénz, nők, csillogás",
+    "artist": "KFT",
+    "year": 1986,
+    "genre": "New Wave / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Siker, pénz, nők, csillogás, nem kell semmi más...",
+    "history": "A nyolcvanas évek fogyasztói álmait kifigurázó, fülbemászó címadó dal az 1986-os sikeralbumról.",
+    "versions": [
+      {
+        "label": "KFT – 1986-os albumverzió",
+        "note": "A 'Siker, pénz, nők, csillogás' album címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 703,
+    "title": "Ezt egy életen át kell játszani",
+    "artist": "Hevesi Tamás",
+    "year": 1994,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ezt egy életen át kell játszani, nem szabad feladni...",
+    "history": "Hevesi Tamás szólókarrierjének legnagyobb slágere a 'Ezt egy életen át kell játszani' albumról, amely életigenlő üzenetével és érzelmes dallamával a kilencvenes évek egyik legmeghatározóbb magyar popdala lett.",
+    "versions": [
+      {
+        "label": "Hevesi Tamás – 1994-es albumverzió",
+        "note": "Aranylemezes szólóalbum címadó slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 704,
+    "title": "Mocskos idők",
+    "artist": "Európa Kiadó",
+    "year": 1987,
+    "genre": "Alternatív Rock / Post-Punk",
+    "origin": "Magyarország",
+    "iconic_lyric": "Mocskos idők járnak, de mi itt vagyunk még...",
+    "history": "Menyhárt Jenő és az Európa Kiadó kultikus alapműve a 'Popzene' albumról, amely a nyolcvanas évek magyar alternatív rockzenéjének csúcspontja.",
+    "versions": [
+      {
+        "label": "Európa Kiadó – 1987-es albumverzió",
+        "note": "A 'Popzene' nagylemez kultikus nyitó- és kulcsdala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 705,
+    "title": "Szerelem",
+    "artist": "A.E. Bizottság",
+    "year": 1983,
+    "genre": "Avantgárd / New Wave",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szerelem, szerelem, jaj, de szép a szerelem...",
+    "history": "A Kalandra fel!! album legismertebb darabja, amely groteszk, szabadszájú és felszabadító energiájával a magyar underground történetének legendája lett.",
+    "versions": [
+      {
+        "label": "A.E. Bizottság – 1983-as albumverzió",
+        "note": "A 'Kalandra fel!!' nagylemez kultikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 706,
+    "title": "Bye-bye Szása",
+    "artist": "Pa-Dö-Dő",
+    "year": 1990,
+    "genre": "Pop / Humor-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bye-bye Szása, menjél haza, bye-bye Szása...",
+    "history": "Lang Györgyi és Falusi Mariann szatirikus slágere, amely a szovjet csapatok kivonulását kísérte humoros, fülbemászó popdallamokkal a rendszerváltás hajnalán.",
+    "versions": [
+      {
+        "label": "Pa-Dö-Dő – 1990-es albumverzió",
+        "note": "A rendszerváltás legvidámabb és legismertebb magyar popslágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 708,
+    "title": "A zene az kell",
+    "artist": "Dés László & Geszti Péter",
+    "year": 1996,
+    "genre": "Musical / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "A zene az kell, mert körülölel, és nem hagy el...",
+    "history": "A Pesti Színházban bemutatott 'A dzsungel könyve' musical legismertebb betétdala, amely közel harminc éve töretlen népszerűségnek örvend.",
+    "versions": [
+      {
+        "label": "Dés László & Geszti Péter – 1996-os musicalverzió",
+        "note": "Minden idők egyik legsikeresebb magyar musicaldala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 709,
+    "title": "Négy ütem",
+    "artist": "Sub Bass Monster",
+    "year": 1999,
+    "genre": "Hip-Hop / Rap",
+    "origin": "Magyarország",
+    "iconic_lyric": "Négy ütem, semmi más, csak a ritmus és a rím...",
+    "history": "Máté Szabolcs 'Sub Bass Monster' szellemes, szójátékokkal teli slágere a 'Félre az útból' albumról, amely a magyar hip-hop történetének egyik legokosabb alapműve.",
+    "versions": [
+      {
+        "label": "Sub Bass Monster – 1999-es albumverzió",
+        "note": "A 'Félre az útból' platinalemezes album legnagyobb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 710,
+    "title": "A legnagyobb hős",
+    "artist": "Honeybeast",
+    "year": 2014,
+    "genre": "Pop / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Te vagy a legnagyobb hős, ki minden nap felkel...",
+    "history": "Tarján Zsófia énekével és Bencsik-Kovács Zoltán szerzeményével a Honeybeast meghódította a hazai rádiókat és a hétköznapi hősök himnuszát alkotta meg.",
+    "versions": [
+      {
+        "label": "Honeybeast – 2014-es albumverzió",
+        "note": "A 'A legnagyobb hős' album címadó és díjnyertes dala."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 711,
+    "title": "Nem tudja senki",
+    "artist": "Follow The Flow",
+    "year": 2018,
+    "genre": "Pop / Hip-Hop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Nem tudja senki, hogy mi van belül, nem tudja senki...",
+    "history": "BLR, Fura Csé és Szakács Gergő formációjának mindent elsöprő slágere, amely több mint 70 milliós YouTube-nézettséggel a 2010-es évek egyik legnagyobb hazai sikere lett.",
+    "versions": [
+      {
+        "label": "Follow The Flow – 2018-as hivatalos verzió",
+        "note": "Többszörös Fonogram-díjas és rekorddöntő magyar sláger."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 712,
+    "title": "Kardhal",
+    "artist": "Elefánt",
+    "year": 2019,
+    "genre": "Alternatív Rock / Indie",
+    "origin": "Magyarország",
+    "iconic_lyric": "Úszik a kardhal a mélyben, nem fél a sötéttől...",
+    "history": "Szendrői Csaba és az Elefánt egyik legnépszerűbb szerzeménye az 'EL' albumról, amely a modern magyar alternatív zene meghatározó darabja.",
+    "versions": [
+      {
+        "label": "Elefánt – 2019-es albumverzió",
+        "note": "Az 'EL' nagylemez egyik legnagyobb koncertkedvence."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 713,
+    "title": "Úristen",
+    "artist": "Valmar feat. Szikora Robi",
+    "year": 2022,
+    "genre": "Pop / Dance-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Úristen, ki ez a lány, elájulok mindjárt...",
+    "history": "Marics Peti, Valkusz Milán és a legendás Szikora Róbert közös slágere, amely 2022-ben minden korosztályt meghódított és a nyár abszolút himnusza lett.",
+    "versions": [
+      {
+        "label": "Valmar feat. Szikora Robi – 2022-es hivatalos videóklip",
+        "note": "Több tízmilliós megtekintésű, generációkat összekötő popsláger."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 714,
+    "title": "Táncolj!",
+    "artist": "Margaret Island",
+    "year": 2021,
+    "genre": "Pop / Indie Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Táncolj, amíg szól a zene, táncolj, ne törődj vele...",
+    "history": "Lábas Viki és a Margaret Island lendületes, felszabadító nyári slágere, amely a hazai fesztiválok és rádiók egyik legnagyobb kedvence lett.",
+    "versions": [
+      {
+        "label": "Margaret Island – 2021-es albumverzió",
+        "note": "A 'Hol marad az én történetem' album népszerű dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 715,
+    "title": "Felkeltem a hajnalt",
+    "artist": "Ámen (Pajor Tamás)",
+    "year": 1989,
+    "genre": "Gospel Rock / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Felkeltem a hajnalt, ébresztem az új napot...",
+    "history": "Pajor Tamás megtérése után alapított zenekara, az Ámen bemutatkozó albumának ('AMEN I.') nyitó- és kulcsdala, amely új fejezetet nyitott a magyar keresztény rock- és popzenében.",
+    "versions": [
+      {
+        "label": "Ámen – 1989-es albumverzió",
+        "note": "Az 'AMEN I.' debütáló nagylemez nyitóslágere."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 716,
+    "title": "Fussunk el Szodomából",
+    "artist": "Ámen (Pajor Tamás)",
+    "year": 1989,
+    "genre": "Gospel Rock / Funk-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Fussunk el Szodomából, ne nézzünk hátra...",
+    "history": "Az 'AMEN I.' album egyik legenergikusabb és legismertebb dala, amely bibliai képekkel és sodró lendülettel fogalmazta meg a régi életből való kilépést.",
+    "versions": [
+      {
+        "label": "Ámen – 1989-es eredeti felvétel",
+        "note": "Az Ámen-korszak egyik legikonikusabb koncertkedvence."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 717,
+    "title": "Szeretem Pestet",
+    "artist": "Ámen (Pajor Tamás)",
+    "year": 1991,
+    "genre": "Pop-Rock / Hip-Hop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szeretem Pestet, a reggelt és az estet...",
+    "history": "Pajor Tamás vallomása szülővárosáról az 'A Föld show-ja' albumról, amely fülbemászó refrénjével és nyelvi leleményével a legszélesebb hazai közönséghez is eljutott.",
+    "versions": [
+      {
+        "label": "Ámen – 1991-es albumverzió",
+        "note": "Pajor Tamás legtöbbet játszott és idézett szóló/Ámen-slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 718,
+    "title": "Magyarország fölött az ég",
+    "artist": "Ámen (Pajor Tamás)",
+    "year": 1989,
+    "genre": "Gospel Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Magyarország fölött az ég megnyílik újra...",
+    "history": "A rendszerváltás idején született felemelő, himnikus dal az 'AMEN I.' albumról, amely évtizedek óta a nagy hazai keresztény rendezvények egyik legismertebb éneke.",
+    "versions": [
+      {
+        "label": "Ámen – 1989-es stúdióverzió",
+        "note": "Az 'AMEN I.' nagylemez záró- és himnikus dala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 719,
+    "title": "Most van az a perc",
+    "artist": "Ámen (Pajor Tamás)",
+    "year": 1994,
+    "genre": "Pop-Rock / Gospel",
+    "origin": "Magyarország",
+    "iconic_lyric": "Most van az a perc, mikor minden megváltozhat...",
+    "history": "Az Ámen kilencvenes évekbeli korszakának egyik legnépszerűbb, lendületes közönségkedvence, amely a mai napig állandó része a koncertmedley-knek.",
+    "versions": [
+      {
+        "label": "Ámen – 1994-es albumverzió",
+        "note": "A kilencvenes évek egyik legismertebb Ámen-slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 720,
+    "title": "Rosenberg Dani",
+    "artist": "Pajor Tamás",
+    "year": 2005,
+    "genre": "Pop / Szatirikus Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Rosenberg Dani, ki mindent tudni vél...",
+    "history": "Az Artisjus-díjas 'Önök érték' album egyik legismertebb dala, amelyből magyar zenei legendák (többek között Bródy János, Koncz Zsuzsa, Somló Tamás és Demjén Ferenc) közreműködésével is készült verzió.",
+    "versions": [
+      {
+        "label": "Pajor Tamás – 2005-ös albumverzió",
+        "note": "Az 'Önök érték' nagylemez kultikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 721,
+    "title": "Ön táncoljon",
+    "artist": "Pajor Tamás",
+    "year": 2016,
+    "genre": "Pop / Funk-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ön táncoljon, ne álljon ott, ön táncoljon...",
+    "history": "A Fonogram-díjas 'Fénykor' album egyik leghallgatottabb és legvidámabb dala, amelyben Pajor Tamás költői szójátékai modern funk-pop hangzással párosulnak.",
+    "versions": [
+      {
+        "label": "Pajor Tamás – 2016-os albumverzió",
+        "note": "A 'Fénykor' nagylemez legnagyobb közönségsikere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 722,
+    "title": "Budapest, te",
+    "artist": "Pajor Tamás & Ámen",
+    "year": 2018,
+    "genre": "Pop-Rock / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Budapest, te csodás, Budapest, te örök...",
+    "history": "A 'Szeretem Pestet' későbbi, érettebb folytatása, amelyben Pajor Tamás fiával, Pajor Ábrahámmal közösen írt zenével tiszteleg a magyar főváros előtt.",
+    "versions": [
+      {
+        "label": "Pajor Tamás & Ámen – 2018-as hivatalos verzió",
+        "note": "Pajor Tamás és Pajor Ábrahám közös szerzeménye."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 723,
+    "title": "Valami véget ért",
+    "artist": "Bonanza Banzai",
+    "year": 1991,
+    "genre": "Synth-Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Valami véget ért, valami fáj, valami véget ért...",
+    "history": "Az '1984' nagylemez legikonikusabb lírai slágere, amely minden idők egyik legtöbbet játszott és legismertebb magyar szakítós dala lett.",
+    "versions": [
+      {
+        "label": "Bonanza Banzai – 1991-es albumverzió",
+        "note": "Az '1984' című nagylemez legnagyobb balladája."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 724,
+    "title": "Kihalt minden",
+    "artist": "Bonanza Banzai",
+    "year": 1990,
+    "genre": "Synth-Pop / Dark Wave",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kihalt minden, csak a szél fúj az utcán...",
+    "history": "A 'A jel' album egyik legmeghatározóbb elektronikus himnusza, amely a zenekar jellegzetes, Depeche Mode által inspirált hangzását tökéletesítette.",
+    "versions": [
+      {
+        "label": "Bonanza Banzai – 1990-es albumverzió",
+        "note": "A 'A jel' nagylemez kultikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 725,
+    "title": "1984",
+    "artist": "Bonanza Banzai",
+    "year": 1991,
+    "genre": "Synth-Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ezerkilencszáznyolcvannégy, minden szem téged néz...",
+    "history": "George Orwell regénye ihlette címadó dal az 1991-es sikeralbumról, amely a Bonanza Banzai arénakoncertjeinek egyik csúcspontja volt.",
+    "versions": [
+      {
+        "label": "Bonanza Banzai – 1991-es albumverzió",
+        "note": "Az '1984' című nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 726,
+    "title": "Rampapapam",
+    "artist": "Desh, Azahriah, Young Fly",
+    "year": 2023,
+    "genre": "Pop / Trap / Reggaeton",
+    "origin": "Magyarország",
+    "iconic_lyric": "Rampapapam, szól a zene, mindenki táncol ma este...",
+    "history": "2023 nyarának legnagyobb magyar slágere, amely hetekig vezette a hazai YouTube és Spotify toplistákat, és több mint 50 milliós nézettséget ért el.",
+    "versions": [
+      {
+        "label": "Desh, Azahriah, Young Fly – 2023-as hivatalos videóklip",
+        "note": "Többszörös platinalemezes nyári fesztiválhimnusz."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 727,
+    "title": "Ceremónia",
+    "artist": "Azahriah & Desh",
+    "year": 2023,
+    "genre": "Pop / Latin / Afrobeats",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ez egy ceremónia, ahol mindenki szabadon él...",
+    "history": "A Puskás Aréna koncertek egyik legnagyobb közönségkedvence, amely afrobeats és latin ritmusokkal hódította meg a slágerlistákat.",
+    "versions": [
+      {
+        "label": "Azahriah & Desh – 2023-as hivatalos verzió",
+        "note": "A 'tripq' EP egyik legnagyobb hallgatottságú dala."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 728,
+    "title": "Cipoe",
+    "artist": "Azahriah",
+    "year": 2024,
+    "genre": "Pop / Indie / Funk",
+    "origin": "Magyarország",
+    "iconic_lyric": "Új cipőben járom a várost, nem érdekel semmi...",
+    "history": "A 'Skatulya I.' nagylemez egyik legnépszerűbb szólódala, amely fülbemászó dallamvilágával a 2024-es év egyik meghatározó hazai slágere lett.",
+    "versions": [
+      {
+        "label": "Azahriah – 2024-es albumverzió",
+        "note": "A 'Skatulya I.' album húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 729,
+    "title": "Kopaszkutya",
+    "artist": "Hobo Blues Band",
+    "year": 1981,
+    "genre": "Blues-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Kopaszkutya vagyok én, az utca gyermeke...",
+    "history": "Földes László 'Hobo', Deák Bill Gyula és Póka Egon kultikus filmzenéje és albuma, amely a magyar blues-rock történetének megkerülhetetlen alapműve.",
+    "versions": [
+      {
+        "label": "Hobo Blues Band – 1981-es filmzeneverzió",
+        "note": "A kultikus 'Kopaszkutya' című film címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 730,
+    "title": "Közép-európai hobo blues",
+    "artist": "Hobo Blues Band",
+    "year": 1980,
+    "genre": "Blues-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Közép-európai hobo blues, szól a dal a sínek mellett...",
+    "history": "A Hobo Blues Band első nagylemezének címadó dala, amely a kelet-közép-európai életérzést sűrítette nyers blues-rock hangzásba.",
+    "versions": [
+      {
+        "label": "Hobo Blues Band – 1980-as albumverzió",
+        "note": "A 'Közép-európai hobo blues' debütáló nagylemez címadó dala."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 731,
+    "title": "Requiem",
+    "artist": "Karthago",
+    "year": 1982,
+    "genre": "Hard Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Requiem egy fiúért, ki elment és nem jött vissza már...",
+    "history": "Szigeti Ferenc és Takáts Tamás monumentális rockballadája, amely minden idők egyik legnagyobb hatású magyar lírai rockdala.",
+    "versions": [
+      {
+        "label": "Karthago – 1982-es albumverzió",
+        "note": "Az 'Ezredforduló' nagylemez halhatatlan klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 732,
+    "title": "Vigyél el",
+    "artist": "Katona Klári",
+    "year": 1981,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Vigyél el, vigyél el, ne hagyj itt egyedül...",
+    "history": "Presser Gábor zenéjével és Sztevanovity Dusán szövegével született örökzöld, amely Katona Klári egyik legismertebb és legmeghittebb előadása.",
+    "versions": [
+      {
+        "label": "Katona Klári – 1981-es albumverzió",
+        "note": "A 'Titkaim' nagylemez legismertebb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 733,
+    "title": "New York, New York",
+    "artist": "Tátrai Band",
+    "year": 1991,
+    "genre": "Blues-Rock / Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "New York, New York, fények városa, várj rám...",
+    "history": "Tátrai Tibor és Horváth Charlie legendás zenekarának legnagyobb rádiós slágere az 'Illúziók nélkül' albumról.",
+    "versions": [
+      {
+        "label": "Tátrai Band – 1991-es albumverzió",
+        "note": "Az 'Illúziók nélkül' platinalemezes album húzódala."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 734,
+    "title": "Gyémánt",
+    "artist": "Kimnowak",
+    "year": 1994,
+    "genre": "Alternatív Rock / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Te vagy a gyémánt, mi a sötétben is ragyog...",
+    "history": "Novák Péter és a Kimnowak első nagy slágere a 'Tűz van, babám!' albumról, amely a kilencvenes évek egyik legnépszerűbb magyar rockballadája lett.",
+    "versions": [
+      {
+        "label": "Kimnowak – 1994-es albumverzió",
+        "note": "A 'Tűz van, babám!' debütáló nagylemez legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 735,
+    "title": "Az a baj",
+    "artist": "Bëlga",
+    "year": 2005,
+    "genre": "Hip-Hop / Szatíra",
+    "origin": "Magyarország",
+    "iconic_lyric": "Az a baj, hogy mindenki más, az a baj...",
+    "history": "A Bëlga egyik legismertebb, önironikus és sziporkázó humorú slágere a 'Bokorpuszta' albumról, amely minden házibuli és fesztivál kultikus darabja.",
+    "versions": [
+      {
+        "label": "Bëlga – 2005-ös albumverzió",
+        "note": "A 'Bokorpuszta' nagylemez legismertebb dala."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 736,
+    "title": "Bogozd ki",
+    "artist": "30Y",
+    "year": 2007,
+    "genre": "Alternatív Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Bogozd ki a szálakat, bogozd ki, ami összegabalyodott...",
+    "history": "Beck Zoltán és a pécsi 30Y áttörést hozó slágere a 'Semmi szédítő magasság' albumról, amely a kétezres évek magyar alternatív rockzenéjének himnusza lett.",
+    "versions": [
+      {
+        "label": "30Y – 2007-es albumverzió",
+        "note": "A 'Semmi szédítő magasság' nagylemez kultikus slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2000s",
+    "rank": 737,
+    "title": "Aprócska blues",
+    "artist": "Rúzsa Magdi",
+    "year": 2007,
+    "genre": "Blues-Rock / Pop",
+    "origin": "Magyarország",
+    "iconic_lyric": "Ez csak egy aprócska blues, semmi több...",
+    "history": "Rúzsa Magdi eurovíziós induló dala, amellyel nemzetközi színpadon is elkápráztatta a közönséget páratlan hangerejével és bluesos kisugárzásával.",
+    "versions": [
+      {
+        "label": "Rúzsa Magdi – 2007-es hivatalos verzió",
+        "note": "A 2007-es Eurovíziós Dalfesztivál magyar versenydala."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 738,
+    "title": "Gábriel",
+    "artist": "Rúzsa Magdi",
+    "year": 2010,
+    "genre": "Pop / Lírai",
+    "origin": "Magyarország",
+    "iconic_lyric": "Gábriel, vigyázz rám, ha eltévednék az éjszakában...",
+    "history": "Presser Gábor szerzeménye Rúzsa Magdi előadásában a 'Magdaléna Rúzsa' albumról, amely az elmúlt tizenöt év egyik legmeghatározóbb hazai rádiós slágere.",
+    "versions": [
+      {
+        "label": "Rúzsa Magdi – 2010-es albumverzió",
+        "note": "A 'Magdaléna Rúzsa' platinalemezes album legnagyobb sikere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 739,
+    "title": "Szerelem",
+    "artist": "Rúzsa Magdi",
+    "year": 2012,
+    "genre": "Pop-Rock",
+    "origin": "Magyarország",
+    "iconic_lyric": "Szerelem, te édes, te fájó, te mindent elsöprő...",
+    "history": "A 'Tizenegy' album mindent elsöprő sikere, amely hetekig vezette a hazai slágerlistákat és Rúzsa Magdi arénakoncertjeinek egyik csúcspontja.",
+    "versions": [
+      {
+        "label": "Rúzsa Magdi – 2012-es albumverzió",
+        "note": "A 'Tizenegy' nagylemez legismertebb slágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 740,
+    "title": "Egyszer",
+    "artist": "Rúzsa Magdi",
+    "year": 2014,
+    "genre": "Pop / Ballada",
+    "origin": "Magyarország",
+    "iconic_lyric": "Egyszer majd minden a helyére kerül...",
+    "history": "Rúzsa Magdi egyik leglíraibb és legnépszerűbb balladája a 'Dalok húrokon és billentyűkön' korszakból, amely több tízmilliós megtekintést ért el.",
+    "versions": [
+      {
+        "label": "Rúzsa Magdi – 2014-es stúdióverzió",
+        "note": "Több tízmilliós megtekintésű hazai közönségkedvenc."
+      }
+    ]
+  }
+]
 
 
 
