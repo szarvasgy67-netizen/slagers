@@ -7405,7 +7405,802 @@
         "note": "A Paradise Theatre album vezető kislemeze."
       }
     ]
+  },
+    ,{
+    "decade": "1970s",
+    "rank": 101,
+    "title": "Black Magic Woman / Gypsy Queen",
+    "artist": "Santana",
+    "year": 1970,
+    "genre": "Latin Rock / Blues Rock",
+    "origin": "USA / Mexikó",
+    "iconic_lyric": "Got a black magic woman, got me so blind I can't see...",
+    "history": "Peter Green (Fleetwood Mac) 1968-as blues-szerzeményét Carlos Santana a magyar származású jazzgitáros, Szabó Gábor 'Gypsy Queen' című darabjával fűzte össze az Abraxas albumon – ez hozta meg a zenekar első Top 5-ös világslágerét.",
+    "versions": [
+      {
+        "label": "Santana – 1970-es Abraxas albumverzió",
+        "note": "Gregg Rolie énekével és Carlos Santana éneklő gitárhangzásával."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 102,
+    "title": "Samba Pa Ti",
+    "artist": "Santana",
+    "year": 1970,
+    "genre": "Latin Rock / Instrumentális",
+    "origin": "USA / Mexikó",
+    "iconic_lyric": "(Instrumentális – Carlos Santana lírai gitárszólója)",
+    "history": "Carlos Santana egy New York-i szállodai szoba ablakából nézett egy szaxofonost az utcán, és ez ihlette ezt a szöveg nélküli, végtelenül érzelmes gitárballadát, amely Európában és Latin-Amerikában a zenekar legkedveltebb klasszikusa lett.",
+    "versions": [
+      {
+        "label": "Santana – 1970-es eredeti stúdióverzió",
+        "note": "A gitártörténet egyik legmeghatóbb instrumentális szerzeménye."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 103,
+    "title": "Europa (Earth's Cry Heaven's Smile)",
+    "artist": "Santana",
+    "year": 1976,
+    "genre": "Latin Rock / Jazz Fusion",
+    "origin": "USA / Mexikó",
+    "iconic_lyric": "(Instrumentális – az őszi falevelek dallamára épülő gitármű)",
+    "history": "Tom Coster billentyűs és Carlos Santana közös szerzeménye, amelynek harmóniamenete a híres 'Autumn Leaves' jazz-sztenderdből indult ki. Az Amigos album záródala Európa-szerte az egyik legtöbbet játszott instrumentális rockballada lett.",
+    "versions": [
+      {
+        "label": "Santana – 1976-os Amigos albumverzió",
+        "note": "Carlos Santana végtelen hangkitartású (sustain) gitárjátékával."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 104,
+    "title": "Mediterranean Sundance / Río Ancho",
+    "artist": "Al Di Meola, Paco de Lucía & John McLaughlin",
+    "year": 1977,
+    "genre": "Jazz Fusion / Flamenco",
+    "origin": "USA / Európa (Spanyolország / Egyesült Királyság)",
+    "iconic_lyric": "(Instrumentális – akusztikus gitárvirtuozitás)",
+    "history": "Eredetileg Al Di Meola és a spanyol flamencolegenda, Paco de Lucía duettjeként jelent meg 1977-ben, majd az 1980-as San Franciscó-i élő triókoncerten (Friday Night in San Francisco, John McLaughlinnal) a zenetörténet legtöbb példányban eladott és legünnepeltebb akusztikus gitárfelvétele lett.",
+    "versions": [
+      {
+        "label": "Al Di Meola, John McLaughlin & Paco de Lucía – Friday Night in San Francisco (1980)",
+        "note": "Minden idők legikonikusabb élő akusztikus gitárpárbaja."
+      },
+      {
+        "label": "Al Di Meola & Paco de Lucía – 1977-es Elegant Gypsy verzió",
+        "note": "Az eredeti stúdiófelvétel."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 105,
+    "title": "Race with Devil on Spanish Highway",
+    "artist": "Al Di Meola",
+    "year": 1977,
+    "genre": "Jazz Fusion / Progresszív Rock",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – villámgyors elektromos gitárfutamok)",
+    "history": "Al Di Meola Elegant Gypsy című mérföldkő-albumának nyitódala, amelyben elképesztő pengetési sebességével és latin-flamenco ritmusaival örökre megváltoztatta a fúziós jazz és a rock gitártechnikáját.",
+    "versions": [
+      {
+        "label": "Al Di Meola – 1977-es Elegant Gypsy albumverzió",
+        "note": "Steve Gadd dobolásával és Jan Hammer szintetizátorjátékával."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 120,
+    "title": "Libertango (Tangó-feldolgozás)",
+    "artist": "Al Di Meola",
+    "year": 1996,
+    "genre": "World Fusion / Tangó / Jazz",
+    "origin": "USA / Argentína",
+    "iconic_lyric": "(Instrumentális – Astor Piazzolla tangója akusztikus gitáron)",
+    "history": "Al Di Meola szoros barátságot ápolt az argentin tangó megújítójával, Astor Piazzollával: Piazzolla halála után több albumon is tisztelgett előtte, és a Libertango virtuóz akusztikus gitárátirata koncertjeinek egyik legnépszerűbb csúcspontja lett.",
+    "versions": [
+      {
+        "label": "Al Di Meola – Élő akusztikus koncertfelvétel",
+        "note": "A latin szenvedély és a klasszikus gitártechnika találkozása."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 101,
+    "title": "Maria Maria",
+    "artist": "Santana feat. The Product G&B",
+    "year": 1999,
+    "genre": "Latin Pop / R&B / Latin Rock",
+    "origin": "USA / Mexikó",
+    "iconic_lyric": "Maria, Maria, she reminds me of a west side story...",
+    "history": "Wyclef Jean produceri munkájával készült a Supernatural albumra: a Smooth után ez a dal is 10 héten át vezette az amerikai Billboard Hot 100 listát, és egész Európában listavezető lett.",
+    "versions": [
+      {
+        "label": "Santana – 2000-es hivatalos videóklip",
+        "note": "Grammy-díjas felvétel Carlos Santana jellegzetes, tüzes gitárjátékával."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 102,
+    "title": "Corazón Espinado",
+    "artist": "Santana feat. Maná",
+    "year": 1999,
+    "genre": "Latin Rock",
+    "origin": "Világ (Mexikó / USA)",
+    "iconic_lyric": "Ay, ay, ay, corazón espinado...",
+    "history": "Carlos Santana a népszerű mexikói rockzenekarral, a Manával közösen rögzítette ezt a fergeteges spanyol nyelvű latin-rock slágert a Supernatural albumra, amely egész Latin-Amerikában és Európában hatalmas siker lett.",
+    "versions": [
+      {
+        "label": "Santana & Maná – 1999-es hivatalos videóklip",
+        "note": "Latin Grammy-díjas 'Az év felvétele' győztes."
+      }
+    ]
+  },
+  ,{
+    "decade": "1970s",
+    "rank": 106,
+    "title": "Oxygène (Part IV)",
+    "artist": "Jean-Michel Jarre",
+    "year": 1976,
+    "genre": "Elektronikus Zene / Szintetizátor",
+    "origin": "Európa (Franciaország)",
+    "iconic_lyric": "(Instrumentális – analóg szintetizátor dallam)",
+    "history": "Jean-Michel Jarre saját párizsi lakásának konyhájából kialakított stúdiójában, analóg szintetizátorokon rögzítette az Oxygène albumot, amelyből több mint 18 millió példány kelt el. A Part IV a modern elektronikus zene első igazi globális slágere lett.",
+    "versions": [
+      {
+        "label": "Jean-Michel Jarre – 1976-os eredeti stúdióverzió",
+        "note": "A lézershow-kkal kísért milliós szabadtéri koncertek főtémája."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 107,
+    "title": "Equinoxe (Part V)",
+    "artist": "Jean-Michel Jarre",
+    "year": 1978,
+    "genre": "Elektronikus Zene / Szintetizátor",
+    "origin": "Európa (Franciaország)",
+    "iconic_lyric": "(Instrumentális – elektronikus szekvenszer és szintetizátor)",
+    "history": "Az 1979-es párizsi Place de la Concorde téren tartott ingyenes koncerten több mint egymillió ember hallgatta élőben – ezzel Jean-Michel Jarre bekerült a Guinness Rekordok Könyvébe.",
+    "versions": [
+      {
+        "label": "Jean-Michel Jarre – 1978-as eredeti stúdióverzió",
+        "note": "Az európai elektronikus zene egyik legnagyobb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 108,
+    "title": "Parisienne Walkways",
+    "artist": "Gary Moore & Phil Lynott",
+    "year": 1978,
+    "genre": "Blues Rock / Rock Ballada",
+    "origin": "Európa (Írország / Egyesült Királyság)",
+    "iconic_lyric": "I remember Paris in '49, the Champs-Élysées, Saint-Michel and old Beaujolais wine...",
+    "history": "Gary Moore és Phil Lynott közös szerzeménye a Back on the Streets albumról, amelyben Gary Moore elképesztő, végtelenített hangkitartású (sustain) Gibson Les Paul gitárszólója a rocktörténet egyik legismertebb pillanata.",
+    "versions": [
+      {
+        "label": "Gary Moore – Live at the Royal Albert Hall (1993)",
+        "note": "A legendás élő előadás, ahol több mint fél percen át tartja ki ugyanazt a hangot."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 121,
+    "title": "Surfing with the Alien",
+    "artist": "Joe Satriani",
+    "year": 1987,
+    "genre": "Instrumentális Rock / Virtuóz Gitár",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – elektromos gitárvirtuozitás)",
+    "history": "A modern instrumentális rockgitározás legfontosabb alapműve, amelynek borítóján a Marvel szuperhőse, az Ezüst Utazó (Silver Surfer) szerepel. Joe Satriani dallamos, mégis technikailag lélegzetelállító játéka platinalemezzé tette az albumot.",
+    "versions": [
+      {
+        "label": "Joe Satriani – 1987-es eredeti stúdióverzió",
+        "note": "A szólógitárosok generációit (köztük Steve Vait és Kirk Hammettet) inspiráló mestermű."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 122,
+    "title": "Always with Me, Always with You",
+    "artist": "Joe Satriani",
+    "year": 1987,
+    "genre": "Instrumentális Rock / Ballada",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – lírai elektromos gitárballada)",
+    "history": "Joe Satriani a feleségének, Rubinának írta ezt a végtelenül érzelmes, éneklő dallamú instrumentális balladát, amely bizonyítja, hogy szöveg nélkül is lehet világszerte ismert slágert írni.",
+    "versions": [
+      {
+        "label": "Joe Satriani – 1987-es Surfing with the Alien verzió",
+        "note": "Tapping-technikával és finom dallamformálással előadott örökzöld."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 123,
+    "title": "Are You Going with Me?",
+    "artist": "Pat Metheny Group",
+    "year": 1982,
+    "genre": "Jazz Fusion / World Jazz",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – gitárszintetizátor és brazil ritmusok)",
+    "history": "Pat Metheny és Lyle Mays billentyűs közös szerzeménye az Offramp albumról, amelyben a brazil ritmusok és Metheny jellegzetes Roland GR-300 gitárszintetizátor-szólója hipnotikus ívet rajzol.",
+    "versions": [
+      {
+        "label": "Pat Metheny Group – 1982-es Offramp albumverzió",
+        "note": "A modern fúziós jazz egyik legelismertebb alkotása."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 124,
+    "title": "Last Train Home",
+    "artist": "Pat Metheny Group",
+    "year": 1987,
+    "genre": "Jazz Fusion / Smooth Jazz",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – vonatritmusra épülő elektromos szitár és gitár)",
+    "history": "A Grammy-díjas Still Life (Talking) album legismertebb darabja, amelyben a seprűs dobolás egy éjszakai vonat zakatolását idézi, miközben Pat Metheny elektromos szitáron játssza a nosztalgikus főtémát.",
+    "versions": [
+      {
+        "label": "Pat Metheny Group – 1987-es eredeti stúdióverzió",
+        "note": "A fúziós jazz egyik legnépszerűbb és legközérthetőbb klasszikusa."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 103,
+    "title": "Still Got the Blues (For You)",
+    "artist": "Gary Moore",
+    "year": 1990,
+    "genre": "Blues Rock",
+    "origin": "Európa (Észak-Írország / Egyesült Királyság)",
+    "iconic_lyric": "So long, it was so long ago, but I've still got the blues for you...",
+    "history": "Gary Moore a hard rock világából visszatért gyökereihez, a blueshoz, és megalkotta élete legnagyobb világsikerét: az érzelmes vonósokkal kísért lassú blues-ballada egész Európában hatalmas sláger lett.",
+    "versions": [
+      {
+        "label": "Gary Moore – 1990-es hivatalos videóklip",
+        "note": "Minden idők egyik legtöbbet játszott blues-rock gitárszólója."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 104,
+    "title": "For the Love of God",
+    "artist": "Steve Vai",
+    "year": 1990,
+    "genre": "Instrumentális Rock / Virtuóz Gitár",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – Frank Zappa tanítványának főműve)",
+    "history": "Steve Vai a Passion and Warfare albumra rögzítette ezt a spirituális hangulatú, drámai gitárhimnuszt (egy tíznapos böjt után vette fel, a lelkét is beleadva), amelyet a Guitar World magazin minden idők legjobb gitárszólói közé választott.",
+    "versions": [
+      {
+        "label": "Steve Vai – 1990-es hivatalos videóklip",
+        "note": "A virtuóz elektromos gitározás csúcsteljesítménye."
+      },
+      {
+        "label": "Steve Vai & Holland Metropole Orkest (2005)",
+        "note": "Teljes szimfonikus zenekarral előadott élő koncertverzió."
+      }
+    ]
+  },
+  {
+    "decade": "1990s",
+    "rank": 105,
+    "title": "Tender Surrender",
+    "artist": "Steve Vai",
+    "year": 1995,
+    "genre": "Instrumentális Rock / Blues Fusion",
+    "origin": "USA",
+    "iconic_lyric": "(Instrumentális – finom dinamikájú gitárvirtuozitás)",
+    "history": "Jimi Hendrix ihlette ezt a lassú, érzéki dinamikával induló, majd lélegzetelállító technikai tűzijátékba torkolló instrumentális darabot az Alien Love Secrets lemezről.",
+    "versions": [
+      {
+        "label": "Steve Vai – 1995-ös stúdió-videóklip",
+        "note": "A gitáros dinamikai érzékenységének egyik legismertebb bizonyítéka."
+      }
+    ]
+  },
+  ,{
+    "decade": "1960s",
+    "rank": 37,
+    "title": "The Good, the Bad and the Ugly (Il buono, il brutto, il cattivo)",
+    "artist": "Ennio Morricone",
+    "year": 1966,
+    "genre": "Filmzene / Szimfonikus Western",
+    "origin": "Európa (Olaszország)",
+    "iconic_lyric": "(Instrumentális – a prérifarkas vonyítását idéző ocarina- és füttyfőtéma)",
+    "history": "Sergio Leone spagettiwesternjéhez írta Ennio Morricone ezt a halhatatlan főtémát, amelyben a három főszereplőt három különböző hangszer (fuvola, ocarina és elektromos gitár) jelképezi – minden idők legismertebb filmzenéje.",
+    "versions": [
+      {
+        "label": "Ennio Morricone – 1966-os eredeti filmzene",
+        "note": "Alessandro Alessandroni füttyjátékával és Edda Dell'Orso énekhangjával."
+      }
+    ]
+  },
+  {
+    "decade": "1970s",
+    "rank": 109,
+    "title": "Cause We've Ended as Lovers",
+    "artist": "Jeff Beck",
+    "year": 1975,
+    "genre": "Jazz Fusion / Instrumentális Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "(Instrumentális – Stevie Wonder szerzeménye Jeff Beck gitárján)",
+    "history": "Stevie Wonder eredetileg akkori feleségének, Syreeta Wrightnak írta, majd Jeff Becknek ajándékozta a Blow by Blow albumra: Beck pengető nélküli, hangerőpotméterrel és tremolókarral formált gitárhangja Roy Buchanan előtt tisztelegve a rocktörténet egyik legmeghatóbb instrumentális szólója lett.",
+    "versions": [
+      {
+        "label": "Jeff Beck – 1975-ös Blow by Blow albumverzió",
+        "note": "George Martin produceri irányításával rögzített remekmű."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 125,
+    "title": "Chariots of Fire",
+    "artist": "Vangelis",
+    "year": 1981,
+    "genre": "Filmzene / Elektronikus",
+    "origin": "Európa (Görögország)",
+    "iconic_lyric": "(Instrumentális – a Tűzszekerek Oscar-díjas főtémája)",
+    "history": "A Tűzszekerek című brit sportdráma Oscar-díjas főcímzenéje, amelyet Vangelis saját londoni stúdiójában, analóg szintetizátorokon játszott fel – azóta minden olimpia, futóverseny és lassított győzelmi jelenet hivatalos himnusza.",
+    "versions": [
+      {
+        "label": "Vangelis – 1981-es eredeti filmzene",
+        "note": "Az egyetlen görög szerzemény, amely vezette az amerikai Billboard Hot 100 listát."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 126,
+    "title": "Chi Mai",
+    "artist": "Ennio Morricone",
+    "year": 1981,
+    "genre": "Filmzene / Kamarapop",
+    "origin": "Európa (Olaszország)",
+    "iconic_lyric": "(Instrumentális – A profi című film főtémája)",
+    "history": "Bár Morricone már 1971-ben megírta, Jean-Paul Belmondo A profi (Le Professionnel) című 1981-es akciófilmjének zárójelenete tette egész Európában hatalmas slágerré és minden idők egyik legdrámaibb filmzenéjévé.",
+    "versions": [
+      {
+        "label": "Ennio Morricone – 1981-es A profi filmzene",
+        "note": "Az Egyesült Királyságban a 2. helyig, Franciaországban az 1. helyig jutott."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 127,
+    "title": "Far Beyond the Sun",
+    "artist": "Yngwie Malmsteen",
+    "year": 1984,
+    "genre": "Neoklasszikus Metal / Virtuóz Gitár",
+    "origin": "Európa (Svédország)",
+    "iconic_lyric": "(Instrumentális – Paganini és Bach ihlette neoklasszikus gitárvirtuozitás)",
+    "history": "A svéd gitárvirtuóz, Yngwie Malmsteen debütáló albumának (Rising Force) nyitódala, amelyben Johann Sebastian Bach és Niccolò Paganini hegedűfutamait ültette át torzított Fender Stratocaster gitárra, megteremtve a neoklasszikus metált.",
+    "versions": [
+      {
+        "label": "Yngwie Malmsteen – 1984-es Rising Force albumverzió",
+        "note": "A gyors, arpeggiós gitártechnika történetének mérföldköve."
+      }
+    ]
+  },
+  {
+    "decade": "1980s",
+    "rank": 128,
+    "title": "Black Star",
+    "artist": "Yngwie Malmsteen",
+    "year": 1984,
+    "genre": "Neoklasszikus Metal / Instrumentális",
+    "origin": "Európa (Svédország)",
+    "iconic_lyric": "(Instrumentális – klasszikus akusztikus gitárbevezető és elektromos szóló)",
+    "history": "Lágy, barokk stílusú akusztikus gitárbevezetővel indul, majd monumentális elektromos gitártémába csap át – Yngwie Malmsteen koncertjeinek állandó nyitószáma.",
+    "versions": [
+      {
+        "label": "Yngwie Malmsteen – Live in Leningrad (1989)",
+        "note": "A szovjetunióbeli koncertsorozat egyik legemlékezetesebb felvétele."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 11,
+    "title": "Levels",
+    "artist": "Avicii",
+    "year": 2011,
+    "genre": "Progressive House / EDM",
+    "origin": "Európa (Svédország)",
+    "iconic_lyric": "Oh, sometimes I get a good feeling, yeah...",
+    "history": "Etta James 1962-es 'Something's Got a Hold on Me' című gospel-soul dalának énekmintájára épülő elektronikus himnusz, amely az EDM-robbanás legfontosabb alapműve lett, és világszerte szupersztárrá tette a 22 éves svéd producert.",
+    "versions": [
+      {
+        "label": "Avicii – 2011-es hivatalos videóklip",
+        "note": "Az elektronikus tánczene történetének egyik legnagyobb hatású felvétele."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 12,
+    "title": "Hey Brother",
+    "artist": "Avicii",
+    "year": 2013,
+    "genre": "EDM / Country House",
+    "origin": "Európa (Svédország)",
+    "iconic_lyric": "Hey brother! There's an endless road to rediscover...",
+    "history": "Dan Tyminski bluegrass-énekes hangjával és akusztikus gitár- valamint mandolinkísérettel készült sláger a True albumról, amely a Wake Me Up után rögtön a második egymást követő listavezetője lett egész Európában.",
+    "versions": [
+      {
+        "label": "Avicii – 2013-as hivatalos videóklip",
+        "note": "Több mint egymilliárdos lejátszással a Spotify-on."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 13,
+    "title": "Waiting for Love",
+    "artist": "Avicii",
+    "year": 2015,
+    "genre": "Progressive House / Pop",
+    "origin": "Európa (Svédország / Hollandia)",
+    "iconic_lyric": "Monday left me broken, Tuesday I was through with hopin'...",
+    "history": "Martin Garrix társproduceri közreműködésével és Simon Aldred énekhangjával készült fülbemászó, zongorás-elektronikus világsláger, amely a hét napjait végigszámoló refrénjével Európa és a világ egyik legkedveltebb táncdala lett.",
+    "versions": [
+      {
+        "label": "Avicii – 2015-ös 360 fokos / kutyás videóklip",
+        "note": "A Stories album legnagyobb nemzetközi sikere."
+      }
+    ]
+  },
+  ,{
+    "decade": "2010s",
+    "rank": 14,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "Pop / Ballada",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Baby, I'm dancing in the dark, with you between my arms...",
+    "history": "Ed Sheeran gyermekkori szerelmének, későbbi feleségének, Cherry Seabornnak írta ezt a keringő-lüktetésű romantikus balladát. Később Andrea Bocellivel (olasz-angol operás duettként) és Beyoncéval is rögzítette – minden idők egyik legnépszerűbb esküvői dala.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2017-es ausztriai havas videóklip",
+        "note": "Több mint 3 milliárdos YouTube-megtekintéssel."
+      },
+      {
+        "label": "Ed Sheeran & Andrea Bocelli – Perfect Symphony (2017)",
+        "note": "Szimfonikus zenekarral és olasz szöveggel előadott ünnepi verzió."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 15,
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "Blue-Eyed Soul / Pop Ballada",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "And darling, I will be loving you 'til we're seventy...",
+    "history": "Amy Wadge dalszerzővel közösen, mindössze húsz perc alatt írta meg Ed Sheeran konyhájában. Elnyerte az Év Dala Grammy-díjat, és ez volt a zenetörténet első dala, amely átlépte az 500 milliós lejátszást a Spotify-on.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2014-es táncos videóklip",
+        "note": "Amelyben Ed Sheeran maga is báltermi táncot ad elő."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 16,
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "Akusztikus Pop / Ballada",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "We keep this love in a photograph, we made these memories for ourselves...",
+    "history": "A Snow Patrol gitárosával, Johnny McDaiddel egy szállodai szobában, egy laptopon szóló zongoradallamra írták. A videóklipje valódi családi archív felvételekből áll össze Ed Sheeran gyerekkoráról.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2015-ös családi videóklip",
+        "note": "Az x (Multiply) album egyik legérzelmesebb világslágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 17,
+    "title": "Castle on the Hill",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "Pop Rock / Folk Rock",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "I'm on my way, driving at 90 down those country lanes...",
+    "history": "A Shape of You-val egyszerre, ugyanazon a napon jelent meg dupla kislemezként: szülővárosának, a suffolki Framlingham várának és fiatalkori barátainak állít emléket lendületes, stadionrock-hangzású gitárokkal.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2017-es suffolki videóklip",
+        "note": "Ed Sheeran egykori középiskolájának diákjaival forgatott klip."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 18,
+    "title": "I See Fire",
+    "artist": "Ed Sheeran",
+    "year": 2013,
+    "genre": "Akusztikus Folk / Filmzene",
+    "origin": "Egyesült Királyság / Új-Zéland",
+    "iconic_lyric": "If this is to end in fire, then we should all burn together...",
+    "history": "Peter Jackson rendező felkérésére A hobbit: Smaug pusztasága című filmhez írta és vette fel egyetlen nap alatt Új-Zélandon – Ed Sheeran minden hangszeren (hegedűn és csellón is) saját maga játszott a felvételen.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2013-as eredeti filmzene",
+        "note": "Különösen Európában és Skandináviában lett hatalmas listavezető."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 9,
+    "title": "Bad Habits",
+    "artist": "Ed Sheeran",
+    "year": 2021,
+    "genre": "Dance-Pop / Synth-Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "My bad habits lead to late nights endin' alone...",
+    "history": "A korábbi akusztikus gitáros hangzás után Ed Sheeran egy pörgős, klubhangulatú elektronikus popdallal tért vissza, amely 11 egymást követő héten át vezette a brit slágerlistát.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2021-es vámpíros videóklip",
+        "note": "Az = (Equals) album vezető világslágere."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 10,
+    "title": "Shivers",
+    "artist": "Ed Sheeran",
+    "year": 2021,
+    "genre": "Pop / Dance-Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Ooh, I love it when you do it like that, and when you're close up, give me the shivers...",
+    "history": "A Bad Habits után rögtön ez a lendületes, tapsolós ritmusú sláger vette át az 1. helyet a brit slágerlistán, így Ed Sheeran saját magát váltotta a lista csúcsán.",
+    "versions": [
+      {
+        "label": "Ed Sheeran – 2021-es hivatalos videóklip",
+        "note": "Elton John vendégszereplésével készült klip."
+      }
+    ]
+  },
+  ,{
+    "decade": "2010s",
+    "rank": 19,
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genre": "Dance-Pop",
+    "origin": "USA",
+    "iconic_lyric": "'Cause the players gonna play, play, play, play, play, and the haters gonna hate, hate, hate, hate, hate...",
+    "history": "Taylor Swift ezzel a rézfúvósokkal és dobokkal teli, vidám dallal lépett át végleg a countryból a globális popzene trónjára, az 1989 album vezető kislemezeként.",
+    "versions": [
+      {
+        "label": "Taylor Swift – 2014-es táncos videóklip",
+        "note": "Több mint 3 milliárdos YouTube-megtekintéssel."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 20,
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genre": "Electropop",
+    "origin": "USA",
+    "iconic_lyric": "Got a long list of ex-lovers, they'll tell you I'm insane...",
+    "history": "Szellemes, önironikus válasz a bulvársajtó cikkeire, amellyel Taylor Swift a Billboard Hot 100 történetének első női előadójaként saját magát váltotta le a lista 1. helyén (a Shake It Off után).",
+    "versions": [
+      {
+        "label": "Taylor Swift – 2014-es kastélyos videóklip",
+        "note": "Joseph Kahn rendezésében készült, több milliárdos nézettségű klip."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 21,
+    "title": "Shallow",
+    "artist": "Lady Gaga & Bradley Cooper",
+    "year": 2018,
+    "genre": "Pop Rock / Filmzene",
+    "origin": "USA",
+    "iconic_lyric": "I'm off the deep end, watch as I dive in, I'll never meet the ground...",
+    "history": "A Csillag születik (A Star Is Born) című film Oscar-díjas, Golden Globe-díjas és kétszeres Grammy-díjas főcímdala, amely világszerte listavezető lett, és Lady Gaga drámai énekhangjával vált halhatatlanná.",
+    "versions": [
+      {
+        "label": "Lady Gaga & Bradley Cooper – 2019-es Oscar-gála élő előadás",
+        "note": "A filmtörténet és a díjátadók egyik legemlékezetesebb élő zenei pillanata."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 22,
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "genre": "Pop / R&B",
+    "origin": "USA",
+    "iconic_lyric": "When I see your face, there's not a thing that I would change...",
+    "history": "Bruno Mars debütáló szólókislemeze, amelyet hónapokig csiszoltak a stúdióban, mire megtalálták a tökéletes refrént – elnyerte a Grammy-díjat, és a 2011-es év legtöbb példányban eladott digitális kislemeze lett.",
+    "versions": [
+      {
+        "label": "Bruno Mars – 2010-es kazettaszalagos videóklip",
+        "note": "Több mint 12 millió eladott példánnyal robbant be a világsztárok közé."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 23,
+    "title": "We Found Love",
+    "artist": "Rihanna feat. Calvin Harris",
+    "year": 2011,
+    "genre": "Electro House / Dance-Pop",
+    "origin": "Világ (Barbados / Egyesült Királyság)",
+    "iconic_lyric": "We found love in a hopeless place...",
+    "history": "A skót DJ-producer Calvin Harris és Rihanna együttműködése 10 héten át vezette az amerikai listát, és a 2010-es évek klub- és fesztiválkultúrájának egyik legnagyobb globális himnusza lett.",
+    "versions": [
+      {
+        "label": "Rihanna & Calvin Harris – 2011-es hivatalos videóklip",
+        "note": "Grammy-díjas 'Az év videóklipje' győztes."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 24,
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "year": 2014,
+    "genre": "EDM / Pop Rock",
+    "origin": "Egyesült Királyság / Svédország",
+    "iconic_lyric": "'Cause you're a sky, 'cause you're a sky full of stars...",
+    "history": "Chris Martin és a svéd producerlegenda, Avicii közös szerzeménye, amely a csendes zongorás bevezetőből euforikus elektronikus stadionhimnuszba robban – a Coldplay koncertek egyik leglátványosabb csúcspontja.",
+    "versions": [
+      {
+        "label": "Coldplay – 2014-es sydney-i utcazenészes klip",
+        "note": "A Ghost Stories album legnagyobb világslágere."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 25,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "genre": "Pop Rock / Alternatív Rock",
+    "origin": "USA",
+    "iconic_lyric": "Pain! You made me a, you made me a believer, believer!",
+    "history": "Dan Reynolds énekes saját krónikus betegségével (Bechterew-kór) vívott fájdalmas küzdelméből merített erőt ehhez a dübörgő dobütésekkel teli dalhoz, amely több milliárdos stream-rekordot ért el.",
+    "versions": [
+      {
+        "label": "Imagine Dragons – 2017-es bokszmeccses klip",
+        "note": "Dolph Lundgren szereplésével forgatott videóklip."
+      }
+    ]
+  },
+  {
+    "decade": "2010s",
+    "rank": 26,
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "year": 2014,
+    "genre": "Funk-Pop / Diszkó-Pop",
+    "origin": "USA",
+    "iconic_lyric": "Sugar, yes please! Won't you come and put it down on me?",
+    "history": "A V (Öt) album slágere, amelynek videóklipjében a zenekar meglepetésszerűen betoppant valódi Los Angeles-i esküvőkre – a klip több mint 4 milliárdos megtekintéssel a YouTube történetének egyik legnézettebb videója.",
+    "versions": [
+      {
+        "label": "Maroon 5 – 2015-ös esküvőmeglepős videóklip",
+        "note": "David Dobkin filmrendező irányításával készült klip."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 11,
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "genre": "Synth-Pop / Indie Pop",
+    "origin": "USA",
+    "iconic_lyric": "It's me, hi, I'm the problem, it's me...",
+    "history": "A Midnights album vezető kislemeze, amelyben Taylor Swift önkritikus, humoros sorokkal vall saját szorongásairól – nyolc héten át vezette az amerikai listát, és az egész világon hatalmas sláger lett.",
+    "versions": [
+      {
+        "label": "Taylor Swift – 2022-es hivatalos videóklip",
+        "note": "Az énekesnő saját rendezésében készült klip."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 12,
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "genre": "Synth-Pop / New Wave",
+    "origin": "Világ (Kanada)",
+    "iconic_lyric": "Save your tears for another day...",
+    "history": "A Blinding Lights mellett az After Hours album másik óriási világslágere, amely a nyolcvanas évek szintipopját idézi meg, és az Ariana Grandéval közös élő remixszel még tovább növelte globális sikerét.",
+    "versions": [
+      {
+        "label": "The Weeknd & Ariana Grande – iHeartRadio Music Awards (2021 élő)",
+        "note": "A dal egyik legnépszerűbb és legvirtuózabb élő előadása."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 13,
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "year": 2019,
+    "genre": "Nu-Disco / Dance-Pop",
+    "origin": "Egyesült Királyság",
+    "iconic_lyric": "Did a full 180, crazy, thinking 'bout the way I was...",
+    "history": "A 2020-as évek diszkó-reneszánszának nyitódala: az ellenállhatatlan funk-basszusmenet és Dua Lipa magabiztos előadása 40 országban vitte a Top 10-be.",
+    "versions": [
+      {
+        "label": "Dua Lipa – 2019-es hivatalos videóklip",
+        "note": "A Future Nostalgia korszak meghatározó indítóslágere."
+      }
+    ]
+  },
+  {
+    "decade": "2020s",
+    "rank": 14,
+    "title": "Midnight Sky",
+    "artist": "Miley Cyrus",
+    "year": 2020,
+    "genre": "Synth-Pop / Diszkó-Rock",
+    "origin": "USA",
+    "iconic_lyric": "I was born to run, I don't belong to anyone, oh no...",
+    "history": "Stevie Nicks 'Edge of Seventeen' című klasszikusának gitárriffje és a nyolcvanas évek diszkó-rock hangzása ihlette Miley Cyrus egyik legnagyobb európai és globális slágerét (amelyből hivatalos mashup is készült Stevie Nicksszel).",
+    "versions": [
+      {
+        "label": "Miley Cyrus – 2020-as diszkógömbös videóklip",
+        "note": "A Plastic Hearts album vezető kislemeze."
+      }
+    ]
   }
+
 ]
 
 
